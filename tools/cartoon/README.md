@@ -59,3 +59,12 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Panel pages: restaurant bill (items appear, TOTAL as a bar, no prices) + big "?", bank card with red no-sign + "Not accepted", Wallet phone (card slides into stack → "Ready to tap") + Apple Pay / Google Pay text pills,
   POS close-up (Tap → Processing → Approved, phone stays to the right of the terminal), museum e-ticket "Paid online" (online + travel combo).
 - Audio ~33 s raw → pauses compressed (stop_silence 0.15) + atempo 1.12 → 31.3 s. Voices: Kore, Charon (Kaveh), Leda (Golnaz), Puck (waiter). Video render takes >2 min → run with a long timeout.
+2026-11-29 STORY variant "studio" (scene_story_studio.html + build_story_studio.py + mix_story_studio.py), format F2 host-to-viewer, mode آنلاین, home podcast studio:
+- `bgStudio(t)` (navy wall, warm glow, `foam(x,y,cols,rows,c1,c2)` acoustic panels both sides, vinyl-record shelf + plant left, pulsing "ON AIR" sign right at y≈1205) — redrawn every frame (glow pulse).
+  `studioFront(t)` in a #front layer above the host: wooden desk (y 1278+), boom-arm podcast mic left of the face (x≈350), steaming mug. (A laptop on the right hid the phone hand + ON AIR → removed.)
+- Generic foreign checkout page `checkout(o,t)` (reusable for any online scenario): art tile + title/sub, card field typing "VISA •••• 4826" (p+.5 → tp-.5), purple button idle → spinner → green okTxt, click ring, cursor; `dark:true` for an app-style page.
+  Arts: `artMusic(t)` (animated equalizer, invented "Wavely Premium"), `artDomain` (globe + www, with "Available" pill), `artTicket`. `eTicket(k,t)` e-ticket slide-up with `qr()` + green PAID stamp.
+- Hook `hookArt(t)`: house → dashed arc → globe with icons (`iconNote`/`iconWww`/`iconTicket`) flying along. Intro badges via `badgeSvg(icon,bg)`. Final HTML page `pgK`: `.krow` check rows (KYC / فاکتور رسمی) + `.kmini` purple pills (حضوری با گوشی / توی سفر).
+- Host look: `hairLongBack` + `hairSidePart` + over-ear `headphones` (coral), mustard shirt + `collarTrim`. Phone hand at [190,90] (y<200 → arm in front of torso).
+- build: per scene E.pN/tN (=p+max(1.6,0.6·D))/kN (=t+0.8); E.q0..q2 for the KYC rows. Mix: typing ticks every 90 ms during autofill, click, double beep, stamp thud.
+- Audio ~38 s raw → pauses compressed (stop_silence 0.15) + atempo 1.08–1.26 → 34.2 s. Voices: Kore, Zephyr (host Yalda).

@@ -1,0 +1,24 @@
+"""Story studio mix (2026-11-29, F2 آنلاین): pay-button clicks t1-t3, success beeps k1-k3, typing ticks, PAID stamp thud, KYC row pops: dialogue clips + SFX (clicks on pay/tap2/tap3, approval beeps, scene whooshes) -> final.mp4. Run inside the work dir.
+Usage: run inside the work dir that holds silent.mp4, timeline.json and aud/. Adjust SFX event keys to the scenario."""
+import json,subprocess
+tl=json.load(open('timeline.json')); c=tl['cfg']['cues']; E=tl['cfg']['ev']; T=tl['total']
+inp=[];f=[];lab=[]; i=1
+for k,(s,d) in c.items():
+    inp+=['-i',f'aud/{k}_f.wav']; f.append(f"[{i}:a]aformat=sample_rates=44100:channel_layouts=mono,adelay={int(s*1000)}[s{i}]"); lab.append(f"[s{i}]"); i+=1
+def sfx(expr,dur,at,vol):
+    global i
+    inp.extend(['-f','lavfi','-t',str(dur),'-i',f"aevalsrc='{expr}':s=44100"])
+    f.append(f"[{i}:a]volume={vol},afade=t=out:st={dur*0.6:.3f}:d={dur*0.4:.3f},aformat=channel_layouts=mono,adelay={int(at*1000)}[s{i}]"); lab.append(f"[s{i}]"); i+=1
+CLICK="sin(2*PI*2200*t)*exp(-60*t)"; ERR="(sin(2*PI*160*t)+0.5*sin(2*PI*240*t))*0.5"
+for ck in ['t1','t2','t3']: sfx(CLICK,0.06,E[ck],0.5)
+for p in ['h1','p1','p2','p3','q']: sfx("sin(2*PI*(500+700*t)*t)*0.35",0.25,E[p],0.2)
+for n in ['1','2','3']:  # typing ticks during card autofill
+    a0=E['p'+n]+.5; a1=E['t'+n]-.5; x=a0
+    while x<a1: sfx("sin(2*PI*3000*t)*exp(-90*t)",0.04,x,0.18); x+=0.09
+for ok in ['k1','k2','k3']:
+    o=E[ok]; sfx("sin(2*PI*880*t)*exp(-6*t)",0.18,o,0.35); sfx("sin(2*PI*1320*t)*exp(-5*t)",0.4,o+0.13,0.35)
+sfx("(sin(2*PI*90*t)+0.6*sin(2*PI*140*t))*exp(-14*t)",0.3,E['k3']+0.95,0.6)  # PAID stamp
+for q in ['q0','q1','q2']: sfx("sin(2*PI*(700+500*t)*t)*exp(-8*t)",0.2,E[q],0.25)
+if 'cta' in E: sfx("sin(2*PI*(300+900*t)*t)*0.4",0.4,E['cta'],0.25)
+f.append(''.join(lab)+f"amix=inputs={len(lab)}:normalize=0,apad,atrim=0:{T:.2f},alimiter=limit=0.95[a]")
+subprocess.run(['ffmpeg','-y','-v','error','-i','silent.mp4',*inp,'-filter_complex',';'.join(f),'-map','0:v','-map','[a]','-c:v','libx264','-crf','19','-pix_fmt','yuv420p','-profile:v','high','-level','4.1','-c:a','aac','-b:a','160k','-ar','44100','-shortest','-movflags','+faststart','final.mp4'],check=True)
