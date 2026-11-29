@@ -68,3 +68,9 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Host look: `hairLongBack` + `hairSidePart` + over-ear `headphones` (coral), mustard shirt + `collarTrim`. Phone hand at [190,90] (y<200 → arm in front of torso).
 - build: per scene E.pN/tN (=p+max(1.6,0.6·D))/kN (=t+0.8); E.q0..q2 for the KYC rows. Mix: typing ticks every 90 ms during autofill, click, double beep, stamp thud.
 - Audio ~38 s raw → pauses compressed (stop_silence 0.15) + atempo 1.08–1.26 → 34.2 s. Voices: Kore, Zephyr (host Yalda).
+2026-11-29 REEL variant "dutyfree" (scene_/build_/mix_2026-11-29-dutyfree.*), mode حضوری, airport duty-free shop before a flight (same flow/timeline as grocery-tap):
+- `bgDutyFree()` (navy terminal ceiling + spot lights, "Sky Duty Free" sign at y≈170, sunset window band y 890–1160 with taxiing `plane()` in `#planeG`, perfume/chocolate shelf strip y 1174–1300),
+  `gateBoard(t)` blinking "GATE B12 / BOARDING" in `#gateG` (drawn AFTER the window mullions, otherwise they cut the text), glass display counter with perfume bottles + gift box + "CHOCO" box.
+- Looks: `hairWave` + glasses + `neckPillow` (travel pillow, via the apron slot so the neck covers its top) for Daniyal, `scarfBack/scarfFront('#0CA678')` for Shirin, cashier `hairSlick` + `vestNavy` (red bow tie + name tag).
+  `giftBag(h)` "DUTY FREE" bag held in the left hand (hand y 160 → arms drawn in front).
+- Audio: pauses compressed (stop_silence 0.15) + atempo 1.10 → 37.5 s. Voices: Kore, Puck (Daniyal), Leda (Shirin), Orus (cashier).
