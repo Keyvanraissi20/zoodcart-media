@@ -74,3 +74,10 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Looks: `hairWave` + glasses + `neckPillow` (travel pillow, via the apron slot so the neck covers its top) for Daniyal, `scarfBack/scarfFront('#0CA678')` for Shirin, cashier `hairSlick` + `vestNavy` (red bow tie + name tag).
   `giftBag(h)` "DUTY FREE" bag held in the left hand (hand y 160 → arms drawn in front).
 - Audio: pauses compressed (stop_silence 0.15) + atempo 1.10 → 37.5 s. Voices: Kore, Puck (Daniyal), Leda (Shirin), Orus (cashier).
+2026-11-30 STORY variant "campus" (scene_story_campus.html + build_story_campus.py + mix_story_campus.py), format F4 "می‌دونستی؟" quiz, mode حضوری, university canteen abroad (exchange students):
+- `bgCanteen()` (mint wall + tile band, wide window y 900–1220 onto campus: generic columned hall, lawn, trees, clouds; "Uni Canteen" sign at y≈955, teal hanging lamps). Front: steel counter (y 1290+) with `tray(x,y,sc)` (salad plate, juice box, apple) + small counter `posTerminal(545,1172,0.46,state)` mirroring the panel POS state.
+- Raha's phone hand is redrawn in the #fx layer during the tap so it stays above the counter POS. Confetti from the counter at E.ok.
+- Panel pages: quiz hook (big "?" + فقط آنلاین / حضوری هم buttons), myth card «کارت مجازی فقط به درد خرید اینترنتی می‌خوره!» + stamp, Wallet (card slides in → Ready to tap, Google Pay / Apple Pay pills), POS close-up (Tap → Processing → Approved + phone right of the terminal),
+  `placeBadge(x,y,k,icon 'cup'|'bag'|'plane',label,color)` ×3 (کافه/فروشگاه/سفر) + "Visa contactless" pill with arcs. `TR()` = centered rtl svg text helper.
+- Looks: Sepehr `hairCurlyBlack` + glasses + `varsityTrim` (blue varsity jacket), Raha `ponyBackHigh`/`ponyFront` (high ponytail, yellow clip) + `backpackStrap`.
+- Audio ~44 s raw → pauses compressed (stop_silence 0.15) + atempo 1.22–1.32 → 34.4 s (near the 35 s limit: keep future scripts to ~6 short lines). Voices: Kore, Fenrir (Sepehr), Aoede (Raha).
