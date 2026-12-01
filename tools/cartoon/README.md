@@ -89,3 +89,9 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Looks: Mahsa `hairPixie` + straw `sunHat` (in hairSvg) + yellow `scarfNeck` + earrings in extra; receptionist `hairSideBald` + `mustache` + glasses + `vestBurgundy` (gold name tag). Lead's phone hand redrawn in #fx during the tap (hand [330,90] reaches the counter POS).
 - build: E.b/bt/bk/bp (checkout start/click/booked/boarding pass), w1, c (receptionist line), p/tap/ok, cta. Mix: typing ticks, click + double beep on booking, PAID thud, reception bell ding, tap click + approval beep.
 - Audio: pauses compressed (stop_silence 0.15) + atempo 1.08 (1.14 on the 2 longest) → 31.7 s with 6 short lines. Voices: Kore, Leda (Mahsa), Charon (receptionist).
+2026-12-01 REEL variant "gift-park" (scene_/build_/mix_2026-12-01-gift-park.*), mode آنلاین, two friends on a park bench on an autumn afternoon, sending an international gift card abroad from a phone (same flow/timeline as game-sofa):
+- `bgPark()` (sky gradient + sun glow, clouds, far city silhouette, 2-tone grass, `tree(x,y,sc,c1,c2)` autumn trees, lamp post, sand path, leaves on grass, wooden bench back behind the characters),
+  `benchFront(t)` (seat slats, iron arms/legs, steaming paper cup, tote bag), `legs(x,pantsCol,shoeCol)` drawn before the bench (seated characters seen from the front), `leaves(t)` falling leaves in #front.
+- Seated on a bench: rest hands at y 300 (hidden behind the seat; 400 showed hands under the bench). `giftArt()` (teal box with ribbon + bow, "GIFT CARD" on a dark plate), `envelope(x,y,sc)` flying across while "Sending gift card..." → "Sent to Nazanin".
+- Looks: Mehrnaz `hairLongSide`/`hairLongBack` + `knitScarf` (apron slot) + gold earrings in extra; Arman `hairCurlyBrown` + `stubble` + `jacketZip` (green jacket).
+- Audio ~41 s raw → pauses compressed (stop_silence 0.15) + atempo 1.12–1.24 → 37.8 s (CTA tail 0.45 s). Voices: Kore, Aoede (Mehrnaz), Charon (Arman).
