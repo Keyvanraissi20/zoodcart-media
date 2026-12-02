@@ -95,3 +95,12 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Seated on a bench: rest hands at y 300 (hidden behind the seat; 400 showed hands under the bench). `giftArt()` (teal box with ribbon + bow, "GIFT CARD" on a dark plate), `envelope(x,y,sc)` flying across while "Sending gift card..." → "Sent to Nazanin".
 - Looks: Mehrnaz `hairLongSide`/`hairLongBack` + `knitScarf` (apron slot) + gold earrings in extra; Arman `hairCurlyBrown` + `stubble` + `jacketZip` (green jacket).
 - Audio ~41 s raw → pauses compressed (stop_silence 0.15) + atempo 1.12–1.24 → 37.8 s (CTA tail 0.45 s). Voices: Kore, Aoede (Mehrnaz), Charon (Arman).
+2026-12-02 STORY variant "kitchen" (scene_story_kitchen.html + build_story_kitchen.py + mix_story_kitchen.py), format F1 dialogue, mode آنلاین, home kitchen breakfast (father + daughter, AI tool subscription):
+- `bgKitchen(t)` (upper wooden cabinets in the top zone y 0–260, sunny window y 900–1200 left with drifting clouds + hills + light beam, white tiled backsplash y 1220–1290, wall clock with moving hands right, jar shelf + red kettle with steam).
+  Front: wooden breakfast table (y 1288+), shared `laptopBack(x,y,sc,lit 0|1|2)` in the middle (lit 2 = green glow on success, generic grey logo), `teaGlass(x,y,sc)` tea glasses with steam, bread basket, jam jar, teapot.
+- Panel pages: hook/fail = custom checkout with "BANK CARD •••• 1290", Subscribe press (E.btn) → spinner → red "Card not accepted" banner + field shake (E.x), "?" bubble during hook;
+  HTML zoodcart.ir page (`.zc`: url bar with svg lock, tilted glowing card, `.krow` check rows r1..r3 + "احراز هویت + فاکتور رسمی");
+  studio `checkout()` with `artAI(t)` (invented "Brainy AI · Pro", pulsing sparkle) → "Subscription active"; Wallet phone + Apple Pay / Google Pay pills + yellow "حضوری، توی سفر" pill with `planeIcon(sc,c)` + arcs.
+- Looks: Farhad `hairGreySides` (balding) + `mustacheGrey` + glasses + `cardigan` (apron slot, blue); Donya `hairBraidBack`/`hairBraidFront` + `braidFront` side braid over the shoulder (in extra) + `hoopEarrings`, teal shirt; hook: Donya holds a tea glass (hand y 150).
+  Typing pose: handR [190,215±8], handL [-50,180∓8] (one hand y<200 so arms draw in front of the torso).
+- Audio ~33 s raw: pauses compressed (stop_silence 0.15) + atempo 1.08×1.13 (narrator CTA 1.08 only) → 31.9 s. Voices: Kore, Orus (Farhad), Zephyr (Donya). SFX: typing ticks, clicks, error buzz, check ticks, success double beep.

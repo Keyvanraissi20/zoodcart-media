@@ -1,0 +1,325 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- 2026-12-02 STORY variant "kitchen" (1080x1920, safe zone y 250..1600): F1 dialogue mini-story, mode آنلاین.
+     bgKitchen(t) home kitchen on a sunny morning (upper cabinets, window with sun + plants, tiled backsplash, wall clock, steaming kettle),
+     breakfast table front (wood top, shared laptop back view in the middle, tea glasses, bread basket, jam jar, teapot),
+     father Farhad (grey sides, glasses, cardigan) + daughter Donya (side braid). Panel: AI subscription checkout failing with a bank card,
+     zoodcart.ir page (HTML check rows), checkout with zoodcart Visa -> Subscription active, Wallet + Apple Pay / Google Pay + travel. -->
+<style>
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Medium.ttf);font-weight:500}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Bold.ttf);font-weight:700}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Black.ttf);font-weight:900}
+svg text{direction:ltr;unicode-bidi:embed}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1A1A12;font-family:Vaz,sans-serif}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#panel{position:absolute;left:80px;top:270px;width:920px;height:640px;border-radius:40px;background:#F7F5FF;box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden;transform-origin:50% 0%}
+#hdr{position:absolute;left:0;right:0;top:0;height:104px;background:#1E1440;display:flex;align-items:center;justify-content:center;gap:20px;direction:rtl}
+.stp{font-size:30px;font-weight:900;color:#1E1440;background:#FFD43B;border-radius:999px;padding:2px 24px}
+.ht{font-size:40px;font-weight:900;color:#fff}
+.pg{position:absolute;left:0;top:104px;width:920px;height:536px;opacity:0}
+.card{width:500px;height:300px;border-radius:30px;background:linear-gradient(135deg,#9F67FF 0%,#7C3AED 45%,#4C1D95 100%);position:relative;box-shadow:0 20px 50px rgba(124,58,237,.5);direction:ltr;text-align:left;overflow:hidden}
+.card .chip{position:absolute;left:44px;top:108px;width:76px;height:56px;border-radius:12px;background:linear-gradient(135deg,#FFE29A,#D4A537)}
+.card .nm{position:absolute;left:44px;top:32px;font-size:34px;font-weight:900;color:#fff}
+.card .vt{position:absolute;right:40px;top:40px;font-size:22px;font-weight:700;color:#E9DDFF;letter-spacing:3px}
+.card .num{position:absolute;left:44px;bottom:40px;font-size:32px;font-weight:700;color:#fff;letter-spacing:4px}
+.card .vs{position:absolute;right:40px;bottom:32px;font-size:44px;font-weight:900;font-style:italic;color:#fff}
+.zc{direction:rtl;position:absolute;inset:0}
+.zc .url{position:absolute;left:40px;right:40px;top:24px;height:60px;border-radius:30px;background:#fff;border:3px solid #D0BFFF;direction:ltr;font-size:30px;font-weight:700;color:#1E1440;padding:6px 26px}
+.zc .url b{color:#2F9E44}
+.krow{display:flex;align-items:center;gap:18px;font-size:34px;font-weight:900;color:#1E1440;margin-bottom:26px;white-space:nowrap}
+.krow i{display:inline-flex;width:58px;height:58px;border-radius:50%;background:#2F9E44;color:#fff;font-style:normal;align-items:center;justify-content:center}
+#subs{position:absolute;left:50px;right:50px;top:1335px;direction:rtl;text-align:center}
+.sb{display:inline-block;background:rgba(30,25,15,.86);border-radius:30px;padding:20px 34px 24px;border:3px solid rgba(255,212,59,.4);max-width:980px}
+.who{display:inline-block;font-size:28px;font-weight:900;color:#fff;border-radius:999px;padding:4px 22px;margin-bottom:6px}
+.tx{font-size:44px;font-weight:700;color:#fff;line-height:1.5}
+#cta{background:linear-gradient(180deg,#0B0820,#1A1035);direction:rtl;text-align:center;opacity:0}
+.glow{position:absolute;border-radius:50%;filter:blur(120px);background:#7C3AED}
+.pill{display:inline-block;background:#7C3AED;color:#fff;font-weight:700;border-radius:999px}
+.opill{display:inline-block;border:5px solid #C4A7FF;color:#C4A7FF;font-weight:700;border-radius:999px}
+.tags{display:flex;justify-content:center;gap:18px;margin-top:40px;direction:rtl}
+.tags span{font-size:40px;font-weight:900;color:#1E1440;background:#FFD43B;border-radius:999px;padding:6px 30px}
+</style></head>
+<body><div id="stage">
+<svg id="room" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="chars" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="front" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="panel">
+  <div id="hdr"><span class="stp" id="stp"></span><span class="ht" id="ht"></span></div>
+  <div class="pg" id="pgFail" style="background:linear-gradient(180deg,#F8F9FA,#E9ECEF)"><svg id="failSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgZc" style="background:linear-gradient(180deg,#F3F0FF,#E5DBFF)"><div class="zc">
+    <div class="url"><svg width="26" height="30" viewBox="0 0 26 30" style="vertical-align:-3px"><rect x="2" y="12" width="22" height="16" rx="4" fill="#2F9E44"/><path d="M7 12 V8 A6 6 0 0 1 19 8 V12" stroke="#2F9E44" stroke-width="4" fill="none"/></svg> zoodcart.ir</div>
+    <div id="zcCard" class="card" style="position:absolute;left:40px;top:130px;width:400px;height:240px;border-radius:26px"><div class="nm" style="font-size:30px">zoodcart</div><div class="vt" style="font-size:18px">VIRTUAL CARD</div><div class="chip" style="top:86px;width:64px;height:48px"></div><div class="num" style="font-size:26px;bottom:30px">•••• 4826</div><div class="vs" style="font-size:38px;bottom:24px">VISA</div></div>
+    <div style="position:absolute;right:30px;top:130px;width:450px">
+      <div class="krow" id="r1"><i>&#10003;</i>خرید آنلاین ویزا کارت</div>
+      <div class="krow" id="r2"><i>&#10003;</i>شارژ با ریال</div>
+      <div class="krow" id="r3"><i>&#10003;</i>پرداخت سایت‌های خارجی</div>
+    </div>
+    <div id="zcKyc" style="position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:30px;font-weight:700;color:#5F3DC4">احراز هویت + فاکتور رسمی</div>
+  </div></div>
+  <div class="pg" id="pgPay" style="background:linear-gradient(180deg,#FFFFFF,#F1F3F5)"><svg id="paySvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgWal" style="background:linear-gradient(180deg,#E7F5FF,#C5F6FA)"><svg id="walSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+</div>
+<svg id="fx" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="subs"></div>
+<div id="cta" class="layer">
+  <div class="glow" style="left:-250px;top:250px;width:800px;height:800px;opacity:.45"></div>
+  <div class="glow" style="left:550px;top:1050px;width:750px;height:750px;opacity:.35"></div>
+  <div style="position:absolute;left:0;right:0;top:320px" id="ctain">
+    <div class="pill" style="font-size:50px;padding:16px 50px">ویزا کارت مجازی زودکارت</div>
+    <div class="tags"><span>آنلاین</span><span>حضوری</span><span>سفر</span></div>
+    <div class="card" style="margin:60px auto 0;transform:rotate(-6deg)"><div class="nm">zoodcart</div><div class="vt">VIRTUAL CARD</div><div class="chip"></div><div class="num">•••• 4826</div><div class="vs">VISA</div></div>
+    <div style="font-size:150px;font-weight:900;color:#fff;direction:ltr;margin-top:50px;line-height:1.1">zoodcart.ir</div>
+    <div style="font-size:54px;color:#BEBACD;font-weight:500;margin-top:14px">ثبت سفارش آنلاین</div>
+    <div class="opill" style="font-size:50px;padding:12px 70px;margin-top:36px">لینک در بیو</div>
+  </div>
+</div>
+</div>
+<script>
+const C = window.CUES; const AMP = window.AMPS; const FPS=30;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const L=(p,q,x)=>[lerp(p[0],q[0],x),lerp(p[1],q[1],x)];
+function amp(key,t){const c=C.cues[key]; if(!c) return 0; const s=c[0],d=c[1]; if(t<s||t>s+d) return 0; const a=AMP[key]; const i=Math.floor((t-s)*FPS); return a[Math.min(i,a.length-1)]||0}
+const $=id=>document.getElementById(id);
+const E=C.ev;
+const T=(x,y,s,f,c,w,a)=>`<text x="${x}" y="${y}" ${a?`text-anchor="${a}"`:''} font-family="Vaz" font-weight="${w||900}" font-size="${s}" fill="${c||'#fff'}">${f}</text>`;
+const CARDTXT='VISA •••• 4826';
+// ---------- character engine (copied from scene.html) ----------
+function arm(sh,hand,col,skin,thumb,point){
+ let s=`<path d="M${sh[0]} ${sh[1]} Q ${(sh[0]+hand[0])/2+(sh[0]<0?-40:40)} ${(sh[1]+hand[1])/2+30} ${hand[0]} ${hand[1]}" stroke="${col}" stroke-width="58" fill="none" stroke-linecap="round"/>`;
+ s+=`<circle cx="${hand[0]}" cy="${hand[1]}" r="32" fill="${skin}"/>`;
+ if(thumb) s+=`<rect x="${hand[0]-9}" y="${hand[1]-62}" width="18" height="40" rx="9" fill="${skin}"/>`;
+ if(point) s+=`<rect x="${hand[0]-70}" y="${hand[1]-9}" width="50" height="18" rx="9" fill="${skin}"/>`;
+ return s;
+}
+function character(o){
+ const sk=o.skin, dk=o.skinDark;
+ let s=`<g transform="translate(${o.x},${o.y}) scale(${o.sc||1}) rotate(${o.rot||0})">`+(o.hairBack||'');
+ const tl=o.torso||340;
+ const back = o.handL[1]>200 && o.handR[1]>200;
+ const arms = arm([-120,175],o.handL,o.shirt2,sk,false,o.pointL)+arm([120,175],o.handR,o.shirt2,sk,o.thumbR,false)+(o.hold||'');
+ if(back) s+=arms;
+ s+=`<path d="M -160 ${tl} Q -165 160 -70 130 L 70 130 Q 165 160 160 ${tl} Z" fill="${o.shirt}"/>`;
+ s+=`<path d="M -70 132 Q 0 210 70 132" fill="none" stroke="${o.shirt2}" stroke-width="16" stroke-linecap="round"/>`;
+ s+=(o.apron||'');
+ s+=`<rect x="-30" y="78" width="60" height="62" rx="20" fill="${dk}"/>`;
+ if(!back) s+=arms;
+ s+=`<circle cx="-100" cy="12" r="22" fill="${dk}"/><circle cx="100" cy="12" r="22" fill="${dk}"/>`;
+ s+=`<ellipse cx="0" cy="0" rx="104" ry="108" fill="${sk}"/>`;
+ s+=o.hairSvg;
+ const ey=o.blink?2:24, lx=o.lookx||0, ly=o.looky||0;
+ for(const ex of [-38,38]){
+   s+=`<ellipse cx="${ex}" cy="2" rx="19" ry="${ey}" fill="#fff"/>`;
+   if(!o.blink) s+=`<circle cx="${ex+lx}" cy="${4+ly}" r="11" fill="#1B1430"/><circle cx="${ex+lx+4}" cy="${ly-1}" r="3.5" fill="#fff"/>`;
+ }
+ if(o.glasses) s+=`<g fill="none" stroke="#1B1430" stroke-width="6"><circle cx="-38" cy="2" r="30"/><circle cx="38" cy="2" r="30"/><path d="M-8 -2 L8 -2"/></g>`;
+ const B={neutral:[-40,-40],angry:[-26,-46],sad:[-52,-34],up:[-60,-56],happy:[-48,-44]}[o.brow];
+ s+=`<path d="M -60 ${B[1]} L -18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/><path d="M 60 ${B[1]} L 18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/>`;
+ s+=`<circle cx="-62" cy="40" r="16" fill="#FF8787" opacity=".35"/><circle cx="62" cy="40" r="16" fill="#FF8787" opacity=".35"/>`;
+ if(o.beard) s+=o.beard;
+ const op=o.open||0, m=o.mouth;
+ if(op>0.06){
+   const h=10+44*Math.min(1,op*1.4);
+   s+=`<path d="M -34 48 Q 0 ${48+h*1.5} 34 48 Z" fill="#5C1A1A"/><path d="M -18 ${48+h*0.9} Q 0 ${48+h*1.3} 18 ${48+h*0.9} Q 0 ${48+h*0.6} -18 ${48+h*0.9}Z" fill="#FF6B6B"/>`;
+ } else if(m==='smile') s+=`<path d="M -30 46 Q 0 74 30 46" stroke="#5C1A1A" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ else if(m==='big') s+=`<path d="M -40 42 Q 0 108 40 42 Z" fill="#5C1A1A"/><path d="M -20 74 Q 0 92 20 74 Q 0 66 -20 74Z" fill="#FF6B6B"/>`;
+ else if(m==='o') s+=`<ellipse cx="0" cy="58" rx="14" ry="18" fill="#5C1A1A"/>`;
+ else s+=`<path d="M -22 56 L 22 56" stroke="#5C1A1A" stroke-width="9" stroke-linecap="round"/>`;
+ s+=(o.extra||'');
+ return s+'</g>';
+}
+function sparkles(t){let s='';const P=[[-150,-120],[150,-140],[-170,40],[170,20],[0,-190]];P.forEach((p,i)=>{const k=0.6+0.4*Math.sin(t*8+i*1.7);s+=`<path transform="translate(${p[0]},${p[1]}) scale(${k})" d="M0 -26 Q 4 -4 26 0 Q 4 4 0 26 Q -4 4 -26 0 Q -4 -4 0 -26Z" fill="#FFD43B"/>`});return s}
+function arcs(x,y,k,col,rot){let s=`<g transform="translate(${x},${y}) rotate(${rot||0})" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round">`;for(let i=0;i<3;i++){const r=26+i*24;const o=clamp(k*3-i,0,1);s+=`<path d="M ${r*0.5} ${-r*0.87} A ${r} ${r} 0 0 1 ${r*0.5} ${r*0.87}" opacity="${o}"/>`}return s+'</g>'}
+// ---------- POS terminal (reusable): state 0 tap, 1 processing, 2 approved ----------
+function posTerminal(x,y,sc,state,t){
+ let scr='';
+ if(state===0) scr=`<text x="0" y="-40" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="34" fill="#fff">Tap</text>`+arcs(-14,10,(t*1.5)%1,'#C4A7FF',0);
+ else if(state===1) scr=`<g transform="translate(0,-14) rotate(${t*500})"><circle r="30" stroke="rgba(255,255,255,.3)" stroke-width="8" fill="none"/><path d="M0 -30 A30 30 0 0 1 30 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="24" fill="#fff">Processing</text>`;
+ else scr=`<circle cx="0" cy="-14" r="40" fill="#2F9E44"/><path d="M-18 -14 L-5 0 L20 -28" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="28" fill="#8CE99A">Approved</text>`;
+ let keys='';for(let r=0;r<3;r++)for(let c=0;c<3;c++)keys+=`<rect x="${-66+c*48}" y="${130+r*36}" width="40" height="28" rx="7" fill="#495057"/>`;
+ return `<g transform="translate(${x},${y}) scale(${sc})"><rect x="-100" y="-130" width="200" height="380" rx="34" fill="#343A40"/><rect x="-82" y="-110" width="164" height="210" rx="16" fill="${state===2?'#0B3D1E':'#1E1440'}"/>${scr}${keys}</g>`;
+}
+function phoneBig(x,y,rot,lit){return `<g transform="translate(${x},${y}) rotate(${rot})"><rect x="-90" y="-170" width="180" height="340" rx="32" fill="#1E1E2E"/><rect x="-78" y="-156" width="156" height="312" rx="24" fill="#0F0B1E"/>
+ <rect x="-30" y="-150" width="60" height="14" rx="7" fill="#1E1E2E"/>
+ <g transform="translate(0,-40)"><rect x="-66" y="-42" width="132" height="84" rx="12" fill="#7C3AED"/><text x="-52" y="-12" font-family="Vaz" font-weight="900" font-size="16" fill="#fff">zoodcart</text><text x="50" y="30" text-anchor="end" font-family="Vaz" font-weight="900" font-style="italic" font-size="20" fill="#fff">VISA</text></g>
+ <text x="0" y="70" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="18" fill="${lit?'#8CE99A':'#C4A7FF'}">${lit?'Done':'Hold near reader'}</text></g>`}
+function sweat(x,y,t){const k=(t*1.4)%1;return `<path transform="translate(${x},${y+k*30})" d="M0 -22 Q 14 0 0 10 Q -14 0 0 -22Z" fill="#74C0FC" opacity="${1-k}"/>`}
+function phoneHold(h,glow,skin){return `<g transform="translate(${h[0]},${h[1]-40}) rotate(-12)"><rect x="-34" y="-62" width="68" height="124" rx="14" fill="#1E1E2E"/><rect x="-28" y="-54" width="56" height="106" rx="9" fill="${glow?'#7C3AED':'#4C1D95'}"/><rect x="-22" y="-20" width="44" height="28" rx="5" fill="#C4A7FF"/></g><circle cx="${h[0]}" cy="${h[1]+10}" r="30" fill="${skin}"/>`}
+function checkout(o,t){
+ const fg=o.dark?'#fff':'#1E1440', mut=o.dark?'#ADB5BD':'#6C757D', fld=o.dark?'#2A2A2A':'#fff';
+ let s=`<g transform="translate(50,40)">${o.art}</g>`;
+ s+=T(290,96,46,o.title,fg)+T(290,146,30,o.sub,mut,700);
+ if(o.chip) s+=o.chip;
+ // card field with typed autofill
+ const tk=seg(t,o.p+.5,o.tp-.5), n=Math.round(tk*CARDTXT.length);
+ s+=`<rect x="290" y="210" width="580" height="86" rx="18" fill="${fld}" stroke="${tk>0&&tk<1?'#7C3AED':(o.dark?'#444':'#CED4DA')}" stroke-width="4"/>`;
+ s+=n>0?T(318,266,34,CARDTXT.slice(0,n)+(tk<1&&Math.floor(t*4)%2?'|':''),fg,700):T(318,266,32,'Card number',mut,500);
+ s+=`<rect x="760" y="232" width="86" height="42" rx="8" fill="#7C3AED"/>`+T(803,262,20,'zoodcart','#fff',900,'middle');
+ // button: idle -> processing -> done
+ const st=t<o.tp?0:(t<o.k?1:2), press=(t>=o.tp&&t<o.tp+.15)?.96:1;
+ s+=`<g transform="translate(580,380) scale(${press})"><rect x="-290" y="-46" width="580" height="92" rx="46" fill="${st===2?'#2F9E44':'#7C3AED'}"/>`;
+ if(st===0) s+=T(0,14,38,o.btn,'#fff',900,'middle');
+ else if(st===1) s+=`<g transform="rotate(${t*500})"><circle r="22" stroke="rgba(255,255,255,.3)" stroke-width="7" fill="none"/><path d="M0 -22 A22 22 0 0 1 22 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+ else s+=`<path d="M-200 0 L-188 12 L-166 -12" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`+T(14,14,36,o.okTxt,'#fff',900,'middle');
+ s+='</g>';
+ if(t>=o.tp&&t<o.tp+.5){const r=(t-o.tp)/.5;s+=`<circle cx="620" cy="390" r="${30+r*90}" fill="none" stroke="#C4A7FF" stroke-width="6" opacity="${1-r}"/>`}
+ // cursor
+ const ck=ease(seg(t,o.tp-.6,o.tp-.05)); const cx=lerp(880,620,ck), cy=lerp(520,392,ck);
+ if(t<o.k) s+=`<path transform="translate(${cx},${cy})" d="M0 0 L0 44 L12 32 L22 54 L31 50 L21 29 L38 29Z" fill="#fff" stroke="#111" stroke-width="3"/>`;
+ return s;
+}
+// ---------- home kitchen on a sunny morning (reusable): bgKitchen(t) ----------
+function bgKitchen(t){
+ let s=`<defs><linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A5D8FF"/><stop offset="1" stop-color="#FFF3BF"/></linearGradient>
+ <radialGradient id="ksun"><stop offset="0" stop-color="#FFF3BF" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3BF" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="#D8EAD3"/>`;
+ // upper cabinets (decorative top zone)
+ s+=`<rect x="0" y="0" width="1080" height="250" fill="#F1E3C8"/>`;
+ for(let i=0;i<4;i++){const x=20+i*265; s+=`<rect x="${x}" y="20" width="245" height="210" rx="14" fill="#E9D5AE" stroke="#C9A96E" stroke-width="5"/><rect x="${x+20}" y="40" width="205" height="170" rx="10" fill="none" stroke="#C9A96E" stroke-width="3"/><rect x="${x+110}" y="190" width="26" height="8" rx="4" fill="#8D6E63"/>`}
+ s+=`<rect x="0" y="246" width="1080" height="14" fill="#C9A96E"/>`;
+ // window (left) with morning sun, sill plants
+ const wx=60,wy=900,ww=380,wh=300;
+ s+=`<rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" fill="url(#ksky)"/>`;
+ s+=`<circle cx="${wx+280}" cy="${wy+90}" r="${90+6*Math.sin(t*2)}" fill="url(#ksun)"/><circle cx="${wx+280}" cy="${wy+90}" r="38" fill="#FFD43B"/>`;
+ for(const [x,y,r] of [[wx+70,wy+70,26],[wx+100,wy+60,32],[wx+130,wy+72,24]]) s+=`<circle cx="${x+((t*8)%40)}" cy="${y}" r="${r}" fill="#fff" opacity=".9"/>`;
+ s+=`<path d="M${wx} ${wy+wh-60} Q${wx+120} ${wy+wh-110} ${wx+220} ${wy+wh-70} T${wx+ww} ${wy+wh-80} V${wy+wh} H${wx}Z" fill="#8CE99A"/>`;
+ s+=`<rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" fill="none" stroke="#FFFFFF" stroke-width="18"/><path d="M${wx+ww/2} ${wy} V${wy+wh} M${wx} ${wy+wh/2} H${wx+ww}" stroke="#FFFFFF" stroke-width="10"/>`;
+ s+=`<rect x="${wx-20}" y="${wy+wh}" width="${ww+40}" height="20" rx="6" fill="#F8F9FA"/>`;
+ // window light beam
+ s+=`<path d="M${wx+ww} ${wy} L${wx+ww+260} ${wy+380} L${wx+ww+60} ${wy+420} L${wx+ww} ${wy+wh}Z" fill="#FFF9DB" opacity=".25"/>`;
+ // backsplash tiles band
+ for(let x=0;x<1080;x+=60) for(let y=1220;y<1290;y+=35) s+=`<rect x="${x+((Math.round(y/35))%2?30:0)}" y="${y}" width="58" height="33" fill="#FFFFFF" stroke="#C3FAE8" stroke-width="2"/>`;
+ // wall clock (right)
+ const hr=(t*0.5), mn=t*6;
+ s+=`<g transform="translate(900,980)"><circle r="78" fill="#fff" stroke="#8D6E63" stroke-width="10"/>${[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<rect x="-3" y="-66" width="6" height="${i%3?8:16}" fill="#495057" transform="rotate(${i*30})"/>`).join('')}
+  <path d="M0 0 L0 -36" stroke="#212529" stroke-width="8" stroke-linecap="round" transform="rotate(${300+hr})"/><path d="M0 0 L0 -56" stroke="#212529" stroke-width="5" stroke-linecap="round" transform="rotate(${mn*6})"/><circle r="7" fill="#E8590C"/></g>`;
+ // shelf with jars (right, above the clock line)
+ s+=`<rect x="700" y="1150" width="340" height="14" rx="5" fill="#8D6E63"/>`;
+ [[740,'#FFA94D'],[800,'#FF8787'],[860,'#FFD43B'],[920,'#69DB7C']].forEach(([x,c],i)=>{s+=`<rect x="${x-22}" y="${1094+i%2*8}" width="44" height="${56-i%2*8}" rx="8" fill="${c}" opacity=".9"/><rect x="${x-24}" y="${1088+i%2*8}" width="48" height="12" rx="4" fill="#8D6E63"/>`});
+ // kettle on the shelf end with steam
+ s+=`<g transform="translate(1000,1112)"><path d="M-30 38 Q-34 -8 0 -12 Q34 -8 30 38Z" fill="#E03131"/><rect x="-10" y="-22" width="20" height="10" rx="4" fill="#212529"/><path d="M28 6 Q48 0 52 -16" stroke="#E03131" stroke-width="8" fill="none" stroke-linecap="round"/></g>`;
+ for(let i=0;i<3;i++){const k=((t*.6+i/3)%1); s+=`<path d="M${1052+Math.sin(k*8+i)*8} ${1090-k*120} q10 -14 0 -28" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" opacity="${(1-k)*.7}"/>`}
+ s+=`<rect y="1288" width="1080" height="640" fill="#8D6E63"/>`;
+ return s;
+}
+// ---------- looks (2026-12-02 kitchen story) ----------
+const hairGreySides=`<path d="M -108 20 Q -116 -60 -84 -86 Q -70 -40 -96 30Z M 108 20 Q 116 -60 84 -86 Q 70 -40 96 30Z" fill="#CED4DA"/><path d="M -70 -96 Q 0 -120 70 -96" stroke="#DEE2E6" stroke-width="10" fill="none" stroke-linecap="round" opacity=".8"/>`;
+const mustacheGrey=`<path d="M -40 40 Q -20 24 0 36 Q 20 24 40 40 Q 20 54 0 46 Q -20 54 -40 40Z" fill="#ADB5BD"/>`;
+const cardigan=`<path d="M -160 340 Q -165 160 -70 130 L -18 340Z M 160 340 Q 165 160 70 130 L 18 340Z" fill="#5C7CFA"/><circle cx="-26" cy="230" r="7" fill="#364FC7"/><circle cx="-24" cy="290" r="7" fill="#364FC7"/>`;
+const hairBraidBack=`<path d="M -124 20 Q -146 -150 0 -146 Q 146 -150 124 20 Q 120 90 100 120 L -100 120 Q -120 90 -124 20Z" fill="#3B2314"/>`;
+const hairBraidFront=`<path d="M -112 30 Q -124 -136 0 -134 Q 124 -136 112 30 Q 108 -30 84 -60 Q 20 -40 -40 -78 Q -60 -40 -100 -30 Q -110 -10 -112 30Z" fill="#3B2314"/><circle cx="96" cy="-70" r="14" fill="#20C997"/>`;
+const braidFront=(()=>{let s='';for(let i=0;i<5;i++)s+=`<ellipse cx="${104-i*4}" cy="${80+i*40}" rx="${26-i*2}" ry="24" fill="#3B2314" stroke="#2A170C" stroke-width="3"/>`;return s+`<rect x="74" y="262" width="30" height="12" rx="6" fill="#20C997"/><path d="M80 274 Q88 300 92 274" fill="#3B2314"/>`})();
+const hoopEarrings=`<circle cx="-102" cy="40" r="12" fill="none" stroke="#FCC419" stroke-width="4"/><circle cx="102" cy="40" r="12" fill="none" stroke="#FCC419" stroke-width="4"/>`;
+function teaGlass(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc||1})"><ellipse cx="0" cy="38" rx="34" ry="8" fill="#ADB5BD"/><path d="M-20 -30 Q-26 6 -14 34 L14 34 Q26 6 20 -30Z" fill="#fff" opacity=".55" stroke="#fff" stroke-width="3"/><path d="M-21 -10 Q-24 10 -14 32 L14 32 Q24 10 21 -10Z" fill="#C2410C" opacity=".85"/></g>`}
+function laptopBack(x,y,sc,lit){return `<g transform="translate(${x},${y}) scale(${sc})"><path d="M-150 0 L-130 -190 L130 -190 L150 0Z" fill="#ADB5BD"/><path d="M-140 -6 L-122 -182 L122 -182 L140 -6Z" fill="#CED4DA"/><g transform="translate(0,-96)"><circle r="22" fill="#868E96"/></g>${lit?`<ellipse cx="0" cy="-200" rx="160" ry="14" fill="${lit===2?'#8CE99A':'#C4A7FF'}" opacity=".6"/>`:''}<rect x="-170" y="0" width="340" height="16" rx="8" fill="#868E96"/></g>`}
+const artAI=t=>{let s=`<defs><linearGradient id="aai" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4DABF7"/><stop offset="1" stop-color="#7048E8"/></linearGradient></defs><rect width="200" height="200" rx="26" fill="url(#aai)"/>`;
+ const k=1+.08*Math.sin(t*5); s+=`<path transform="translate(92,104) scale(${k})" d="M0 -60 Q8 -8 60 0 Q8 8 0 60 Q-8 8 -60 0 Q-8 -8 0 -60Z" fill="#fff"/><path transform="translate(150,52) scale(${2-k})" d="M0 -20 Q3 -3 20 0 Q3 3 0 20 Q-3 3 -20 0 Q-3 -3 0 -20Z" fill="#FFE066"/>`; return s};
+const TR=(x,y,s,f,c,w)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Vaz" font-weight="${w||900}" font-size="${s}" fill="${c||'#fff'}" style="direction:rtl">${f}</text>`;
+function planeIcon(sc,c){return `<g transform="scale(${sc})"><path d="M-60 6 L40 -6 Q62 -8 62 0 Q62 8 40 6Z M-6 -2 L-30 -46 L-14 -46 L22 -4Z M-6 4 L-30 48 L-14 48 L22 6Z M-52 2 L-64 -22 L-54 -22 L-38 0Z" fill="${c}"/></g>`}
+
+function render(t){
+ $('room').innerHTML=bgKitchen(t);
+ // ---------- panel pages ----------
+ const pages=[['pgFail',0,E.d1],['pgZc',E.d1,E.f2],['pgPay',E.f2,E.d2],['pgWal',E.d2,99]];
+ for(const [id,a,b] of pages){const o=(a===0?1:seg(t,a,a+.3))*(1-seg(t,b,b+.3));$(id).style.opacity=o;$(id).style.transform=`translateX(${(a===0?0:(1-seg(t,a,a+.3)))*-60}px)`}
+ let stp,ht;
+ if(t<E.f1){stp='صبح جمعه';ht='اشتراک ابزار هوش مصنوعی'}
+ else if(t<E.d1){stp='مشکل';ht='کارت قبول نشد!'}
+ else if(t<E.f2){stp='راه‌حل';ht='ویزا کارت زودکارت'}
+ else if(t<E.d2){stp='آنلاین';ht='پرداخت سایت خارجی'}
+ else {stp='تازه';ht='حضوری و توی سفر هم'}
+ $('stp').textContent=stp; $('ht').textContent=ht;
+ const pin=back(seg(t,0,0.55)); $('panel').style.transform=`scale(${0.6+0.4*pin})`; $('panel').style.opacity=seg(t,0,.2);
+ // hook + fail: checkout with an ordinary bank card
+ { let s=`<g transform="translate(50,40)">${artAI(t)}</g>`+T(290,96,46,'Brainy AI · Pro','#1E1440')+T(290,146,30,'AI assistant · monthly plan','#6C757D',700);
+   const sh=(t>E.x&&t<E.x+.5)?Math.sin(t*70)*10:0;
+   s+=`<g transform="translate(${sh},0)"><rect x="290" y="210" width="580" height="86" rx="18" fill="#fff" stroke="${t>E.x?'#E03131':'#CED4DA'}" stroke-width="4"/>`+T(318,266,34,'BANK CARD •••• 1290','#495057',700)+`</g>`;
+   const st=t<E.btn?0:(t<E.x?1:3), press=(t>=E.btn&&t<E.btn+.15)?.96:1;
+   s+=`<g transform="translate(580,380) scale(${press})"><rect x="-290" y="-46" width="580" height="92" rx="46" fill="${st===3?'#ADB5BD':'#7C3AED'}"/>`;
+   if(st===1) s+=`<g transform="rotate(${t*500})"><circle r="22" stroke="rgba(255,255,255,.3)" stroke-width="7" fill="none"/><path d="M0 -22 A22 22 0 0 1 22 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+   else s+=T(0,14,38,'Subscribe','#fff',900,'middle');
+   s+='</g>';
+   const ck=ease(seg(t,E.btn-.7,E.btn-.05)); if(t<E.x) s+=`<path transform="translate(${lerp(880,620,ck)},${lerp(520,392,ck)})" d="M0 0 L0 44 L12 32 L22 54 L31 50 L21 29 L38 29Z" fill="#fff" stroke="#111" stroke-width="3"/>`;
+   if(t>=E.x){const b=back(seg(t,E.x,E.x+.35)); s+=`<g transform="translate(460,${300}) scale(${b})"><rect x="-360" y="-70" width="720" height="140" rx="30" fill="#FFF5F5" stroke="#E03131" stroke-width="6"/><circle cx="-280" cy="0" r="40" fill="#E03131"/><path d="M-298 -18 L-262 18 M-262 -18 L-298 18" stroke="#fff" stroke-width="9" stroke-linecap="round"/>`+T(-210,-6,40,'Card not accepted','#C92A2A',900)+T(-210,40,26,'Try another payment method','#868E96',700)+`</g>`}
+   if(t<E.f1+.3){const q=back(seg(t,.6,1.0))*(1-seg(t,E.btn-.8,E.btn-.5)); if(q>0) s+=`<g transform="translate(160,400) scale(${q*(1+.06*Math.sin(t*9))})"><circle r="70" fill="#1E1440"/>${T(0,32,96,'?','#FFD43B',900,'middle')}</g>`}
+   $('failSvg').innerHTML=s; }
+ // zoodcart page
+ { const k=back(seg(t,E.d1+.1,E.d1+.5)); $('zcCard').style.transform=`scale(${k}) rotate(${-4+Math.sin(t*2)*1.5}deg)`;
+   $('zcCard').style.boxShadow=`0 20px ${50+30*Math.sin(t*4)}px rgba(124,58,237,.6)`;
+   ['r1','r2','r3'].forEach((r,i)=>{const o=seg(t,E['r'+(i+1)],E['r'+(i+1)]+.25);$(r).style.opacity=o;$(r).style.transform=`translateX(${(1-o)*-40}px)`});
+   $('zcKyc').style.opacity=seg(t,E.r3+.4,E.r3+.7); }
+ // pay with zoodcart
+ $('paySvg').innerHTML=checkout({art:artAI(t),title:'Brainy AI · Pro',sub:'AI assistant · monthly plan',btn:'Subscribe',okTxt:'Subscription active',p:E.f2,tp:E.tp,k:E.k},t);
+ // wallet + travel
+ { let w=''; const k=back(seg(t,E.d2+.1,E.d2+.5));
+   w+=`<g transform="translate(200,268) scale(${k*.92})"><rect x="-130" y="-250" width="260" height="500" rx="40" fill="#1E1E2E"/><rect x="-116" y="-234" width="232" height="468" rx="30" fill="#F8F9FA"/>
+    <rect x="-40" y="-226" width="80" height="16" rx="8" fill="#1E1E2E"/>${T(-96,-170,26,'Wallet','#1E1440',900)}
+    <rect x="-96" y="-140" width="192" height="56" rx="12" fill="#ADB5BD"/><rect x="-96" y="-120" width="192" height="56" rx="12" fill="#FFA94D"/>`;
+   const ck=ease(seg(t,E.d2+.5,E.d2+1.1));
+   w+=`<g transform="translate(0,${lerp(140,-10,ck)})"><rect x="-96" y="-60" width="192" height="120" rx="14" fill="#7C3AED"/>${T(-80,-26,22,'zoodcart')}${T(82,46,26,'VISA','#fff',900,'end')}${T(-80,46,18,'•••• 4826','#E9DDFF',700)}</g>`;
+   w+=`<g opacity="${seg(t,E.d2+1.1,E.d2+1.4)}"><circle cx="0" cy="130" r="30" fill="#2F9E44"/><path d="M-13 130 L-3 140 L15 120" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(0,196,26,'Ready to tap','#2B8A3E',900,'middle')}</g></g>`;
+   w+=`<g transform="translate(610,110) scale(${back(seg(t,E.d2+.7,E.d2+1.1))})"><rect x="-180" y="-52" width="360" height="104" rx="52" fill="#1E1440"/>${T(0,15,42,'Apple Pay','#fff',900,'middle')}</g>`;
+   w+=`<g transform="translate(610,240) scale(${back(seg(t,E.d2+.9,E.d2+1.3))})"><rect x="-180" y="-52" width="360" height="104" rx="52" fill="#fff" stroke="#1E1440" stroke-width="6"/>${T(0,15,42,'Google Pay','#1E1440',900,'middle')}</g>`;
+   const pk=back(seg(t,E.d2+1.8,E.d2+2.3));
+   w+=`<g transform="translate(610,400) scale(${pk})"><rect x="-250" y="-58" width="500" height="116" rx="58" fill="#FFD43B"/><g transform="translate(-190,0) rotate(-20)">${planeIcon(.75,'#1E1440')}</g>${arcs(-150,0,(t*1.5)%1,'#7C3AED',0)}${TR(80,16,40,'حضوری، توی سفر','#1E1440',900)}</g>`;
+   $('walSvg').innerHTML=w; }
+
+ // ---------- characters ----------
+ const blink=(off)=>((t+off)%3.4)<0.12;
+ const F={x:250,y:1075,sc:0.9,skin:'#E8B98A',skinDark:'#CF9A66',shirt:'#DBE4FF',shirt2:'#4C6EF5',hairSvg:hairGreySides,beard:mustacheGrey,glasses:true,apron:cardigan,browCol:'#868E96',brow:'neutral',mouth:'smile',lookx:12,looky:8,handL:[-100,400],handR:[100,400]};
+ const D={x:830,y:1080,sc:0.88,skin:'#C68642',skinDark:'#A86B32',shirt:'#20C997',shirt2:'#12B886',hairBack:hairBraidBack,hairSvg:hairBraidFront,browCol:'#2A170C',brow:'neutral',mouth:'smile',lookx:-12,looky:4,handL:[-100,400],handR:[100,400]};
+ F.open=amp('f1',t)+amp('f2',t); D.open=amp('d1',t)+amp('d2',t);
+ F.blink=blink(.3); D.blink=blink(1.7);
+ let fx2='', dx=hoopEarrings+braidFront;
+ // hook: Farhad types on the laptop, Donya sips tea
+ if(t<E.f1){ const ty=Math.sin(t*18)*8; F.handR=[190,215+ty]; F.handL=[-50,180-ty]; F.lookx=14; F.looky=10; F.brow='happy';
+   D.handR=[110,150]; D.hold=teaGlass(110,90,.9)+`<circle cx="110" cy="150" r="30" fill="${D.skin}"/>`; D.lookx=-10; D.looky=-4 }
+ // problem
+ if(t>=E.f1&&t<E.d1){const k=back(seg(t,E.f1,E.f1+.4)); F.brow='sad'; F.mouth='flat'; F.handL=L([-100,400],[-230,150],k); F.handR=L([100,400],[230,150],k); fx2+=sweat(-110,-90,t); F.lookx=0; F.looky=-4; D.brow='sad'; D.lookx=-14; D.looky=0}
+ // solution: Donya raises her phone
+ if(t>=E.d1&&t<E.f2){const k=back(seg(t,E.d1,E.d1+.4)); D.handL=L([-100,400],[-170,-60],k); D.hold=phoneHold(D.handL,true,D.skin); D.brow='happy'; D.lookx=-14; F.brow='up'; F.lookx=14; F.looky=-4; F.mouth=F.open>0.06?'flat':'o'}
+ // pay: Farhad types, then cheers at E.k
+ if(t>=E.f2&&t<E.d2){ if(t<E.k){const ty=Math.sin(t*18)*8; F.handR=[190,215+ty]; F.handL=[-50,180-ty]; F.lookx=14; F.looky=10; F.brow='up'}
+   else {const k=back(seg(t,E.k,E.k+.4)); F.handL=L([-50,180],[-230,-150],k); F.handR=L([190,215],[230,-150],k); F.brow='up'; F.mouth=F.open>0.06?'flat':'big'; F.y-=14*Math.abs(Math.sin((t-E.k)*6)); fx2+=sparkles(t); F.lookx=0; D.mouth='big'}
+   D.brow='happy'; D.lookx=-14; D.looky=6 }
+ // tip: Donya thumbs up + phone
+ if(t>=E.d2){const k=back(seg(t,E.d2,E.d2+.4)); D.handL=L([-100,400],[-170,-60],k); D.hold=phoneHold(D.handL,true,D.skin); D.thumbR=true; D.handR=L([100,400],[210,-100],k); D.brow='happy'; D.lookx=0; F.brow='happy'; F.lookx=14; F.looky=Math.sin(t*7)*4}
+ if(t>=E.cta-.3){F.mouth='big';D.mouth='big'}
+ F.extra=fx2; D.extra=dx;
+ $('chars').innerHTML=character(F)+character(D);
+ // ---------- front: breakfast table ----------
+ let fr=`<rect x="0" y="1288" width="1080" height="40" rx="8" fill="#B07A4F"/><rect x="0" y="1326" width="1080" height="600" fill="#9A6A43"/>`;
+ for(let y=1360;y<1920;y+=70) fr+=`<path d="M0 ${y} Q300 ${y+10} 540 ${y} T1080 ${y}" stroke="#865A36" stroke-width="4" fill="none" opacity=".6"/>`;
+ // laptop in the middle (between the two, out of the face area)
+ fr+=laptopBack(540,1300,0.9,t>=E.k&&t<E.d2?2:(t<E.d2?1:0));
+ // tea glasses, bread basket, jam, teapot
+ fr+=teaGlass(380,1255,1)+teaGlass(720,1255,1);
+ fr+=`<g transform="translate(150,1285)"><path d="M-90 -10 L90 -10 L70 30 L-70 30Z" fill="#E8590C" opacity=".8"/><path d="M-90 -10 L90 -10" stroke="#C2410C" stroke-width="8"/><ellipse cx="-30" cy="-22" rx="50" ry="18" fill="#FFD8A8"/><ellipse cx="30" cy="-26" rx="46" ry="16" fill="#FFC078"/></g>`;
+ fr+=`<g transform="translate(940,1250)"><path d="M-46 40 Q-56 -20 0 -24 Q56 -20 46 40Z" fill="#fff" stroke="#DEE2E6" stroke-width="4"/><path d="M-40 4 Q0 18 40 4" stroke="#4DABF7" stroke-width="8" fill="none"/><rect x="-12" y="-36" width="24" height="14" rx="5" fill="#4DABF7"/><path d="M44 0 Q76 -6 82 -30" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></g>`;
+ fr+=`<g transform="translate(860,1272)"><rect x="-20" y="-24" width="40" height="44" rx="8" fill="#FA5252" opacity=".9"/><rect x="-22" y="-32" width="44" height="12" rx="4" fill="#fff"/></g>`;
+ // tea steam
+ for(const x of [380,720]) for(let i=0;i<2;i++){const k=((t*.7+i/2+x)%1); fr+=`<path d="M${x+Math.sin(k*7+i)*6} ${1220-k*80} q8 -12 0 -24" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity="${(1-k)*.6}"/>`}
+ $('front').innerHTML=fr;
+ // ---------- fx: confetti on success ----------
+ let fx='';
+ for(const [ev,cx,cy,n] of [[E.k,540,1150,70]]){ if(t>=ev&&t<ev+3){const dt=t-ev; const cols=['#FFD43B','#7C3AED','#C4A7FF','#51CF66','#FF6B6B','#4DABF7'];
+  for(let i=0;i<n;i++){const r1=Math.sin(i*12.9898)*43758.5453, r=r1-Math.floor(r1); const r2=Math.sin(i*78.233)*12345.678, q=r2-Math.floor(r2);
+   const ang=-Math.PI/2+(r-.5)*2.4, sp=600+q*800; const x=cx+Math.cos(ang)*sp*dt, y=cy+Math.sin(ang)*sp*dt+900*dt*dt; if(y>1950)continue;
+   fx+=`<rect x="${x}" y="${y}" width="18" height="30" rx="4" fill="${cols[i%6]}" transform="rotate(${(i*47+dt*500*(q-.5))} ${x} ${y})" opacity="${1-seg(dt,2.2,3)}"/>`}}}
+ $('fx').innerHTML=fx;
+ // ---------- subtitles ----------
+ let sub='';
+ for(const k in C.lines){const c=C.cues[k]; if(t>=c[0]-.1&&t<=c[0]+c[1]+.25){const l=C.lines[k];
+   const k2=seg(t,c[0]-.1,c[0]+.1); sub=`<div class="sb" style="opacity:${k2};transform:translateY(${(1-k2)*20}px)">${l.who?`<div class="who" style="background:${l.col}">${l.who}</div><br>`:''}<div class="tx">${l.t}</div></div>`}}
+ $('subs').innerHTML=sub;
+ // ---------- CTA ----------
+ const ct=ease(seg(t,E.cta,E.cta+.6)); $('cta').style.opacity=ct; $('cta').style.transform=`scale(${1.08-0.08*ct})`;
+ $('ctain').style.transform=`translateY(${(1-ct)*60}px)`; $('subs').style.opacity=1-ct;
+}
+window.render=render;
+</script></body></html>
