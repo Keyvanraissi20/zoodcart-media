@@ -117,3 +117,14 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Wallet page now shows Apple Pay / Google Pay pills next to the "Wallet" title (Add button moved to y 180).
 - Looks: Yasaman `hairCurlyLong`/`hairCurlyLongBack` (curly long hair + sunglasses on head) + gold earrings in extra (use `R.extra+=` for sweat/sparkles so earrings stay); Parisa `hairBobBrown`+`bucketHat`+`cameraStrap` (apron slot); shopkeeper `hairShortCurl`+`beardGrey`+`vestEmb` (green embroidered vest).
 - Audio: pauses compressed (stop_silence 0.15) + atempo 1.10 (×1.09 extra on hook/d1/s1/cta) → 37.1 s. Voices: Kore, Zephyr (Yasaman), Leda (Parisa), Fenrir (shopkeeper).
+2026-12-04 STORY variant "station" (scene_story_station.html + build_story_station.py + mix_story_station.py), format F2 host-to-viewer, mode سفر, train station hall abroad:
+- `bgStation(t)` (sky + iron/glass arched roof grid, station clock with moving minute hand in the top zone at (540,150), stone wall y 880–1500, "Café Rail" kiosk left with striped awning + cups + coffee machine,
+  `depBoard(t)` DEPARTURES board at (820,935) with blinking boarding bar, `museumPoster()` "City Museum" at (838,1135), platform floor with yellow tactile line at y 1600) — redrawn every frame.
+  `kioskFront(st,t)` = kiosk counter ("COFFEE") + counter `posTerminal(300,1216,.36)` drawn ABOVE the barista (sc .5 inside the kiosk, lip-synced) and below the host. `rollCase(x,y,sc)` rolling suitcase with extended handle.
+- Host Niloufar: `hairLongBackN` + `hairFringe` + `beretGreen`, `trenchCoat` (apron slot, belt + lapels), `pearlEar` in extra (use `pearlEar+sparkles(t)` at the end). Barista: `hairShaved`+`capKiosk`+`beardShortB`+`apronBrown`.
+  Tap at the kiosk: host handL [-225,130] with `phoneHold` reaches the counter POS (world ≈ 350,1250); arcs at (312,1180).
+- Panel pages: hook = dashed route + `rollCase` + 3 icon circles (`icGlobe`/`icCup`/`icMuseum`, reusable, also via `badgeSvg(ic,bg)`), intro badges, studio `checkout()` with `artTrain` ("RailGo · Tickets", Pay & Book → Booked) + `trainTicket(k,stampK,name)` (CENTRAL → RIVERSIDE, coach/seat, `qr()`, PAID stamp) over a dimmed page,
+  Wallet ("Ready to tap"), citytap `shopPos()` for the station café (+ `coffeeCup`) and the museum (+ `museumTicket(x,y,sc)` "City Museum · ADMIT ONE"). Highlights pulse on board / kiosk / poster; number bubble `#cnt` at (690,925).
+- build: E.p1/bt/bk/bp (online booking), w/add (wallet, within h3), p2/t2/k2 (café tap), c1 barista line, p3/t3/k3 (museum), cta. Mix: typing ticks, clicks, PAID thud, approval double beeps, whooshes.
+- TTS run hung on "Install ffmpeg" (apt) for 18 min → cancel the run and re-dispatch tts.yml (workflow_dispatch) — the second run finished in ~2 min.
+- Audio ~41 s raw → pauses compressed (stop_silence 0.15) + atempo 1.16–1.22 (barista 1.08) → 33.3 s. Voices: Kore, Leda (Niloufar), Charon (barista).
