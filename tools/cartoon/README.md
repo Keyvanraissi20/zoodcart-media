@@ -128,3 +128,12 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - build: E.p1/bt/bk/bp (online booking), w/add (wallet, within h3), p2/t2/k2 (café tap), c1 barista line, p3/t3/k3 (museum), cta. Mix: typing ticks, clicks, PAID thud, approval double beeps, whooshes.
 - TTS run hung on "Install ffmpeg" (apt) for 18 min → cancel the run and re-dispatch tts.yml (workflow_dispatch) — the second run finished in ~2 min.
 - Audio ~41 s raw → pauses compressed (stop_silence 0.15) + atempo 1.16–1.22 (barista 1.08) → 33.3 s. Voices: Kore, Leda (Niloufar), Charon (barista).
+2026-12-05 STORY variant "quiz" (scene_story_quiz.html + build_story_quiz.py + mix_story_quiz.py), format F4 multiple-choice quiz, mode آنلاین, apartment balcony at sunset:
+- `bgBalcony(t)` (dusk gradient sky + stars in the top zone, sun glow, drifting clouds, far + near skyline with lit windows, brick side walls x<70 / x>1010, twinkling string lights at y≈850–960, hanging plant pots) — redrawn every frame.
+  `balconyFront(t)` = parapet (y 1296+) + two flower planter boxes with swaying flowers + steaming tea glass in the middle.
+- Reusable `quizTile(x,y,flip,o)` flip card ("?" back → front with letter badge الف/ب/ج, icon, 2-line label, yellow selection ring `sel`, green check `ok`, bounce `hi`); icons `icCourse`/`icExam`/`icStream`; timer bar during the question;
+  "جواب سامان" pill on the pick, green banner "هر سه گزینه درسته!" after the 3 checks. `howChain(t,[k1,k2,k3],items)` 3 circles with growing arrows (RTL, `icRial`/`icCharge`/`icGlobe`).
+  studio `checkout()` with `artExam` ("English Test · Exam registration", Register & Pay → Registered) + `examPass(k,stampK,name)` confirmation card with `qr()` + PAID stamp over a dimmed page. `TR()` centered rtl text.
+- Looks: Shiva `hairWavyBobBack`/`hairWavyBob` (auburn bob + yellow clip) + `knitVest` (apron slot) + `earDots`, holds `phoneHold(h,skin,lit)` like a quiz host; Saman `hairFlatTop` + `goatee` + `denimCollar` (denim jacket, white tee), dark skin.
+- build: E.o1..o3 tile flips inside s1, pick (m1), all + c1..c3 (s2), how + h1..h3, p/tp/k/pass (m2), cta. Mix: flip whooshes, pick pop, correct ticks + chime, typing ticks, click, approval double beep, PAID thud.
+- Audio ~36 s raw → pauses compressed (stop_silence 0.15) + atempo 1.08×1.14 (m1 ×1.05, CTA ×1.06) → 31.0 s with 6 lines. Voices: Kore, Aoede (Shiva), Orus (Saman). TTS finished within ~3 min.
