@@ -142,3 +142,13 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Panel: `domainArt()` (globe + ".COM DOMAIN"), "Expires today" → "Active" pill, "Renew now" button, "Renewing domain..." progress → `okBadge()` (globe + green check). `globe(x,y,r,col)` reusable icon.
 - Looks: Behnam `hairQuiff` + `hoodie` (apron slot) + glasses; Negar `hairPony`/`hairPonyBack` (pink headband) + `cardigan` + hoop earrings.
 - Audio ~41.6 s raw → silenceremove stop_periods=-1 stop_threshold=-40dB stop_silence=0.1 + atempo 1.1–1.24 → 38.3 s. Voices: Kore, Puck (Behnam), Aoede (Negar). Cover at t≈28.4 (after confetti).
+2026-12-06 STORY variant "gelato" (scene_story_gelato.html + build_story_gelato.py + mix_story_gelato.py), format F1 dialogue, mode حضوری, gelato shop "Gelato Nuvola" (grandma forgot her wallet, pays with the phone):
+- `bgGelato()` (pastel pink stripes, mint/white scalloped awning + cloud-shaped "Gelato Nuvola" sign in the top zone, scoop pendant lamps, sprinkle-jar shelf y≈1000–1074, mint back counter y 1172+, waffle-cone stack + cone dispenser). Static, drawn once.
+  `gelatoCase()` front = glass display case with 7 colored gelato tubs (y 1258–1390) + mint counter body with white slats. Counter `posTerminal(712,1150,.44)` mirrors the panel state.
+- Reusable props: `coneHold(hand,[scoop,drip],skin)` cone held in a hand (skin 'none' = icon only), `walletIcon(x,y,sc)` brown wallet, `noSign(x,y,r,k)` red prohibition sign, `checkC(x,y,r,k)` green check circle, `sweat(x,y,t)`,
+  `placeBadge2(x,y,k,icon 'web'|'tap'|'plane',label,color)` (globe / phone+arcs / plane) for the آنلاین / حضوری / سفر summary.
+- Panel pages: hook (wallet + no-sign → arrow → phoneBig with check), order ticket "Gelato Nuvola" (Pistachio/Strawberry cones, TOTAL bar, no prices) + empty wallet with no-sign + «کیف پول جا مونده!», Wallet (card already added, Apple Pay first),
+  POS close-up with shop label pill, places page + "Visa contactless · Apple Pay · Google Pay" pill (shown from m2 until the CTA at n2 + 45%).
+- 3 characters: Ilia (grandson, `hairSwoop` + green overshirt `overshirtTee`) x 225, grandma Mahin (`hairBunSilverBack`/`hairSilver` + glasses + `shawlRose`+`pearls` + `wrinkles` extra, lavender cardigan) x 545 does the tap (handR [205,75] → counter POS; phone redrawn in #fx),
+  server (`hairShortBlk`+`paperHat`, `apronPink` striped, dark skin, sc .76) x 880 holds two cones (hands [-110,30]/[150,70]) and hands them over at E.cone (Ilia left hand, Mahin left hand — right hands would collide in the middle).
+- Audio ~39 s after the standard trim → second pass silenceremove stop_threshold=-38dB stop_silence=0.12 + atempo 1.08–1.24 → 33.0 s. Tap overlaps the server line (tap = p + max(1.2, 0.7·D)). Voices: Kore, Zephyr (Mahin), Fenrir (Ilia), Charon (server).
