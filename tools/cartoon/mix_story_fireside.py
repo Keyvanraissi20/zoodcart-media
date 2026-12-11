@@ -1,0 +1,24 @@
+"""Story fireside mix (2026-12-11, F2 آنلاین): typing ticks + click + double beep per online purchase, gift whoosh, chain ticks, fireplace crackle bed.: typing ticks + click + beep on online booking, PAID thud, wallet click, approval beeps on k2/k3, scene whooshes: dialogue clips + SFX (clicks on pay/tap2/tap3, approval beeps, scene whooshes) -> final.mp4. Run inside the work dir.
+Usage: run inside the work dir that holds silent.mp4, timeline.json and aud/. Adjust SFX event keys to the scenario."""
+import json,subprocess
+tl=json.load(open('timeline.json')); c=tl['cfg']['cues']; E=tl['cfg']['ev']; T=tl['total']
+inp=[];f=[];lab=[]; i=1
+for k,(s,d) in c.items():
+    inp+=['-i',f'aud/{k}_f.wav']; f.append(f"[{i}:a]aformat=sample_rates=44100:channel_layouts=mono,adelay={int(s*1000)}[s{i}]"); lab.append(f"[s{i}]"); i+=1
+def sfx(expr,dur,at,vol):
+    global i
+    inp.extend(['-f','lavfi','-t',str(dur),'-i',f"aevalsrc='{expr}':s=44100"])
+    f.append(f"[{i}:a]volume={vol},afade=t=out:st={dur*0.6:.3f}:d={dur*0.4:.3f},aformat=channel_layouts=mono,adelay={int(at*1000)}[s{i}]"); lab.append(f"[s{i}]"); i+=1
+CLICK="sin(2*PI*2200*t)*exp(-60*t)"
+for n in [1,2,3]:
+    p,b,k=E[f'p{n}'],E[f'b{n}'],E[f'k{n}']
+    for j in range(int((b-.5-p-.5)/0.09)): sfx(CLICK.replace('2200','3000'),0.03,p+.5+j*0.09,0.18)
+    sfx(CLICK,0.06,b,0.5); sfx("sin(2*PI*880*t)*exp(-6*t)",0.18,k,0.35); sfx("sin(2*PI*1320*t)*exp(-5*t)",0.4,k+0.13,0.35)
+for p in ['h1','p1','p2','p3','inf']: sfx("sin(2*PI*(500+700*t)*t)*0.35",0.25,E[p],0.2)
+sfx("sin(2*PI*(400+1200*t)*t)*0.3",0.6,E['k3']+0.05,0.25)  # gift envelope whoosh
+for c in ['c1','c2','c3']: sfx("sin(2*PI*1200*t)*exp(-25*t)",0.12,E[c],0.3)
+sfx("sin(2*PI*(300+900*t)*t)*0.4",0.4,E['cta'],0.25)
+# soft fireplace crackle bed
+sfx("(random(0)-0.5)*0.15*(1+3*gt(random(1),0.995))",T,0,0.25)
+f.append(''.join(lab)+f"amix=inputs={len(lab)}:normalize=0,apad,atrim=0:{T:.2f},alimiter=limit=0.95[a]")
+subprocess.run(['ffmpeg','-y','-v','error','-i','silent.mp4',*inp,'-filter_complex',';'.join(f),'-map','0:v','-map','[a]','-c:v','libx264','-crf','19','-pix_fmt','yuv420p','-profile:v','high','-level','4.1','-c:a','aac','-b:a','160k','-ar','44100','-shortest','-movflags','+faststart','final.mp4'],check=True)
