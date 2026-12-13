@@ -218,3 +218,12 @@ Tip: if total > 38 s, use atempo≈1.18 on the longest clips.
 - Looks: Yasaman `hairWavyBack` + `bucketHat` (yellow bucket hat over dark hair, hairSvg slot) + `anorakTeal` (zip + crossbody bag strap) + aqua stud earrings; clerk `hairGreyClerk` + `mustacheClerk` + `poloNavy` ("BLUE REEF" tag), dark skin.
 - Step 1 header "قبل از سفر: ویزا کارت"; rows احراز هویت / شارژ با ریال / آماده‌ی سفر. Confetti origin at the panel (700,820).
 - Audio: first takes of hook/CTA were too long (44 s total) → re-requested shorter n1b/n2b (~4–5 s each, extra ~3 min). Trim with stop_periods=-1 stop_silence 0.1 (-38 dB) + atempo 1.08 × 1.12 on the lead/clerk lines → 33.7 s. Keep hook ≤ 12 words and CTA ≤ 8 words for F3 stories. Voices: Kore, Leda (Yasaman), Charon (clerk).
+
+2026-12-13 REEL variant "office-phish" (scene_/build_/mix_2026-12-13-office-phish.*), mode آنلاین, two coworkers standing at a high table in an office break room
+(same flow/timeline as gate-hotel, with a phishing twist): card fails on a foreign online-course site (f1) -> phishing SMS pops up over the panel (f2, `smsPop(x,y,k,stamp)`)
+-> friend says stop, red "PHISHING!" stamp (warn = p1s+0.35) -> zoodcart.ir steps -> pays on the official site (green lock + domain) -> Enrolled.
+Reusable: bgOffice(t) (window with skyline, wall clock, notice board, kitchen counter, coffee machine + steam, plant, wood floor), officeFront() (high round table + mugs),
+courseArt()/capIcon()/okBadge() (graduation cap), lanyard(col) badge look, sweaterCollar, hairLong auburn + headband, hairSidePart + beardFull.
+SFX: buzz f1, SMS double ping f2, low thump on the stamp, click pay, success beep, CTA rise. Voices: Kore (narrator), Zephyr (Taraneh), Charon (Arash).
+Timing tip: Gemini clips came out long (total 49 s at atempo 1.08) -> regenerated a shorter hook/CTA (hook2/cta2) and used atempo 1.2–1.26 on the long lines
+plus an internal-pause squeeze (silenceremove stop_periods=-1:stop_duration=0.18:stop_silence=0.12) -> 38.2 s. Keep CTA text short (~5 s).
