@@ -227,3 +227,11 @@ courseArt()/capIcon()/okBadge() (graduation cap), lanyard(col) badge look, sweat
 SFX: buzz f1, SMS double ping f2, low thump on the stamp, click pay, success beep, CTA rise. Voices: Kore (narrator), Zephyr (Taraneh), Charon (Arash).
 Timing tip: Gemini clips came out long (total 49 s at atempo 1.08) -> regenerated a shorter hook/CTA (hook2/cta2) and used atempo 1.2–1.26 on the long lines
 plus an internal-pause squeeze (silenceremove stop_periods=-1:stop_duration=0.18:stop_silence=0.12) -> 38.2 s. Keep CTA text short (~5 s).
+2026-12-14 STORY variant "laundry" (scene_story_laundry.html + build_story_laundry.py + mix_story_laundry.py), format F4 myth-vs-fact, mode آنلاین, laundromat "Bubble Wash" (built on the myth F4 template):
+- `bgLaundry(t)` redrawn every frame: aqua ceiling + 3 round lamps in the top zone, checker tile band y 880–1010 with floating `bubbles(t,x0,y0,w,h,n,seed)`, row of front-loaders `washer(x,y,sc,t,ph,col,running)` (timer display, spinning clothes + water + bubbles in the clipped drum), "Bubble Wash" sign at (540,952).
+- Front: folding counter (white top, teal front) with `laundryBasket(x,y,sc)`, `towelStack(x,y,sc)`, `detergent(x,y,sc)`.
+- Panel: hook (locked `leafApp()` + "FOREIGN CARD?" card + ? + باور/واقعیت), myth card «برای خرید از اپ‌های خارجی حتماً کارت بانکی خارجی لازمه!» + stamp, zoodcart.ir page (card with moving shine + 3 check rows احراز هویت / خرید و شارژ با ریال / پرداخت اپ و سایت خارجی),
+  app subscription sheet (`leafApp` "LinguaLeaf Premium", FREE→ACTIVE pill, card autofill, Subscribe→Subscribed, "پرداخت شد" row), uses page with `useTile(x,y,k,icon,label,col,chk)` (icons store/ai/music/course) + official-site-only row. `TR()` centred rtl text helper.
+- Looks: Kaveh `hairCurlTop` + `headphonesNeck` + `raglan` (teal tee), holds `phoneHold(h,skin,lit,rot)` (green check screen when lit), darker skin; Nazanin (middle-aged) `hairPixieSilver` + `redGlasses` + `pearlEar` (extra) + `cardiganRasp`.
+- Audio 6 lines: standard trim + stop_silence 0.12 (-38 dB) + atempo 1.08×1.10–1.15 → 32.3 s (raw 34.5 s at 1.08 — Gemini reads ~10% slow; plan ≤ 60 words total). Voices: Kore, Orus (Kaveh), Aoede (Nazanin). TTS done within ~3 min. Mix adds typing ticks and a very soft washer hum bed.
+
