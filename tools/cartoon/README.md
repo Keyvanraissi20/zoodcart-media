@@ -242,3 +242,10 @@ plus an internal-pause squeeze (silenceremove stop_periods=-1:stop_duration=0.18
 - Props: `popcorn`, `cineTicket`, `sneaker`, `shopBag`, `toyRobot(x,y,sc,t,wave)`, `teddy`, `palmPot`. The host keeps carrying what she bought (popcorn → + bag → + robot).
 - Looks: Roshana `spaceBunsBack/Front` + `dungarees(tl,walkAngle)` (full legs + sneakers) + `moonEar`; cashiers `pillboxHat`+`bowTie`, `hairBlondBob`, `propCap(t)`+`whiteMust`+`suspenders`.
 - Audio 7 short lines (hook/h1/h2/h5 ×1.09 extra) → 30.5 s. Voices: Kore, Leda (Roshana). TTS done within ~2 min.
+
+2026-12-15 REEL variant "expo-coffee" (scene_/build_/mix_2026-12-15-expo-coffee.*), mode حضوری, coffee stand at an international trade show on a business trip (same flow/timeline as ski-pass):
+- `bgExpo()` (steel trusses + spotlights + hanging "TECH EXPO · Hall B" sign in the top zone, 3 invented booths via `booth(x,w,c,c2,label,icon 'chart'|'gear'|'leaf')`) + `expoWalk(t)` → `#walkG` translucent visitors strolling behind.
+  Front: wooden counter to the bottom with "Coffee Corner" plate at y 1722 (below the subtitles), `espressoMachine(x,y,sc,t)`, croissant, two `coffeeTo(x,y,sc,t)` cups that move into the lead's hands after approval.
+- Extra beat: the important client (small background `character()` sc .46 at (690,985)) walks in and waves after Approved. Receipt strip shortened to 62 px so it doesn't cover him.
+- Looks: Farzad `hairExec` + glasses + `suit(c,c2,tie)` (apron slot); Ghazal `hairWavyHoney`/`hairWavyHoneyBack` + coral blazer + `expoBadge(c)`; barista `hairManBun` + `beardFullX` + `apronCoffee`; client `hairClient` (grey).
+- Audio: standard trim + stop_silence 0.12 (-38 dB) + atempo 1.08 → 36.7 s. Voices: Kore, Fenrir (Farzad), Aoede (Ghazal), Orus (barista). Cover at t≈26.6.
