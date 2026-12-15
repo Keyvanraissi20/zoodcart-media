@@ -235,3 +235,10 @@ plus an internal-pause squeeze (silenceremove stop_periods=-1:stop_duration=0.18
 - Looks: Kaveh `hairCurlTop` + `headphonesNeck` + `raglan` (teal tee), holds `phoneHold(h,skin,lit,rot)` (green check screen when lit), darker skin; Nazanin (middle-aged) `hairPixieSilver` + `redGlasses` + `pearlEar` (extra) + `cardiganRasp`.
 - Audio 6 lines: standard trim + stop_silence 0.12 (-38 dB) + atempo 1.08×1.10–1.15 → 32.3 s (raw 34.5 s at 1.08 — Gemini reads ~10% slow; plan ≤ 60 words total). Voices: Kore, Orus (Kaveh), Aoede (Nazanin). TTS done within ~3 min. Mix adds typing ticks and a very soft washer hum bed.
 
+
+2026-12-15 STORY variant "mall" (scene_story_mall.html + build_story_mall.py + mix_story_mall.py), format F2 host, mode حضوری, shopping mall abroad with a panning camera:
+- `bgMall()` = one static 4320 px wide world (atrium with escalator + "City Mall" / CINEMA / HAPPY STEPS shoes / TOY PLANET) drawn once in `#worldG`; `cam(t)` pans 1080 px at E.p1..p3 (.75 s) while the host walks
+  (legs swing, body bob). Cheap to render, and new shops are just another `shopFront(x,c1,c2,inn,label,lc)` + entry in `SHOP` (cashier look in `CL`, `mallCounter()` with mirrored POS). Keep the raised-hand props below y≈960 (panel hides them).
+- Props: `popcorn`, `cineTicket`, `sneaker`, `shopBag`, `toyRobot(x,y,sc,t,wave)`, `teddy`, `palmPot`. The host keeps carrying what she bought (popcorn → + bag → + robot).
+- Looks: Roshana `spaceBunsBack/Front` + `dungarees(tl,walkAngle)` (full legs + sneakers) + `moonEar`; cashiers `pillboxHat`+`bowTie`, `hairBlondBob`, `propCap(t)`+`whiteMust`+`suspenders`.
+- Audio 7 short lines (hook/h1/h2/h5 ×1.09 extra) → 30.5 s. Voices: Kore, Leda (Roshana). TTS done within ~2 min.

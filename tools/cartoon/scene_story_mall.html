@@ -1,0 +1,339 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- 2026-12-15 STORY variant "mall" (F2 host, حضوری): host Roshana walks through a shopping mall abroad; the camera pans a wide world (atrium / cinema / shoe shop / toy shop); panel: hook / Wallet / 3x POS close-up / summary. -->
+<style>
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Medium.ttf);font-weight:500}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Bold.ttf);font-weight:700}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Black.ttf);font-weight:900}
+svg text{direction:ltr;unicode-bidi:embed}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#12203A;font-family:Vaz,sans-serif}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#panel{position:absolute;left:80px;top:270px;width:920px;height:640px;border-radius:40px;background:#F7F5FF;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden;transform-origin:50% 0%}
+#hdr{position:absolute;left:0;right:0;top:0;height:104px;background:#1E1440;display:flex;align-items:center;justify-content:center;gap:20px;direction:rtl}
+.stp{font-size:30px;font-weight:900;color:#1E1440;background:#FFD43B;border-radius:999px;padding:2px 24px}
+.ht{font-size:40px;font-weight:900;color:#fff}
+.pg{position:absolute;left:0;top:104px;width:920px;height:536px;opacity:0}
+.zc{font-size:22px;font-weight:900;color:#fff;background:#7C3AED;border-radius:12px;padding:4px 12px}
+.card{width:500px;height:300px;border-radius:30px;background:linear-gradient(135deg,#9F67FF 0%,#7C3AED 45%,#4C1D95 100%);position:relative;box-shadow:0 20px 50px rgba(124,58,237,.5);direction:ltr;text-align:left;overflow:hidden}
+.card .chip{position:absolute;left:44px;top:108px;width:76px;height:56px;border-radius:12px;background:linear-gradient(135deg,#FFE29A,#D4A537)}
+.card .nm{position:absolute;left:44px;top:32px;font-size:34px;font-weight:900;color:#fff}
+.card .vt{position:absolute;right:40px;top:40px;font-size:22px;font-weight:700;color:#E9DDFF;letter-spacing:3px}
+.card .num{position:absolute;left:44px;bottom:40px;font-size:32px;font-weight:700;color:#fff;letter-spacing:4px}
+.card .vs{position:absolute;right:40px;bottom:32px;font-size:44px;font-weight:900;font-style:italic;color:#fff}
+.card .shine{position:absolute;left:-60%;top:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg)}
+.url{position:absolute;left:60px;right:60px;top:26px;height:60px;border-radius:30px;background:#E6E1F5;display:flex;align-items:center;justify-content:center;gap:12px;font-size:32px;font-weight:700;color:#3B2667;direction:ltr}
+#subs{position:absolute;left:50px;right:50px;top:1335px;direction:rtl;text-align:center}
+.sb{display:inline-block;background:rgba(18,24,48,.88);border-radius:30px;padding:20px 34px 24px;border:3px solid rgba(255,212,59,.4);max-width:980px}
+.who{display:inline-block;font-size:28px;font-weight:900;color:#fff;border-radius:999px;padding:4px 22px;margin-bottom:6px}
+.tx{font-size:44px;font-weight:700;color:#fff;line-height:1.5}
+#cta{background:linear-gradient(180deg,#0B0820,#1A1035);direction:rtl;text-align:center;opacity:0}
+.glow{position:absolute;border-radius:50%;filter:blur(120px);background:#7C3AED}
+.pill{display:inline-block;background:#7C3AED;color:#fff;font-weight:700;border-radius:999px}
+.opill{display:inline-block;border:5px solid #C4A7FF;color:#C4A7FF;font-weight:700;border-radius:999px}
+.badge{width:250px;height:300px;border-radius:30px;background:#fff;box-shadow:0 10px 30px rgba(30,20,64,.15);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;direction:rtl}
+.badge b{font-size:36px;font-weight:900;color:#1E1440}
+
+.cnt{position:absolute;width:150px;height:150px;border-radius:50%;background:#FFD43B;color:#1E1440;font-size:100px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.4);border:8px solid #fff;opacity:0}
+.lbl{position:absolute;font-size:44px;font-weight:900;direction:rtl;padding:8px 30px;border-radius:999px}
+</style></head><body><div id="stage">
+<svg id="room" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="hl" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="chars" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="panel">
+  <div id="hdr"><span class="stp" id="stp"></span><span class="ht" id="ht"></span></div>
+  <div class="pg" id="pgHook" style="background:linear-gradient(180deg,#E7F5FF,#D0EBFF)"><svg id="hookSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgW" style="background:#111"><svg id="walletSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pg1" style="background:linear-gradient(180deg,#FFF0F3,#FFD6DE)"><svg id="p1Svg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pg2" style="background:linear-gradient(180deg,#E7F5FF,#D0EBFF)"><svg id="p2Svg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pg3" style="background:linear-gradient(180deg,#FFF9DB,#FFEC99)"><svg id="p3Svg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgS" style="background:linear-gradient(180deg,#F3F0FF,#E5DBFF)"><svg id="sSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+</div>
+<div class="cnt" id="cnt" style="left:40px;top:935px"></div>
+<svg id="fx" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="subs"></div>
+<div id="cta" class="layer">
+  <div class="glow" style="left:-250px;top:250px;width:800px;height:800px;opacity:.45"></div>
+  <div class="glow" style="left:550px;top:1050px;width:750px;height:750px;opacity:.35"></div>
+  <div style="position:absolute;left:0;right:0;top:330px" id="ctain">
+    <div class="pill" style="font-size:50px;padding:16px 56px">با گوشی، روی کارتخوان</div>
+    <div class="card" style="margin:70px auto 0;transform:rotate(-6deg)"><div class="nm">zoodcart</div><div class="vt">VIRTUAL CARD</div><div class="chip"></div><div class="num">•••• 4826</div><div class="vs">VISA</div></div>
+    <div style="font-size:150px;font-weight:900;color:#fff;direction:ltr;margin-top:60px;line-height:1.1">zoodcart.ir</div>
+    <div style="font-size:54px;color:#BEBACD;font-weight:500;margin-top:14px">ثبت سفارش آنلاین</div>
+    <div style="font-size:42px;color:#C4A7FF;font-weight:700;margin-top:22px">احراز هویت امن + فاکتور رسمی</div>
+    <div class="opill" style="font-size:50px;padding:12px 70px;margin-top:40px">لینک در بیو</div>
+  </div>
+</div>
+</div>
+<script>
+const C = window.CUES; const AMP = window.AMPS; const FPS=30;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const L=(p,q,x)=>[lerp(p[0],q[0],x),lerp(p[1],q[1],x)];
+function amp(key,t){const c=C.cues[key]; if(!c) return 0; const s=c[0],d=c[1]; if(t<s||t>s+d) return 0; const a=AMP[key]; const i=Math.floor((t-s)*FPS); return a[Math.min(i,a.length-1)]||0}
+const $=id=>document.getElementById(id);
+const E=C.ev;
+
+// ---------- character (same engine as scene.html) ----------
+function arm(sh,hand,col,skin,thumb,point){
+ let s=`<path d="M${sh[0]} ${sh[1]} Q ${(sh[0]+hand[0])/2+(sh[0]<0?-40:40)} ${(sh[1]+hand[1])/2+30} ${hand[0]} ${hand[1]}" stroke="${col}" stroke-width="58" fill="none" stroke-linecap="round"/>`;
+ s+=`<circle cx="${hand[0]}" cy="${hand[1]}" r="32" fill="${skin}"/>`;
+ if(thumb) s+=`<rect x="${hand[0]-9}" y="${hand[1]-62}" width="18" height="40" rx="9" fill="${skin}"/>`;
+ if(point) s+=`<rect x="${hand[0]-70}" y="${hand[1]-9}" width="50" height="18" rx="9" fill="${skin}"/>`;
+ return s;
+}
+function character(o){
+ const sk=o.skin, dk=o.skinDark;
+ let s=`<g transform="translate(${o.x},${o.y}) scale(${o.sc||1}) rotate(${o.rot||0})">`+(o.hairBack||'');
+ const tl=o.torso||340;
+ const back = o.handL[1]>200 && o.handR[1]>200;
+ const arms = arm([-120,175],o.handL,o.shirt2,sk,false,o.pointL)+arm([120,175],o.handR,o.shirt2,sk,o.thumbR,false)+(o.hold||'');
+ if(back) s+=arms;
+ s+=`<path d="M -160 ${tl} Q -165 160 -70 130 L 70 130 Q 165 160 160 ${tl} Z" fill="${o.shirt}"/>`;
+ s+=`<path d="M -70 132 Q 0 210 70 132" fill="none" stroke="${o.shirt2}" stroke-width="16" stroke-linecap="round"/>`;
+ s+=(o.apron||'');
+ s+=`<rect x="-30" y="78" width="60" height="62" rx="20" fill="${dk}"/>`;
+ if(!back) s+=arms;
+ s+=`<circle cx="-100" cy="12" r="22" fill="${dk}"/><circle cx="100" cy="12" r="22" fill="${dk}"/>`;
+ s+=`<ellipse cx="0" cy="0" rx="104" ry="108" fill="${sk}"/>`;
+ s+=o.hairSvg;
+ const ey=o.blink?2:24, lx=o.lookx||0, ly=o.looky||0;
+ for(const ex of [-38,38]){
+   s+=`<ellipse cx="${ex}" cy="2" rx="19" ry="${ey}" fill="#fff"/>`;
+   if(!o.blink) s+=`<circle cx="${ex+lx}" cy="${4+ly}" r="11" fill="#1B1430"/><circle cx="${ex+lx+4}" cy="${ly-1}" r="3.5" fill="#fff"/>`;
+ }
+ if(o.glasses) s+=`<g fill="none" stroke="#1B1430" stroke-width="6"><circle cx="-38" cy="2" r="30"/><circle cx="38" cy="2" r="30"/><path d="M-8 -2 L8 -2"/></g>`;
+ const B={neutral:[-40,-40],angry:[-26,-46],sad:[-52,-34],up:[-60,-56],happy:[-48,-44]}[o.brow];
+ s+=`<path d="M -60 ${B[1]} L -18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/><path d="M 60 ${B[1]} L 18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/>`;
+ s+=`<circle cx="-62" cy="40" r="16" fill="#FF8787" opacity=".35"/><circle cx="62" cy="40" r="16" fill="#FF8787" opacity=".35"/>`;
+ if(o.beard) s+=o.beard;
+ const op=o.open||0, m=o.mouth;
+ if(op>0.06){
+   const h=10+44*Math.min(1,op*1.4);
+   s+=`<path d="M -34 48 Q 0 ${48+h*1.5} 34 48 Z" fill="#5C1A1A"/><path d="M -18 ${48+h*0.9} Q 0 ${48+h*1.3} 18 ${48+h*0.9} Q 0 ${48+h*0.6} -18 ${48+h*0.9}Z" fill="#FF6B6B"/>`;
+ } else if(m==='smile') s+=`<path d="M -30 46 Q 0 74 30 46" stroke="#5C1A1A" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ else if(m==='big') s+=`<path d="M -40 42 Q 0 108 40 42 Z" fill="#5C1A1A"/><path d="M -20 74 Q 0 92 20 74 Q 0 66 -20 74Z" fill="#FF6B6B"/>`;
+ else if(m==='o') s+=`<ellipse cx="0" cy="58" rx="14" ry="18" fill="#5C1A1A"/>`;
+ else s+=`<path d="M -22 56 L 22 56" stroke="#5C1A1A" stroke-width="9" stroke-linecap="round"/>`;
+ s+=(o.extra||'');
+ return s+'</g>';
+}
+// hair styles
+const hairBob=`<path d="M -116 40 Q -130 -130 0 -128 Q 130 -130 116 40 L 96 40 Q 96 -40 60 -60 Q 0 -40 -50 -70 Q -96 -40 -96 40 Z" fill="#1B1B1B"/>`;
+const beret=`<ellipse cx="-10" cy="-112" rx="112" ry="38" fill="#E8590C" transform="rotate(-10 0 -112)"/><circle cx="-14" cy="-150" r="10" fill="#E8590C"/>`;
+const hairShortCurl=(()=>{let s='';const pts=[[-88,-56],[-62,-92],[-24,-112],[18,-114],[56,-98],[86,-64]];for(const p of pts)s+=`<circle cx="${p[0]}" cy="${p[1]}" r="34" fill="#C9C9C9"/>`;return s})();
+const beardGrey=`<path d="M -96 20 Q -90 120 0 128 Q 90 120 96 20 Q 70 80 0 84 Q -70 80 -96 20Z" fill="#C9C9C9"/>`;
+const apronSvg=`<path d="M -80 170 L 80 170 L 96 560 L -96 560 Z" fill="#F1F3F5"/><path d="M -80 172 L -120 140 M 80 172 L 120 140" stroke="#F1F3F5" stroke-width="10"/><rect x="-40" y="240" width="80" height="46" rx="8" fill="#DEE2E6"/>`;
+function phoneInHand(h,glow){return `<g transform="translate(${h[0]},${h[1]-40}) rotate(-12)"><rect x="-34" y="-62" width="68" height="124" rx="14" fill="#1E1E2E"/><rect x="-28" y="-54" width="56" height="106" rx="9" fill="${glow?'#7C3AED':'#4C1D95'}"/><rect x="-22" y="-20" width="44" height="28" rx="5" fill="#C4A7FF"/></g><circle cx="${h[0]}" cy="${h[1]+10}" r="30" fill="#8D5524"/>`}
+function sparkles(t){let s='';const P=[[-150,-120],[150,-140],[-170,40],[170,20],[0,-190]];P.forEach((p,i)=>{const k=0.6+0.4*Math.sin(t*8+i*1.7);s+=`<path transform="translate(${p[0]},${p[1]}) scale(${k})" d="M0 -26 Q 4 -4 26 0 Q 4 4 0 26 Q -4 4 -26 0 Q -4 -4 0 -26Z" fill="#FFD43B"/>`});return s}
+function arcs(x,y,k,col,rot){let s=`<g transform="translate(${x},${y}) rotate(${rot||0})" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round">`;for(let i=0;i<3;i++){const r=26+i*24;const o=clamp(k*3-i,0,1);s+=`<path d="M ${r*0.5} ${-r*0.87} A ${r} ${r} 0 0 1 ${r*0.5} ${r*0.87}" opacity="${o}"/>`}return s+'</g>'}
+
+// ---------- POS terminal (reusable): state 0 tap, 1 processing, 2 approved ----------
+function posTerminal(x,y,sc,state,t){
+ let scr='';
+ if(state===0) scr=`<text x="0" y="-40" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="34" fill="#fff">Tap</text>`+arcs(-14,10,(t*1.5)%1,'#C4A7FF',0);
+ else if(state===1) scr=`<g transform="translate(0,-14) rotate(${t*500})"><circle r="30" stroke="rgba(255,255,255,.3)" stroke-width="8" fill="none"/><path d="M0 -30 A30 30 0 0 1 30 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="24" fill="#fff">Processing</text>`;
+ else scr=`<circle cx="0" cy="-14" r="40" fill="#2F9E44"/><path d="M-18 -14 L-5 0 L20 -28" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="28" fill="#8CE99A">Approved</text>`;
+ let keys='';for(let r=0;r<3;r++)for(let c=0;c<3;c++)keys+=`<rect x="${-66+c*48}" y="${130+r*36}" width="40" height="28" rx="7" fill="#495057"/>`;
+ return `<g transform="translate(${x},${y}) scale(${sc})"><rect x="-100" y="-130" width="200" height="380" rx="34" fill="#343A40"/><rect x="-82" y="-110" width="164" height="210" rx="16" fill="${state===2?'#0B3D1E':'#1E1440'}"/>${scr}${keys}</g>`;
+}
+function phoneBig(x,y,rot,lit){return `<g transform="translate(${x},${y}) rotate(${rot})"><rect x="-90" y="-170" width="180" height="340" rx="32" fill="#1E1E2E"/><rect x="-78" y="-156" width="156" height="312" rx="24" fill="#0F0B1E"/>
+ <rect x="-30" y="-150" width="60" height="14" rx="7" fill="#1E1E2E"/>
+ <g transform="translate(0,-40)"><rect x="-66" y="-42" width="132" height="84" rx="12" fill="#7C3AED"/><text x="-52" y="-12" font-family="Vaz" font-weight="900" font-size="16" fill="#fff">zoodcart</text><text x="50" y="30" text-anchor="end" font-family="Vaz" font-weight="900" font-style="italic" font-size="20" fill="#fff">VISA</text></g>
+ <text x="0" y="70" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="18" fill="${lit?'#8CE99A':'#C4A7FF'}">${lit?'Done':'Hold near reader'}</text></g>`}
+
+
+const T=(x,y,fs,txt,col,w,anc)=>`<text x="${x}" y="${y}" font-family="Vaz" font-weight="${w||900}" font-size="${fs}" fill="${col}" text-anchor="${anc||'start'}">${txt}</text>`;
+const TR=(x,y,s,f,c,w)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Vaz" font-weight="${w||900}" font-size="${s}" fill="${c||'#fff'}" style="direction:rtl">${f}</text>`;
+const OKC=(x,y,k,r)=>`<g transform="translate(${x},${y}) scale(${k})"><circle r="${r||44}" fill="#2F9E44"/><path d="M-20 0 L-6 14 L22 -16" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+// ---------- shopping mall world (2026-12-15, reusable) ----------
+function walletIcon(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc})"><rect x="-90" y="-60" width="180" height="124" rx="20" fill="#A0522D"/><rect x="-90" y="-60" width="180" height="40" rx="18" fill="#8B4513"/><rect x="30" y="-8" width="70" height="44" rx="14" fill="#8B4513"/><circle cx="56" cy="14" r="9" fill="#FFD43B"/></g>`}
+function noSign(x,y,r,k){return `<g transform="translate(${x},${y}) scale(${k})"><circle r="${r}" fill="none" stroke="#E03131" stroke-width="16"/><path d="M${-r*.7} ${-r*.7} L${r*.7} ${r*.7}" stroke="#E03131" stroke-width="16" stroke-linecap="round"/></g>`}
+// props (reusable): popcorn bucket, cinema ticket, sneaker, shoe bag, toy robot — all centred, ~200 px tall at sc 1
+function popcorn(x,y,sc,t){let p='';const P=[[-52,-62],[-26,-74],[2,-66],[30,-76],[54,-60],[-38,-92],[-10,-100],[18,-98],[42,-90],[4,-120]];
+ P.forEach((q,i)=>{p+=`<g transform="translate(${q[0]},${q[1]+Math.sin((t||0)*5+i)*2})"><circle r="19" fill="${i%3?'#FFF3BF':'#FFE066'}"/><circle cx="9" cy="-8" r="12" fill="#FFF9DB"/></g>`});
+ let b='';for(let i=0;i<5;i++)if(i%2===0)b+=`<path d="M${-66+i*26.4} -56 h26.4 l${(2-i)*5-2.5} 146 h-21 Z" fill="#E03131"/>`;
+ return `<g transform="translate(${x},${y}) scale(${sc})">${p}<path d="M-66 -56 H66 L52 90 H-52Z" fill="#fff"/>${b}<circle cy="14" r="27" fill="#fff"/>${T(0,23,22,'POP','#E03131',900,'middle')}</g>`}
+function cineTicket(x,y,sc,rot){return `<g transform="translate(${x},${y}) scale(${sc}) rotate(${rot||0})"><path d="M-110 -50 H110 V-16 A16 16 0 0 0 110 16 V50 H-110 V16 A16 16 0 0 0 -110 -16Z" fill="#FFD43B"/><path d="M56 -46 V46" stroke="#1E1440" stroke-width="4" stroke-dasharray="7 6"/>${T(-26,-4,30,'CINEMA','#1E1440',900,'middle')}${T(-26,30,20,'ADMIT ONE','#5C3A00',700,'middle')}</g>`}
+function sneaker(x,y,sc,c,rot){return `<g transform="translate(${x},${y}) scale(${sc}) rotate(${rot||0})"><path d="M-100 34 V-40 Q-96 -62 -74 -54 Q-50 -40 -26 -58 Q-16 -64 -6 -54 L34 -14 Q60 0 92 6 Q110 12 108 34Z" fill="${c}"/><path d="M-108 30 H112 Q116 60 92 60 H-92 Q-112 60 -108 30Z" fill="#fff" stroke="#CED4DA" stroke-width="3"/><path d="M-14 -38 l-20 18 M4 -22 l-20 18 M22 -6 l-20 18" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M-96 -6 Q-70 -14 -56 30" stroke="#fff" stroke-width="10" fill="none"/><path d="M62 32 Q66 6 92 8" stroke="rgba(255,255,255,.5)" stroke-width="5" fill="none"/></g>`}
+function shopBag(x,y,sc,c,label){return `<g transform="translate(${x},${y}) scale(${sc})"><path d="M-26 -60 V-84 Q-26 -108 0 -108 Q26 -108 26 -84 V-60" stroke="#495057" stroke-width="8" fill="none"/><path d="M-66 -62 H66 L74 90 H-74Z" fill="${c}"/><path d="M-66 -62 H66 L67 -40 H-67Z" fill="rgba(0,0,0,.15)"/>${T(0,30,28,label,'#fff',900,'middle')}</g>`}
+function toyRobot(x,y,sc,t,wave){const a=wave?Math.sin(t*12)*22-120:20;return `<g transform="translate(${x},${y}) scale(${sc})"><path d="M0 -96 V-124" stroke="#495057" stroke-width="7"/><circle cy="-130" r="11" fill="${Math.floor(t*4)%2?'#FF6B6B':'#FFD43B'}"/><rect x="-52" y="-98" width="104" height="76" rx="20" fill="#22B8CF"/><circle cx="-22" cy="-62" r="14" fill="#fff"/><circle cx="22" cy="-62" r="14" fill="#fff"/><circle cx="-22" cy="-62" r="6" fill="#1B1430"/><circle cx="22" cy="-62" r="6" fill="#1B1430"/><path d="M-16 -38 Q0 -28 16 -38" stroke="#1B1430" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="-60" y="-16" width="120" height="84" rx="16" fill="#1098AD"/><circle cx="-24" cy="22" r="13" fill="#FFD43B"/><rect x="2" y="8" width="42" height="10" rx="5" fill="#FF8787"/><rect x="2" y="26" width="30" height="10" rx="5" fill="#8CE99A"/><g transform="translate(60,0) rotate(${a})"><rect x="-9" y="0" width="18" height="54" rx="9" fill="#22B8CF"/><circle cy="58" r="12" fill="#FFD43B"/></g><g transform="translate(-60,0) rotate(20)"><rect x="-9" y="0" width="18" height="54" rx="9" fill="#22B8CF"/><circle cy="58" r="12" fill="#FFD43B"/></g><rect x="-44" y="68" width="32" height="28" rx="8" fill="#495057"/><rect x="12" y="68" width="32" height="28" rx="8" fill="#495057"/></g>`}
+function teddy(x,y,sc,c){return `<g transform="translate(${x},${y}) scale(${sc})"><circle cx="-34" cy="-76" r="18" fill="${c}"/><circle cx="34" cy="-76" r="18" fill="${c}"/><ellipse cy="26" rx="52" ry="54" fill="${c}"/><circle cy="-44" r="46" fill="${c}"/><ellipse cy="-30" rx="20" ry="15" fill="#FFE8CC"/><circle cx="-15" cy="-52" r="5" fill="#1B1430"/><circle cx="15" cy="-52" r="5" fill="#1B1430"/><circle cy="-36" r="6" fill="#1B1430"/><ellipse cy="32" rx="28" ry="32" fill="#FFE8CC"/><circle cx="-30" cy="76" r="18" fill="${c}"/><circle cx="30" cy="76" r="18" fill="${c}"/></g>`}
+function palmPot(x,y,sc){let s='';for(const a of [-70,-42,-15,15,42,70])s+=`<path d="M0 -60 q ${a*.8} -120 ${a*1.9} -${120-Math.abs(a)*.7} q -${a*.4} 40 -${a*1.9} ${120-Math.abs(a)*.7}Z" fill="${a%2?'#2B8A3E':'#37B24D'}"/>`;return `<g transform="translate(${x},${y}) scale(${sc})">${s}<path d="M-50 -60 H50 L38 60 H-38Z" fill="#F1F3F5"/><rect x="-56" y="-70" width="112" height="22" rx="8" fill="#DEE2E6"/></g>`}
+// shop front: fascia + sign (y 880..1000) + lit interior (y 1000..1500); counter drawn by mallCounter()
+function shopFront(x,c1,c2,inn,label,lc){return `<g transform="translate(${x},0)"><rect x="40" y="880" width="1000" height="630" fill="${c1}"/><rect x="70" y="1010" width="940" height="500" fill="${inn}"/><rect x="40" y="880" width="1000" height="130" fill="${c1}"/><rect x="40" y="996" width="1000" height="14" fill="${c2}"/>${T(720,976,56,label,lc,900,'middle')}</g>`}
+// static world, 4320 px wide: atrium 0 / cinema 1080 / shoes 2160 / toys 3240. Pan with transform on the parent group.
+function bgMall(){
+ const W=4320; let s=`<defs><linearGradient id="skyM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4DABF7"/><stop offset="1" stop-color="#D0EBFF"/></linearGradient><linearGradient id="flM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9ECEF"/><stop offset="1" stop-color="#BFC7D1"/></linearGradient></defs>`;
+ s+=`<rect x="-60" width="${W+120}" height="1920" fill="#F4EFE6"/><rect x="-60" width="${W+120}" height="230" fill="url(#skyM)"/>`;
+ for(let x=-60;x<W+60;x+=180) s+=`<path d="M${x} 0 L${x+60} 230" stroke="#fff" stroke-width="12"/>`;
+ s+=`<path d="M-60 110 H${W+60}" stroke="#fff" stroke-width="10"/><rect x="-60" y="226" width="${W+120}" height="40" fill="#CDB891"/>`;
+ // upper gallery with glass railing
+ s+=`<rect x="-60" y="560" width="${W+120}" height="250" fill="#E3D8C3"/>`;
+ for(let x=20;x<W;x+=260) s+=`<rect x="${x}" y="300" width="180" height="300" rx="10" fill="${['#FFE3E3','#E5DBFF','#D3F9D8','#FFF3BF'][Math.floor(x/260)%4]}"/>`;
+ s+=`<rect x="-60" y="800" width="${W+120}" height="80" fill="#CDB891"/>`;
+ // hanging snowflake banners in the top zone
+ for(let i=0;i<16;i++){const x=150+i*270; s+=`<g transform="translate(${x},0)"><path d="M0 0 V120" stroke="#ADB5BD" stroke-width="4"/><g transform="translate(0,160)" stroke="#fff" stroke-width="9" stroke-linecap="round"><circle r="52" fill="${['#7C3AED','#E8590C','#0CA678'][i%3]}" stroke="none"/>${[0,60,120].map(a=>`<path d="M0 -32 V32 M-9 -24 L0 -15 L9 -24 M-9 24 L0 15 L9 24" transform="rotate(${a})" fill="none" stroke-width="6"/>`).join('')}</g></g>`}
+ // floor
+ s+=`<rect x="-60" y="1500" width="${W+120}" height="420" fill="url(#flM)"/>`;
+ for(let i=-1;i<30;i++) s+=`<path d="M${i*160} 1500 L${i*160-110} 1920" stroke="#AEB7C2" stroke-width="4"/>`;
+ s+=`<path d="M-60 1600 H${W+60} M-60 1740 H${W+60}" stroke="#AEB7C2" stroke-width="4"/>`;
+ // atrium: back wall, sign, escalator, palms
+ s+=`<rect x="-60" y="880" width="1140" height="620" fill="#FBF7EF"/><g transform="translate(715,962)"><rect x="-190" y="-44" width="380" height="88" rx="44" fill="#1E1440"/>${T(0,18,50,'City Mall','#FFD43B',900,'middle')}</g>`;
+ s+=`<g><path d="M620 1500 L1060 960 H1120 V1060 L760 1500Z" fill="#868E96"/><path d="M600 1400 L1040 870" stroke="#343A40" stroke-width="22" stroke-linecap="round"/><path d="M640 1480 L1060 970" stroke="#CED4DA" stroke-width="12"/>`;
+ for(let i=0;i<9;i++) s+=`<path d="M${690+i*46} ${1480-i*56} h52" stroke="#495057" stroke-width="10"/>`;
+ s+=`</g>`+palmPot(90,1440,1.1)+palmPot(560,1440,.9);
+ // cinema
+ s+=shopFront(1080,'#9B1C31','#FFD43B','#3B0D1A','CINEMA','#FFD43B');
+ for(let i=0;i<24;i++) s+=`<circle cx="${1140+i*42}" cy="897" r="8" fill="${i%2?'#FFF3BF':'#FFD43B'}"/>`;
+ const post=(x,c,a)=>`<g transform="translate(${x},1060)"><rect width="150" height="210" rx="8" fill="#FFD43B"/><rect x="9" y="9" width="132" height="192" fill="${c}"/>${a}</g>`;
+ s+=post(1500,'#1864AB',`<circle cx="75" cy="80" r="34" fill="#FFF3BF"/><path d="M20 160 L60 100 L90 140 L110 115 L132 160Z" fill="#0B2545"/>`+T(75,188,20,'MOON HILL','#fff',900,'middle'));
+ s+=post(1880,'#5F3DC4',`<path d="M75 36 L92 84 L140 84 L102 112 L116 160 L75 130 L34 160 L48 112 L10 84 L58 84Z" fill="#FFD43B"/>`+T(75,188,20,'STAR TRIP','#fff',900,'middle'));
+ // shoes
+ s+=shopFront(2160,'#1C7ED6','#fff','#E7F5FF','HAPPY STEPS','#fff');
+ const sc=['#F03E3E','#7C3AED','#0CA678','#F59F00','#212529','#E64980'];
+ for(let r=0;r<3;r++){const y=1130+r*110; s+=`<rect x="2250" y="${y}" width="890" height="12" rx="6" fill="#A5D8FF"/>`;for(let i=0;i<7;i++) s+=sneaker(2312+i*126,y-28,.44,sc[(i+r*2)%6])}
+ // toys
+ s+=shopFront(3240,'#F59F00','#E03131','#FFF4E6','TOY PLANET','#fff');
+ for(let i=0;i<18;i++) s+=`<rect x="${3280+i*55.6}" y="880" width="28" height="22" fill="${['#E03131','#1C7ED6','#2B8A3E'][i%3]}"/>`;
+ for(let r=0;r<3;r++){const y=1150+r*120; s+=`<rect x="3330" y="${y}" width="890" height="12" rx="6" fill="#FFC078"/>`;
+  for(let i=0;i<7;i++){const x=3390+i*124,m=(i+r)%4; s+= m===0?teddy(x,y-42,.45,'#B08968'):m===1?`<circle cx="${x}" cy="${y-36}" r="36" fill="#E64980"/><path d="M${x-36} ${y-36} h72 M${x} ${y-72} v72" stroke="#fff" stroke-width="8"/>`:m===2?toyRobot(x,y-44,.45,0):`<g transform="translate(${x},${y})"><rect x="-38" y="-36" width="36" height="36" fill="#1C7ED6"/><rect x="2" y="-36" width="36" height="36" fill="#2B8A3E"/><rect x="-18" y="-72" width="36" height="36" fill="#E03131"/></g>`}}
+ return s;
+}
+// counter at local x 590..1060 (world coords), with shop colour + POS mirroring the panel
+function mallCounter(x,c1,c2,label,st,t){return `<g transform="translate(${x},0)"><rect x="570" y="1262" width="490" height="26" rx="8" fill="#fff"/><rect x="586" y="1286" width="458" height="330" fill="${c1}"/><rect x="586" y="1286" width="458" height="16" fill="${c2}"/></g>`+posTerminal(x+665,1172,.4,st,t)}
+// looks
+const spaceBunsBack=`<circle cx="-92" cy="-112" r="52" fill="#3A1F14"/><circle cx="92" cy="-112" r="52" fill="#3A1F14"/><path d="M-118 -122 a30 30 0 0 1 50 -20 M68 -142 a30 30 0 0 1 50 20" stroke="#5C3524" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M-118 0 Q-130 90 -96 120 L96 120 Q130 90 118 0Z" fill="#3A1F14"/>`;
+const spaceBunsFront=`<path d="M-114 34 Q-124 -134 0 -132 Q124 -134 114 34 Q112 -36 60 -66 Q30 -78 0 -96 Q-30 -78 -60 -66 Q-112 -36 -114 34Z" fill="#3A1F14"/><path d="M0 -130 V-96" stroke="#5C3524" stroke-width="5"/><rect x="-96" y="-92" width="34" height="14" rx="7" fill="#FF6B9D" transform="rotate(-40 -79 -85)"/><rect x="62" y="-92" width="34" height="14" rx="7" fill="#FFD43B" transform="rotate(40 79 -85)"/>`;
+const dungarees=(tl,w)=>`${[-1,1].map(d=>{const a=d*(w||0);return `<g transform="translate(${d*78},${tl-20}) rotate(${a})"><rect x="-66" y="0" width="132" height="190" fill="#E8590C"/><rect x="-72" y="164" width="144" height="34" rx="10" fill="#D9480F"/><path d="M-60 250 V214 Q-56 196 -20 198 H30 Q80 210 86 250Z" fill="#fff"/><rect x="-62" y="242" width="150" height="16" rx="8" fill="#7C3AED"/></g>`}).join('')}<path d="M-150 190 H150 M-158 240 H158" stroke="#fff" stroke-width="15" opacity=".85"/><path d="M-86 232 H86 V330 H160 V${tl} H-160 V330 H-86Z" fill="#E8590C"/><path d="M-78 240 L-96 138 M78 240 L96 138" stroke="#E8590C" stroke-width="26" stroke-linecap="round"/><circle cx="-72" cy="250" r="11" fill="#FFD43B"/><circle cx="72" cy="250" r="11" fill="#FFD43B"/><rect x="-44" y="262" width="88" height="56" rx="10" fill="#D9480F"/><path d="M0 272 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2Z" fill="#FFD43B"/>`;
+const moonEar=`<circle cx="-104" cy="44" r="11" fill="#FF6B9D"/><circle cx="104" cy="44" r="11" fill="#FF6B9D"/>`;
+const pillboxHat=`<path d="M-106 0 Q-112 -110 0 -112 Q112 -110 106 0 Q96 -56 0 -62 Q-96 -56 -106 0Z" fill="#212529"/><rect x="-70" y="-150" width="140" height="62" rx="14" fill="#C92A2A"/><rect x="-70" y="-108" width="140" height="14" fill="#FFD43B"/>`;
+const bowTie=`<path d="M0 146 L-40 124 V168Z M0 146 L40 124 V168Z" fill="#FFD43B"/><circle cy="146" r="11" fill="#F59F00"/>`;
+const hairBlondBob=`<path d="M-118 60 Q-134 -134 0 -132 Q134 -134 118 60 L94 60 Q100 -30 70 -62 Q10 -34 -84 -40 Q-98 10 -94 60Z" fill="#E9B949"/><path d="M-108 -50 Q0 -150 108 -50" stroke="#fff" stroke-width="16" fill="none"/>`;
+const propCap=(t)=>`<path d="M-108 -34 Q-104 -140 0 -140 Q104 -140 108 -34Z" fill="#E03131"/><path d="M-36 -132 Q-46 -80 -40 -34 H40 Q46 -80 36 -132Z" fill="#FFD43B"/><path d="M0 -140 V-158" stroke="#495057" stroke-width="7"/><ellipse cy="-160" rx="${8+52*Math.abs(Math.cos(t*9))}" ry="9" fill="#1C7ED6"/><path d="M-106 -30 Q-120 10 -100 30 M106 -30 Q120 10 100 30" stroke="#F1F3F5" stroke-width="22" fill="none" stroke-linecap="round"/>`;
+const whiteMust=`<path d="M0 38 Q-30 26 -56 48 Q-28 58 0 46 Q28 58 56 48 Q30 26 0 38Z" fill="#F1F3F5"/>`;
+const suspenders=`<path d="M-70 150 L-60 560 M70 150 L60 560" stroke="#E03131" stroke-width="20"/>`;
+const phoneHold=(h,glow,skin)=>`<g transform="translate(${h[0]},${h[1]-40}) rotate(-12)"><rect x="-34" y="-62" width="68" height="124" rx="14" fill="#1E1E2E"/><rect x="-28" y="-54" width="56" height="106" rx="9" fill="${glow?'#7C3AED':'#4C1D95'}"/><rect x="-22" y="-20" width="44" height="28" rx="5" fill="#C4A7FF"/></g><circle cx="${h[0]}" cy="${h[1]+10}" r="30" fill="${skin}"/>`;
+// POS close-up page (from citytap, reusable)
+function shopPos(o,t){
+ const st=t<o.tap?0:(t<o.ok?1:2);
+ let p=posTerminal(300,250,1.05,st,t);
+ if(st===2){const r=ease(seg(t,o.ok+.2,o.ok+.9)); p=`<g transform="translate(300,${110-r*90})"><rect x="-70" y="0" width="140" height="${20+r*90}" fill="#fff" stroke="#DEE2E6" stroke-width="3"/>${r>.6?`<rect x="-46" y="16" width="92" height="8" rx="4" fill="#ADB5BD"/><rect x="-46" y="34" width="60" height="8" rx="4" fill="#ADB5BD"/>`:''}</g>`+p}
+ p+=`<g transform="translate(680,52)"><rect x="-170" y="-30" width="340" height="60" rx="30" fill="${o.col}"/>${T(0,12,30,o.label,'#fff',900,'middle')}</g>`;
+ const k=ease(seg(t,o.p+.3,o.tap)); const px=lerp(790,590,k), py=lerp(340,260,k);
+ p+=phoneBig(px,py,lerp(16,-6,k),st===2);
+ if(t>=o.tap-.3&&t<o.ok+.3) p+=arcs(px-118,py-20,(t*1.5)%1,'#7C3AED',180);
+ if(st===2){const r=back(seg(t,o.ok,o.ok+.4)); p+=`<g transform="translate(690,480) scale(${r})"><rect x="-170" y="-36" width="340" height="72" rx="36" fill="#2F9E44"/>${T(0,13,34,'Approved','#fff',900,'middle')}</g>`}
+ return p;
+}
+$('room').innerHTML='<g id="worldG">'+bgMall()+'</g>';
+const FA=['۱','۲','۳'];
+const SHOP=[{x:1080,p:E.p1,tap:E.t1,ok:E.k1,c1:'#C2255C',c2:'#FFD43B',label:'Cinema',col:'#C2255C'},{x:2160,p:E.p2,tap:E.t2,ok:E.k2,c1:'#1864AB',c2:'#74C0FC',label:'Happy Steps',col:'#1C7ED6'},{x:3240,p:E.p3,tap:E.t3,ok:E.k3,c1:'#E03131',c2:'#FFD43B',label:'Toy Planet',col:'#E8590C'}];
+// camera: world x offset, pans ~0.7 s at each scene start
+const PAN=.75;
+function cam(t){let x=0,v=0;for(const s of SHOP){const k=seg(t,s.p-.15,s.p-.15+PAN);x+=1080*ease(k);if(k>0&&k<1)v=1}return [x,v]}
+function render(t){
+ const [cx,walk]=cam(t);
+ $('worldG').setAttribute('transform',`translate(${-cx},0)`);
+ const pages=[['pgHook',0,E.h1],['pgW',E.h1,E.p1],['pg1',E.p1,E.p2],['pg2',E.p2,E.p3],['pg3',E.p3,E.sm],['pgS',E.sm,99]];
+ for(const [id,a,b] of pages){const o=(a===0?1:seg(t,a,a+.3))*(1-seg(t,b,b+.3));$(id).style.opacity=o;$(id).style.transform=`translateX(${a===0?0:(1-seg(t,a,a+.3))*60}px)`}
+ let stp,ht;
+ if(t<E.h1){stp='مرکز خرید';ht='کیف پول نداری؟ گوشیت کافیه!'}
+ else if(t<E.p1){stp='شروع';ht='کارت در Apple Pay / Google Pay'}
+ else if(t<E.p2){stp='۱';ht='سینما، با گوشی'}
+ else if(t<E.p3){stp='۲';ht='کفش‌فروشی، با یه تپ'}
+ else if(t<E.sm){stp='۳';ht='اسباب‌بازی‌فروشی، با گوشی'}
+ else {stp='حضوری';ht='هر جا ویزای کانتکت‌لس قبول کنن'}
+ $('stp').textContent=stp;$('ht').textContent=ht;
+ const pin=back(seg(t,0,0.5)); $('panel').style.transform=`scale(${0.75+0.25*pin})`; $('panel').style.opacity=seg(t,0,.12);
+ // hook: wallet + no sign -> phone with the card, 3 purchases popping around it
+ if(t<E.h1+.4){ let h=`<g transform="translate(200,270) scale(${back(seg(t,.1,.5))})">${walletIcon(0,0,1.5)}</g>`+noSign(200,270,120,back(seg(t,.7,1.1)));
+   const a=seg(t,1.2,1.6); h+=`<path opacity="${a>0?1:0}" d="M362 270 H${362+78*a}" stroke="#7C3AED" stroke-width="16" stroke-linecap="round"/>`+(a>=1?`<path d="M420 240 L452 270 L420 300" stroke="#7C3AED" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:'');
+   const k=back(seg(t,1.4,1.9)); if(k>0) h+=`<g transform="translate(590,270) scale(${k*1.25})">${phoneBig(0,0,Math.sin(t*3)*3,false)}</g>`;
+   const I=[(x,y,z)=>popcorn(x,y,z,t),(x,y,z)=>sneaker(x,y,z,'#F03E3E',-8),(x,y,z)=>toyRobot(x,y,z,t,true)];
+   const pos=[[800,120,.72],[812,280,.66],[805,430,.72]];
+   I.forEach((f,i)=>{const q=back(seg(t,1.9+i*.25,2.3+i*.25)); if(q>0) h+=f(pos[i][0],pos[i][1]+Math.sin(t*3+i)*5,pos[i][2]*q)});
+   $('hookSvg').innerHTML=h; }
+ // wallet
+ if(t>E.h1-.1&&t<E.p1+.4){ const pressed=t>=E.add, k=ease(seg(t,E.add,E.add+.6));
+   let w=`<defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9F67FF"/><stop offset="1" stop-color="#4C1D95"/></linearGradient></defs>`+T(60,70,44,'Wallet','#fff',900);
+   w+=T(860,70,26,'Apple Pay · Google Pay','#ADB5BD',700,'end');
+   w+=`<rect x="540" y="370" width="320" height="120" rx="22" fill="#343A40"/><rect x="540" y="330" width="320" height="120" rx="22" fill="#495057"/>`;
+   const cx=lerp(50,540,k), cy=lerp(125,280,k), cs=lerp(.94,0.64,k);
+   w+=`<g transform="translate(${cx},${cy}) scale(${cs})"><rect width="500" height="300" rx="30" fill="url(#cg)"/>${T(40,66,38,'zoodcart','#fff')}<rect x="40" y="110" width="76" height="56" rx="12" fill="#E9C46A"/>${T(40,258,32,'•••• 4826','#fff',700)}<text x="460" y="262" text-anchor="end" font-family="Vaz" font-weight="900" font-style="italic" font-size="46" fill="#fff">VISA</text></g>`;
+   const bs=(t>=E.add&&t<E.add+.15)?0.95:1;
+   if(!pressed||k<1){ w+=`<g transform="translate(700,190) scale(${bs})" opacity="${1-k}"><rect x="-130" y="-42" width="290" height="84" rx="42" fill="#fff"/>${T(15,12,32,'Add to Wallet','#111',900,'middle')}</g>`;
+     if(!pressed) w+=`<circle cx="800" cy="${262+Math.sin(t*5)*6}" r="26" fill="#FFD43B" opacity=".9"/>`; }
+   if(t>=E.add && t<E.add+.5){const r=(t-E.add)/.5; w+=`<circle cx="700" cy="190" r="${40+r*120}" fill="none" stroke="#fff" stroke-width="6" opacity="${1-r}"/>`}
+   const ok=back(seg(t,E.add+.6,E.add+1.0));
+   w+=(ok>0.02?OKC(230,260,ok*1.5)+`<g opacity="${Math.min(1,ok)}">${T(230,390,44,'Ready to tap','#8CE99A',900,'middle')}</g>`:'');
+   $('walletSvg').innerHTML=w; }
+ // 3 POS pages
+ const item=[(r)=>popcorn(112,400,.95*r,t)+(r>.05?cineTicket(118,190,.8*r,-10):''),(r)=>sneaker(100,360,.74*r,'#F03E3E',-12),(r)=>toyRobot(112,360,1.05*r,t,true)];
+ SHOP.forEach((s,i)=>{const end=[E.p2,E.p3,E.sm][i]; if(t<s.p-.1||t>end+.4) return;
+   let p=shopPos({label:s.label,col:s.col,p:s.p,tap:s.tap,ok:s.ok},t);
+   if(t>=s.ok+.25) p+=item[i](back(seg(t,s.ok+.25,s.ok+.65)));
+   $('p'+(i+1)+'Svg').innerHTML=p});
+ // summary
+ if(t>E.sm-.1){ let p=''; const B=[['سینما','#C2255C',(k)=>popcorn(0,-8,.8*k,t)],['کفش‌فروشی','#1C7ED6',(k)=>sneaker(0,-30,.8*k,'#F03E3E',-8)],['اسباب‌بازی','#E8590C',(k)=>toyRobot(0,-22,.85*k,t,true)]];
+   B.forEach((b,i)=>{const k=back(seg(t,E.sm+.1+i*.22,E.sm+.45+i*.22)); if(k<=0) return; p+=`<g transform="translate(${770-i*310},200) scale(${k})"><rect x="-135" y="-165" width="270" height="330" rx="32" fill="#fff"/><g transform="translate(0,-10)">${b[2](1)}</g>${TR(0,138,36,b[0],b[1])}</g>`+OKC(770-i*310+118,48,back(seg(t,E.sm+.8+i*.2,E.sm+1.1+i*.2))*.75)});
+   const q=back(seg(t,E.sm+1.1,E.sm+1.5)); if(q>0) p+=`<g transform="translate(460,450) scale(${q})"><rect x="-400" y="-42" width="800" height="84" rx="42" fill="#1E1440"/>${T(0,13,36,'Visa contactless · Apple Pay · Google Pay','#FFD43B',900,'middle')}</g>`;
+   $('sSvg').innerHTML=p; }
+ $('hl').innerHTML='';
+ // ---- characters ----
+ const blink=(off)=>((t+off)%3.4)<0.12;
+ let world='';
+ const CL=[{skin:'#C68642',skinDark:'#A66D30',shirt:'#C92A2A',shirt2:'#A61E1E',hairSvg:pillboxHat,apron:bowTie,browCol:'#212529'},
+  {skin:'#FFDBAC',skinDark:'#E8B98A',shirt:'#212529',shirt2:'#343A40',hairSvg:hairBlondBob,browCol:'#A87B1E',apron:`<rect x="-40" y="210" width="80" height="40" rx="8" fill="#74C0FC"/>`},
+  {skin:'#8D5524',skinDark:'#70421B',shirt:'#FFF3BF',shirt2:'#FFE066',hairSvg:propCap(t),beard:whiteMust,glasses:true,apron:suspenders,browCol:'#F1F3F5'}];
+ SHOP.forEach((s,i)=>{ if(Math.abs(s.x-cx)>1100) return;
+   const o={x:s.x+870,y:1110,sc:.62,brow:'happy',mouth:'smile',lookx:-12,looky:4,handL:[-100,400],handR:[100,400],blink:blink(i*.9+1),...CL[i]};
+   if(t>=s.ok){o.mouth='big';o.handR=L([100,400],[190,-70],back(seg(t,s.ok,s.ok+.4)));o.thumbR=true}
+   const st=t<s.tap?0:(t<s.ok?1:2);
+   world+=character(o)+mallCounter(s.x,s.c1,s.c2,s.label,st,t);
+   if(t>=s.tap-.3&&t<s.ok+.3) world+=arcs(s.x+628,1160,(t*2)%1,'#7C3AED',180);
+ });
+ let ch=`<g transform="translate(${-cx},0)">${world}</g>`;
+ const bob=walk?Math.abs(Math.sin(t*13))*-22:Math.sin(t*2.2)*3;
+ const H={x:315,y:1130+bob,sc:.98,rot:walk?Math.sin(t*13)*2.5:0,skin:'#E0AC69',skinDark:'#C68F4E',shirt:'#37B2A6',shirt2:'#2A9187',torso:480,hairBack:spaceBunsBack,hairSvg:spaceBunsFront,apron:dungarees(480,walk?Math.sin(t*13)*12:0),extra:moonEar,browCol:'#3A1F14',brow:'happy',mouth:'smile',lookx:0,looky:0,handL:[-100,400],handR:[100,400]};
+ H.open=['h1','h2','h3','h4','h5'].reduce((a,k)=>a+amp(k,t),0); H.blink=blink(.3);
+ const talk=()=>H.open>.06;
+ // purchases stay with her: popcorn (left hand) -> + shoe bag on the same arm
+ let carry='';
+ const got=SHOP.map(s=>t>=s.ok+.45);
+ if(got[0]){const k=ease(seg(t,E.k1+.45,E.k1+.85)); H.handL=L([-100,400],[-165,120],k); carry+=popcorn(H.handL[0]-8,H.handL[1]-40,.72*k,t)+`<circle cx="${H.handL[0]}" cy="${H.handL[1]+8}" r="28" fill="${H.skin}"/>`}
+ if(got[1]){const k=back(seg(t,E.k2+.45,E.k2+.85)); carry=shopBag(-168,262+(walk?Math.sin(t*13)*6:0),.72*k,'#1C7ED6','STEPS')+carry}
+ H.hold=carry;
+ if(t<E.h1){H.x=315; const k=back(seg(t,.2,.7)); if(t<1.4){H.brow='sad';H.mouth='o';H.handL=L([-100,400],[-190,70],k);H.handR=L([100,400],[190,70],k)} else {const q=back(seg(t,1.4,1.8));H.handL=L([-190,70],[-100,400],Math.min(1,q));H.handR=L([190,70],[205,-120],q);H.hold=phoneHold(H.handR,true,H.skin);H.brow='up';H.mouth='big'} H.looky=-8;H.lookx=8}
+ if(t>=E.h1&&t<E.p1){ if(t<E.h1+1.3){H.handR=[205,-70+Math.sin(t*14)*22]} else {const k=ease(seg(t,E.h1+1.3,E.h1+1.7));H.handR=L([205,-70],[185,90],k);H.hold=phoneHold(H.handR,t>=E.add,H.skin);H.lookx=10;H.looky=-4} if(t>=E.add+.6&&!talk())H.mouth='big'}
+ SHOP.forEach((s,i)=>{const end=[E.p2,E.p3,E.sm][i]; if(t<s.p||t>=end) return;
+   const R=[318,78], a=ease(seg(t,s.p+.2,s.tap-.1)), b=ease(seg(t,s.ok+.3,s.ok+.7));
+   let h=L([185,120],R,a); h=L(h,i===2?[215,60]:[190,40],b); H.handR=h; H.lookx=14;H.looky=t<s.ok?8:0;
+   if(i===2&&b>.5) H.hold+=toyRobot(h[0],h[1]-92,.85,t,true)+`<circle cx="${h[0]}" cy="${h[1]+4}" r="30" fill="${H.skin}"/>`;
+   else H.hold+=phoneHold(h,t>=s.ok,H.skin);
+   if(t>=s.ok){H.lookx=0;if(!talk())H.mouth='big'; if(i===2)H.extra=moonEar+sparkles(t)} });
+ if(t>=E.sm){const h=[215,60+Math.sin(t*5)*8];H.handR=h;H.hold+=toyRobot(h[0],h[1]-92,.85,t,true)+`<circle cx="${h[0]}" cy="${h[1]+4}" r="30" fill="${H.skin}"/>`;if(!talk())H.mouth='big'}
+ ch+=character(H);
+ $('chars').innerHTML=ch;
+ { let n='',o=0,sx=1; const sc=[[E.p1,E.p2,0],[E.p2,E.p3,1],[E.p3,E.sm,2]];
+   for(const [a,b,i] of sc){if(t>=a&&t<b){n=FA[i];o=1-seg(t,b-.2,b);sx=back(seg(t,a,a+.4))}}
+   const el=$('cnt'); el.textContent=n; el.style.opacity=o; el.style.transform=`scale(${sx*.85}) rotate(${Math.sin(t*4)*6}deg)`; }
+ let fx='';
+ if(t>=E.k3+.3&&t<E.k3+3.4){const dt=t-E.k3-.3; const cols=['#FFD43B','#7C3AED','#C4A7FF','#51CF66','#FF6B6B','#4DABF7'];
+  for(let i=0;i<70;i++){const r1=Math.sin(i*12.9898)*43758.5453, r=r1-Math.floor(r1); const r2=Math.sin(i*78.233)*12345.678, q=r2-Math.floor(r2);
+   const ang=-Math.PI/2+(r-.5)*2.4, sp=700+q*900; const x=780+Math.cos(ang)*sp*dt, y=1000+Math.sin(ang)*sp*dt+900*dt*dt; if(y>1950)continue;
+   fx+=`<rect x="${x}" y="${y}" width="18" height="30" rx="4" fill="${cols[i%6]}" transform="rotate(${(i*47+dt*500*(q-.5))} ${x} ${y})" opacity="${1-seg(dt,2.2,3)}"/>`}}
+ $('fx').innerHTML=fx;
+ let sub='';
+ for(const k in C.lines){const c=C.cues[k]; if(t>=c[0]-.1&&t<=c[0]+c[1]+.25){const l=C.lines[k];
+   const k2=seg(t,c[0]-.1,c[0]+.1); sub=`<div class="sb" style="opacity:${k2};transform:translateY(${(1-k2)*20}px)">${l.who?`<div class="who" style="background:${l.col}">${l.who}</div><br>`:''}<div class="tx">${l.t}</div></div>`}}
+ $('subs').innerHTML=sub;
+ const ct=ease(seg(t,E.cta,E.cta+.6)); $('cta').style.opacity=ct; $('cta').style.transform=`scale(${1.08-0.08*ct})`;
+ $('ctain').style.transform=`translateY(${(1-ct)*60}px)`; $('subs').style.opacity=1-ct;
+}
+window.render=render;
+</script></body></html>
