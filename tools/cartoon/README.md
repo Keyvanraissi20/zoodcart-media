@@ -249,3 +249,10 @@ plus an internal-pause squeeze (silenceremove stop_periods=-1:stop_duration=0.18
 - Extra beat: the important client (small background `character()` sc .46 at (690,985)) walks in and waves after Approved. Receipt strip shortened to 62 px so it doesn't cover him.
 - Looks: Farzad `hairExec` + glasses + `suit(c,c2,tie)` (apron slot); Ghazal `hairWavyHoney`/`hairWavyHoneyBack` + coral blazer + `expoBadge(c)`; barista `hairManBun` + `beardFullX` + `apronCoffee`; client `hairClient` (grey).
 - Audio: standard trim + stop_silence 0.12 (-38 dB) + atempo 1.08 → 36.7 s. Voices: Kore, Fenrir (Farzad), Aoede (Ghazal), Orus (barista). Cover at t≈26.6.
+
+2026-12-16 STORY variant "balloon" (scene_story_balloon.html + build_story_balloon.py + mix_story_balloon.py), format F5 montage, mode سفر, one day in a hot-air-balloon valley (dawn/noon/night; built on the seaside F5 template):
+- Backgrounds redrawn per frame: `bgBalloonDawn(t,lift)` (fairy-chimney valley + drifting balloons; `lift` px drops the ground as our own balloon rises), `bgPottery(t)` (stone bazaar shop, decorated plates in the top zone, pot shelves, sunny arch, "Terra Pottery"), `bgCaveTerrace(t)` (stars, moon, swaying lanterns, lit rock houses, glowing balloons, "Cave Terrace").
+- Take-off beat: hook starts in the air, scene 1 books from a stone terrace, and at E.fly (≥1.35 s after the ticket) `basketFront(t,k)` (wicker basket, ropes, burner flame + balloon fabric in the top zone) fades in. Mix adds a burner roar (random noise).
+- Reusable: `balloon(x,y,sc,c1,c2,glow)`, `chimney(x,y,w,h,c,win)`, `pot(x,y,sc,c,c2,kind 0..2)`, `plate()`, `lantern(x,y,sc,c,t)`, `teaGlass`, `claypot`, `camera`, `flightTicket(k,stampK)`, kilim counter pattern.
+- Looks: Behzad (middle-aged photographer) `explorerHat` + `beardSalt` + `photoVest(tl)`; potter `hairPotter/hairPotterBack` (dotted green bandana) + `clayApron`; waiter `hairWaiter` + `waiterVest` (no line).
+- Audio 6 lines: trim + stop_silence 0.14 (-38 dB) + atempo 1.08 → 30.7 s, no extra speed-up needed ("ضرب‌آهنگ تند" in the style prompt helps). Voices: Kore, Charon (Behzad), Zephyr (potter). TTS done within ~4 min.
