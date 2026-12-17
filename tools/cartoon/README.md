@@ -256,3 +256,9 @@ plus an internal-pause squeeze (silenceremove stop_periods=-1:stop_duration=0.18
 - Reusable: `balloon(x,y,sc,c1,c2,glow)`, `chimney(x,y,w,h,c,win)`, `pot(x,y,sc,c,c2,kind 0..2)`, `plate()`, `lantern(x,y,sc,c,t)`, `teaGlass`, `claypot`, `camera`, `flightTicket(k,stampK)`, kilim counter pattern.
 - Looks: Behzad (middle-aged photographer) `explorerHat` + `beardSalt` + `photoVest(tl)`; potter `hairPotter/hairPotterBack` (dotted green bandana) + `clayApron`; waiter `hairWaiter` + `waiterVest` (no line).
 - Audio 6 lines: trim + stop_silence 0.14 (-38 dB) + atempo 1.08 → 30.7 s, no extra speed-up needed ("ضرب‌آهنگ تند" in the style prompt helps). Voices: Kore, Charon (Behzad), Zephyr (potter). TTS done within ~4 min.
+
+2026-12-17 STORY variant "yalda" (scene_story_yalda.html + build_story_yalda.py + mix_story_yalda.py), format F1 dialogue, mode آنلاین, Yalda night in a Persian living room (gift for a brother abroad; built on the kitchen F1 template):
+- `bgYalda(t)` (plum wallpaper, pomegranate + light garland in the top zone, snowy window, wall rug between the heads, arched candle niche); front = korsi with termeh quilt, `watermelon`, `pomegranate`, `pomOpen`, `candle(x,y,h,t,c)`, tea glasses, shared laptop (lit 3 = red glow).
+- Panel: route map hook (home -> `brotherDot(x,y,r,happy,t,id)` circular avatar, flying `giftBox`), "Sunny Gifts" order fails then confirms (avatar turns happy + `heart`s), zoodcart.ir rows, Wallet page. CTA card carries a «یلداتون مبارک» line (seasonal: remove when reusing).
+- Looks: Niloofar `hairNilBack/Front` + `vestTermeh` + `pomEar`; grandpa `hairAgha` (knit beanie) + `beardAgha` + `sweaterV` + glasses.
+- E.k is tied to the pause before «پرداخت شد» (f2 + 2.5 s; find it with silencedetect). Audio 6 lines, trim + stop_silence 0.14 + atempo 1.08 -> 30.1 s. Voices: Kore, Leda (Niloofar), Orus (grandpa). TTS done within ~4 min.
