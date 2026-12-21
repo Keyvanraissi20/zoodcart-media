@@ -295,3 +295,13 @@ plus an internal-pause squeeze (silenceremove stop_periods=-1:stop_duration=0.18
 - Panel: hook = tablet with locked invented app "Melodia · Piano Coach" (`artPiano(t)` tile, grey "PRO lessons" bar with lock) + "?"; fail checkout "Subscribe" → Card not accepted; zoodcart.ir rows; studio-style `checkout()` → "Subscription active" + `proBadge(x,y,k)` + rising notes; Wallet page. Floating notes rise from the piano after success (#fx). CTA extra line «اشتراک اپ‌ها و سایت‌های خارجی».
 - Looks: Aydin `hairAydin` (side-swept dark) + `stubbleA` + `turtleneck` (mustard), tan skin; teacher Parvaneh `hairParvaneh` (silver bun with pencil) + glasses + `shawlP` (purple, gold dots) + `pearlP`.
 - E.k = f2+1.75 (pause before «پرداخت شد» at ~1.4 s in f2; check with silencedetect). Mix adds a piano arpeggio after success. Audio 6 lines: trim + stop_silence 0.14 (-38 dB) + atempo 1.08 → 32.8 s. Voices: Kore, Charon (Aydin), Leda (Parvaneh). TTS done within ~3 min.
+2026-12-21 STORY "winter-market" (scene_/build_/mix_2026-12-21-winter-market.*), F2 host in TIPS format (حضوری), derived from the mall variant (same pan camera / panel pages / host walk):
+- `bgWinter()` 4320-px world: dusk sky + stars + moon, snowy town silhouette with lit windows, string lights (top zone), snow ground with footprints;
+  entrance arch "Winter Market" + `pine()` decorated tree + `snowman()` + lamp post; `hut(x,wood,roof,inn,label,lc)` wooden market hut with snowy roof & icicles
+  (Cocoa Hut with mugs + pot, Wool & Co with hanging scarves, Carousel with a generic carousel inside); `stallCounter()` wooden counter with snow + POS.
+- New props: `cocoaCup(x,y,sc,t)` steaming mug, `scarfProp(x,y,sc,c1,c2)`, `contactlessIcon()`, `fingerprintIcon()`, `miniCard()`, `cineTicket(...,lab,col)` now takes a label ("RIDE").
+- `shopPos(o,t)` options: `o.cl` pops a "contactless" symbol hint pointing at the POS; `o.bio` shows a Face ID / fingerprint confirm card on the phone between tap and ok
+  (build uses a longer tap→ok gap, 1.3 s, for that stall).
+- Host look: `beanie`, `shortBeard`, `puffer(tl)` quilt lines, `scarfOn(t,k)` (scarf appears on the host after the scarf purchase); vendors: `bunBack/bunFront` + earmuffs, grey curls + beard, pillbox hat.
+- Snowfall overlay in the fx layer (deterministic). Summary page = the 3 tips with numbered badges.
+- Voices: narrator Kore, host Orus. Gemini clips were slow (~38 s): internal pauses compressed with silenceremove stop_periods=-1:stop_duration=0.22 and atempo 1.18×1.12 → 34.5 s.
