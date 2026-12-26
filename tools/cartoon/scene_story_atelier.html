@@ -1,0 +1,351 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- 2026-12-26 STORY variant "atelier" (built on fireside) (F2 host, آنلاین): host Mani in a winter living room by the fireplace; panel pages hook / 3 badges / app checkout / course checkout / gift card checkout / how-to chain. -->
+<style>
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Medium.ttf);font-weight:500}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Bold.ttf);font-weight:700}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Black.ttf);font-weight:900}
+svg text{direction:ltr;unicode-bidi:embed}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#2B1B17;font-family:Vaz,sans-serif}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#panel{position:absolute;left:80px;top:270px;width:920px;height:640px;border-radius:40px;background:#F7F5FF;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden;transform-origin:50% 0%}
+#hdr{position:absolute;left:0;right:0;top:0;height:104px;background:#1E1440;display:flex;align-items:center;justify-content:center;gap:20px;direction:rtl}
+.stp{font-size:30px;font-weight:900;color:#1E1440;background:#FFD43B;border-radius:999px;padding:2px 24px}
+.ht{font-size:40px;font-weight:900;color:#fff}
+.pg{position:absolute;left:0;top:104px;width:920px;height:536px;opacity:0}
+.zc{font-size:22px;font-weight:900;color:#fff;background:#7C3AED;border-radius:12px;padding:4px 12px}
+.card{width:500px;height:300px;border-radius:30px;background:linear-gradient(135deg,#9F67FF 0%,#7C3AED 45%,#4C1D95 100%);position:relative;box-shadow:0 20px 50px rgba(124,58,237,.5);direction:ltr;text-align:left;overflow:hidden}
+.card .chip{position:absolute;left:44px;top:108px;width:76px;height:56px;border-radius:12px;background:linear-gradient(135deg,#FFE29A,#D4A537)}
+.card .nm{position:absolute;left:44px;top:32px;font-size:34px;font-weight:900;color:#fff}
+.card .vt{position:absolute;right:40px;top:40px;font-size:22px;font-weight:700;color:#E9DDFF;letter-spacing:3px}
+.card .num{position:absolute;left:44px;bottom:40px;font-size:32px;font-weight:700;color:#fff;letter-spacing:4px}
+.card .vs{position:absolute;right:40px;bottom:32px;font-size:44px;font-weight:900;font-style:italic;color:#fff}
+.card .shine{position:absolute;left:-60%;top:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg)}
+.url{position:absolute;left:60px;right:60px;top:26px;height:60px;border-radius:30px;background:#E6E1F5;display:flex;align-items:center;justify-content:center;gap:12px;font-size:32px;font-weight:700;color:#3B2667;direction:ltr}
+#subs{position:absolute;left:50px;right:50px;top:1335px;direction:rtl;text-align:center}
+.sb{display:inline-block;background:rgba(26,15,10,.86);border-radius:30px;padding:20px 34px 24px;border:3px solid rgba(255,212,59,.4);max-width:980px}
+.who{display:inline-block;font-size:28px;font-weight:900;color:#fff;border-radius:999px;padding:4px 22px;margin-bottom:6px}
+.tx{font-size:44px;font-weight:700;color:#fff;line-height:1.5}
+#cta{background:linear-gradient(180deg,#0B0820,#1A1035);direction:rtl;text-align:center;opacity:0}
+.glow{position:absolute;border-radius:50%;filter:blur(120px);background:#7C3AED}
+.pill{display:inline-block;background:#7C3AED;color:#fff;font-weight:700;border-radius:999px}
+.opill{display:inline-block;border:5px solid #C4A7FF;color:#C4A7FF;font-weight:700;border-radius:999px}
+.badge{width:250px;height:300px;border-radius:30px;background:#fff;box-shadow:0 10px 30px rgba(30,20,64,.15);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;direction:rtl}
+.badge b{font-size:36px;font-weight:900;color:#1E1440}
+
+.cnt{position:absolute;width:150px;height:150px;border-radius:50%;background:#FFD43B;color:#1E1440;font-size:100px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.4);border:8px solid #fff;opacity:0}
+.lbl{position:absolute;font-size:44px;font-weight:900;direction:rtl;padding:8px 30px;border-radius:999px}
+</style></head><body><div id="stage">
+<body><div id="stage">
+<svg id="room" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="hl" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="chars" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="panel">
+  <div id="hdr"><span class="stp" id="stp"></span><span class="ht" id="ht"></span></div>
+  <div class="pg" id="pgHook" style="background:linear-gradient(180deg,#F3F0FF,#E5DBFF)"><svg id="hookSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgIntro" style="background:#FFF8E6;display:flex;align-items:center;justify-content:center;gap:34px">
+    <div class="badge" id="bd0"></div><div class="badge" id="bd1"></div><div class="badge" id="bd2"></div>
+  </div>
+  <div class="pg" id="pg1" style="background:#F8F9FA"><svg id="p1Svg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pg2" style="background:#FFF9F2"><svg id="p2Svg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pg3" style="background:#F1FCF8"><svg id="p3Svg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgInf" style="background:#F8F9FA"><svg id="infSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+</div>
+<div class="cnt" id="cnt" style="left:860px;top:925px"></div>
+<svg id="fx" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="subs"></div>
+<div id="cta" class="layer">
+  <div class="glow" style="left:-250px;top:250px;width:800px;height:800px;opacity:.45"></div>
+  <div class="glow" style="left:550px;top:1050px;width:750px;height:750px;opacity:.35"></div>
+  <div style="position:absolute;left:0;right:0;top:330px" id="ctain">
+    <div class="pill" style="font-size:50px;padding:16px 56px">آنلاین، حضوری، توی سفر</div>
+    <div class="card" style="margin:70px auto 0;transform:rotate(-6deg)"><div class="nm">zoodcart</div><div class="vt">VIRTUAL CARD</div><div class="chip"></div><div class="num">•••• 4826</div><div class="vs">VISA</div></div>
+    <div style="font-size:150px;font-weight:900;color:#fff;direction:ltr;margin-top:60px;line-height:1.1">zoodcart.ir</div>
+    <div style="font-size:54px;color:#BEBACD;font-weight:500;margin-top:14px">ثبت سفارش آنلاین</div>
+    <div style="font-size:42px;color:#C4A7FF;font-weight:700;margin-top:22px">احراز هویت امن + فاکتور رسمی</div>
+    <div class="opill" style="font-size:50px;padding:12px 70px;margin-top:40px">لینک در بیو</div>
+  </div>
+</div>
+</div>
+<script>
+const C = window.CUES; const AMP = window.AMPS; const FPS=30;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const L=(p,q,x)=>[lerp(p[0],q[0],x),lerp(p[1],q[1],x)];
+function amp(key,t){const c=C.cues[key]; if(!c) return 0; const s=c[0],d=c[1]; if(t<s||t>s+d) return 0; const a=AMP[key]; const i=Math.floor((t-s)*FPS); return a[Math.min(i,a.length-1)]||0}
+const $=id=>document.getElementById(id);
+const E=C.ev;
+
+// ---------- character (same engine as scene.html) ----------
+function arm(sh,hand,col,skin,thumb,point){
+ let s=`<path d="M${sh[0]} ${sh[1]} Q ${(sh[0]+hand[0])/2+(sh[0]<0?-40:40)} ${(sh[1]+hand[1])/2+30} ${hand[0]} ${hand[1]}" stroke="${col}" stroke-width="58" fill="none" stroke-linecap="round"/>`;
+ s+=`<circle cx="${hand[0]}" cy="${hand[1]}" r="32" fill="${skin}"/>`;
+ if(thumb) s+=`<rect x="${hand[0]-9}" y="${hand[1]-62}" width="18" height="40" rx="9" fill="${skin}"/>`;
+ if(point) s+=`<rect x="${hand[0]-70}" y="${hand[1]-9}" width="50" height="18" rx="9" fill="${skin}"/>`;
+ return s;
+}
+function character(o){
+ const sk=o.skin, dk=o.skinDark;
+ let s=`<g transform="translate(${o.x},${o.y}) scale(${o.sc||1}) rotate(${o.rot||0})">`+(o.hairBack||'');
+ const tl=o.torso||340;
+ const back = o.handL[1]>200 && o.handR[1]>200;
+ const arms = arm([-120,175],o.handL,o.shirt2,sk,false,o.pointL)+arm([120,175],o.handR,o.shirt2,sk,o.thumbR,false)+(o.hold||'');
+ if(back) s+=arms;
+ s+=`<path d="M -160 ${tl} Q -165 160 -70 130 L 70 130 Q 165 160 160 ${tl} Z" fill="${o.shirt}"/>`;
+ s+=`<path d="M -70 132 Q 0 210 70 132" fill="none" stroke="${o.shirt2}" stroke-width="16" stroke-linecap="round"/>`;
+ s+=(o.apron||'');
+ s+=`<rect x="-30" y="78" width="60" height="62" rx="20" fill="${dk}"/>`;
+ if(!back) s+=arms;
+ s+=`<circle cx="-100" cy="12" r="22" fill="${dk}"/><circle cx="100" cy="12" r="22" fill="${dk}"/>`;
+ s+=`<ellipse cx="0" cy="0" rx="104" ry="108" fill="${sk}"/>`;
+ s+=o.hairSvg;
+ const ey=o.blink?2:24, lx=o.lookx||0, ly=o.looky||0;
+ for(const ex of [-38,38]){
+   s+=`<ellipse cx="${ex}" cy="2" rx="19" ry="${ey}" fill="#fff"/>`;
+   if(!o.blink) s+=`<circle cx="${ex+lx}" cy="${4+ly}" r="11" fill="#1B1430"/><circle cx="${ex+lx+4}" cy="${ly-1}" r="3.5" fill="#fff"/>`;
+ }
+ if(o.glasses) s+=`<g fill="none" stroke="#1B1430" stroke-width="6"><circle cx="-38" cy="2" r="30"/><circle cx="38" cy="2" r="30"/><path d="M-8 -2 L8 -2"/></g>`;
+ const B={neutral:[-40,-40],angry:[-26,-46],sad:[-52,-34],up:[-60,-56],happy:[-48,-44]}[o.brow];
+ s+=`<path d="M -60 ${B[1]} L -18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/><path d="M 60 ${B[1]} L 18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/>`;
+ s+=`<circle cx="-62" cy="40" r="16" fill="#FF8787" opacity=".35"/><circle cx="62" cy="40" r="16" fill="#FF8787" opacity=".35"/>`;
+ if(o.beard) s+=o.beard;
+ const op=o.open||0, m=o.mouth;
+ if(op>0.06){
+   const h=10+44*Math.min(1,op*1.4);
+   s+=`<path d="M -34 48 Q 0 ${48+h*1.5} 34 48 Z" fill="#5C1A1A"/><path d="M -18 ${48+h*0.9} Q 0 ${48+h*1.3} 18 ${48+h*0.9} Q 0 ${48+h*0.6} -18 ${48+h*0.9}Z" fill="#FF6B6B"/>`;
+ } else if(m==='smile') s+=`<path d="M -30 46 Q 0 74 30 46" stroke="#5C1A1A" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ else if(m==='big') s+=`<path d="M -40 42 Q 0 108 40 42 Z" fill="#5C1A1A"/><path d="M -20 74 Q 0 92 20 74 Q 0 66 -20 74Z" fill="#FF6B6B"/>`;
+ else if(m==='o') s+=`<ellipse cx="0" cy="58" rx="14" ry="18" fill="#5C1A1A"/>`;
+ else s+=`<path d="M -22 56 L 22 56" stroke="#5C1A1A" stroke-width="9" stroke-linecap="round"/>`;
+ s+=(o.extra||'');
+ return s+'</g>';
+}
+// hair styles
+const hairBob=`<path d="M -116 40 Q -130 -130 0 -128 Q 130 -130 116 40 L 96 40 Q 96 -40 60 -60 Q 0 -40 -50 -70 Q -96 -40 -96 40 Z" fill="#1B1B1B"/>`;
+const beret=`<ellipse cx="-10" cy="-112" rx="112" ry="38" fill="#E8590C" transform="rotate(-10 0 -112)"/><circle cx="-14" cy="-150" r="10" fill="#E8590C"/>`;
+const hairShortCurl=(()=>{let s='';const pts=[[-88,-56],[-62,-92],[-24,-112],[18,-114],[56,-98],[86,-64]];for(const p of pts)s+=`<circle cx="${p[0]}" cy="${p[1]}" r="34" fill="#C9C9C9"/>`;return s})();
+const beardGrey=`<path d="M -96 20 Q -90 120 0 128 Q 90 120 96 20 Q 70 80 0 84 Q -70 80 -96 20Z" fill="#C9C9C9"/>`;
+const apronSvg=`<path d="M -80 170 L 80 170 L 96 560 L -96 560 Z" fill="#F1F3F5"/><path d="M -80 172 L -120 140 M 80 172 L 120 140" stroke="#F1F3F5" stroke-width="10"/><rect x="-40" y="240" width="80" height="46" rx="8" fill="#DEE2E6"/>`;
+function phoneInHand(h,glow){return `<g transform="translate(${h[0]},${h[1]-40}) rotate(-12)"><rect x="-34" y="-62" width="68" height="124" rx="14" fill="#1E1E2E"/><rect x="-28" y="-54" width="56" height="106" rx="9" fill="${glow?'#7C3AED':'#4C1D95'}"/><rect x="-22" y="-20" width="44" height="28" rx="5" fill="#C4A7FF"/></g><circle cx="${h[0]}" cy="${h[1]+10}" r="30" fill="#8D5524"/>`}
+function sparkles(t){let s='';const P=[[-150,-120],[150,-140],[-170,40],[170,20],[0,-190]];P.forEach((p,i)=>{const k=0.6+0.4*Math.sin(t*8+i*1.7);s+=`<path transform="translate(${p[0]},${p[1]}) scale(${k})" d="M0 -26 Q 4 -4 26 0 Q 4 4 0 26 Q -4 4 -26 0 Q -4 -4 0 -26Z" fill="#FFD43B"/>`});return s}
+function arcs(x,y,k,col,rot){let s=`<g transform="translate(${x},${y}) rotate(${rot||0})" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round">`;for(let i=0;i<3;i++){const r=26+i*24;const o=clamp(k*3-i,0,1);s+=`<path d="M ${r*0.5} ${-r*0.87} A ${r} ${r} 0 0 1 ${r*0.5} ${r*0.87}" opacity="${o}"/>`}return s+'</g>'}
+
+// ---------- POS terminal (reusable): state 0 tap, 1 processing, 2 approved ----------
+function posTerminal(x,y,sc,state,t){
+ let scr='';
+ if(state===0) scr=`<text x="0" y="-40" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="34" fill="#fff">Tap</text>`+arcs(-14,10,(t*1.5)%1,'#C4A7FF',0);
+ else if(state===1) scr=`<g transform="translate(0,-14) rotate(${t*500})"><circle r="30" stroke="rgba(255,255,255,.3)" stroke-width="8" fill="none"/><path d="M0 -30 A30 30 0 0 1 30 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="24" fill="#fff">Processing</text>`;
+ else scr=`<circle cx="0" cy="-14" r="40" fill="#2F9E44"/><path d="M-18 -14 L-5 0 L20 -28" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="28" fill="#8CE99A">Approved</text>`;
+ let keys='';for(let r=0;r<3;r++)for(let c=0;c<3;c++)keys+=`<rect x="${-66+c*48}" y="${130+r*36}" width="40" height="28" rx="7" fill="#495057"/>`;
+ return `<g transform="translate(${x},${y}) scale(${sc})"><rect x="-100" y="-130" width="200" height="380" rx="34" fill="#343A40"/><rect x="-82" y="-110" width="164" height="210" rx="16" fill="${state===2?'#0B3D1E':'#1E1440'}"/>${scr}${keys}</g>`;
+}
+function phoneBig(x,y,rot,lit){return `<g transform="translate(${x},${y}) rotate(${rot})"><rect x="-90" y="-170" width="180" height="340" rx="32" fill="#1E1E2E"/><rect x="-78" y="-156" width="156" height="312" rx="24" fill="#0F0B1E"/>
+ <rect x="-30" y="-150" width="60" height="14" rx="7" fill="#1E1E2E"/>
+ <g transform="translate(0,-40)"><rect x="-66" y="-42" width="132" height="84" rx="12" fill="#7C3AED"/><text x="-52" y="-12" font-family="Vaz" font-weight="900" font-size="16" fill="#fff">zoodcart</text><text x="50" y="30" text-anchor="end" font-family="Vaz" font-weight="900" font-style="italic" font-size="20" fill="#fff">VISA</text></g>
+ <text x="0" y="70" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="18" fill="${lit?'#8CE99A':'#C4A7FF'}">${lit?'Done':'Hold near reader'}</text></g>`}
+
+
+const T=(x,y,fs,txt,col,w,anc)=>`<text x="${x}" y="${y}" font-family="Vaz" font-weight="${w||900}" font-size="${fs}" fill="${col}" text-anchor="${anc||'start'}">${txt}</text>`;
+const TR=(x,y,s,f,c,w)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Vaz" font-weight="${w||900}" font-size="${s}" fill="${c||'#fff'}" style="direction:rtl">${f}</text>`;
+const OKC=(x,y,k,r)=>`<g transform="translate(${x},${y}) scale(${k})"><circle r="${r||44}" fill="#2F9E44"/><path d="M-20 0 L-6 14 L22 -16" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+const phoneHold=(h,glow,skin)=>`<g transform="translate(${h[0]},${h[1]-40}) rotate(-12)"><rect x="-34" y="-62" width="68" height="124" rx="14" fill="#1E1E2E"/><rect x="-28" y="-54" width="56" height="106" rx="9" fill="${glow?'#7C3AED':'#4C1D95'}"/><rect x="-22" y="-20" width="44" height="28" rx="5" fill="#C4A7FF"/></g><circle cx="${h[0]}" cy="${h[1]+10}" r="30" fill="${skin}"/>`;
+// ---------- checkout (from studio/hotel, reusable) ----------
+const CARDTXT='VISA •••• 4826';
+function checkout(o,t){
+ const fg=o.dark?'#fff':'#1E1440', mut=o.dark?'#ADB5BD':'#6C757D', fld=o.dark?'#2A2A2A':'#fff';
+ let s=`<g transform="translate(50,40)">${o.art}</g>`;
+ s+=T(290,96,46,o.title,fg)+T(290,146,30,o.sub,mut,700);
+ const tk=seg(t,o.p+.5,o.tp-.5), n=Math.round(tk*CARDTXT.length);
+ s+=`<rect x="290" y="210" width="580" height="86" rx="18" fill="${fld}" stroke="${tk>0&&tk<1?'#7C3AED':(o.dark?'#444':'#CED4DA')}" stroke-width="4"/>`;
+ s+=n>0?T(318,266,34,CARDTXT.slice(0,n)+(tk<1&&Math.floor(t*4)%2?'|':''),fg,700):T(318,266,32,'Card number',mut,500);
+ s+=`<rect x="760" y="232" width="86" height="42" rx="8" fill="#7C3AED"/>`+T(803,262,20,'zoodcart','#fff',900,'middle');
+ const st=t<o.tp?0:(t<o.k?1:2), press=(t>=o.tp&&t<o.tp+.15)?.96:1;
+ s+=`<g transform="translate(580,380) scale(${press})"><rect x="-290" y="-46" width="580" height="92" rx="46" fill="${st===2?'#2F9E44':'#7C3AED'}"/>`;
+ if(st===0) s+=T(0,14,38,o.btn,'#fff',900,'middle');
+ else if(st===1) s+=`<g transform="rotate(${t*500})"><circle r="22" stroke="rgba(255,255,255,.3)" stroke-width="7" fill="none"/><path d="M0 -22 A22 22 0 0 1 22 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+ else s+=`<path d="M-200 0 L-188 12 L-166 -12" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`+T(14,14,36,o.okTxt,'#fff',900,'middle');
+ s+='</g>';
+ if(t>=o.tp&&t<o.tp+.5){const r=(t-o.tp)/.5;s+=`<circle cx="620" cy="390" r="${30+r*90}" fill="none" stroke="#C4A7FF" stroke-width="6" opacity="${1-r}"/>`}
+ const ck=ease(seg(t,o.tp-.6,o.tp-.05)); const cx=lerp(880,620,ck), cy=lerp(520,392,ck);
+ if(t<o.k) s+=`<path transform="translate(${cx},${cy})" d="M0 0 L0 44 L12 32 L22 54 L31 50 L21 29 L38 29Z" fill="#fff" stroke="#111" stroke-width="3"/>`;
+ return s;
+}
+function qr(x,y,s){let g=`<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="#fff"/>`;const n=9,c=s/n;for(let r=0;r<n;r++)for(let q=0;q<n;q++){const f=(r<3&&q<3)||(r<3&&q>5)||(r>5&&q<3)||Math.sin(r*7.1+q*3.7)>.2;if(f)g+=`<rect x="${x+q*c}" y="${y+r*c}" width="${c}" height="${c}" fill="#1E1440"/>`}return g}
+// ---------- 2026-12-26 STORY "atelier" (F2 host, آنلاین): sunny painter's atelier ----------
+// bgAtelier(t): slanted skylight panes + hanging bulb lamps in the top zone, cream plaster wall with wooden beams, abstract canvases on the wall,
+// big daylight window right (rooftops + drifting clouds + birds), easel with a canvas left (strokes painted over time), shelf with paint jars, paint-splattered wood floor.
+// Front: paintCart(t) = wooden cart with palette, brush jar, paint tubes, spray of colour dots.
+function cloud(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc})" fill="#fff" opacity=".9"><circle cx="0" cy="0" r="30"/><circle cx="34" cy="-12" r="38"/><circle cx="72" cy="0" r="30"/><rect x="0" y="0" width="72" height="30"/></g>`}
+function canvasArt(x,y,w,h,v){const C=[['#FF6B6B','#FFD43B','#4DABF7'],['#12B886','#F76707','#7950F2'],['#E64980','#FAB005','#15AABF']][v%3];
+ return `<g transform="translate(${x},${y})"><rect x="-8" y="-8" width="${w+16}" height="${h+16}" fill="#8B5A2B"/><rect width="${w}" height="${h}" fill="#FFF9F0"/><circle cx="${w*.35}" cy="${h*.4}" r="${Math.min(w,h)*.24}" fill="${C[0]}"/><rect x="${w*.5}" y="${h*.3}" width="${w*.36}" height="${h*.5}" fill="${C[1]}" opacity=".85"/><path d="M0 ${h*.85} Q ${w*.4} ${h*.6} ${w} ${h*.8} V${h} H0Z" fill="${C[2]}"/></g>`}
+function bgAtelier(t){
+ let s=`<rect width="1080" height="1920" fill="#F2E6D3"/>`;
+ // top zone: slanted skylight + beam + hanging bulbs
+ s+=`<path d="M0 0 H1080 V180 L0 240Z" fill="#6B4A33"/>`;
+ for(let i=0;i<4;i++){const x=40+i*260; s+=`<path d="M${x} 20 H${x+220} V${165-i*14} L${x} ${220-i*14}Z" fill="#BDE0FE"/><path d="M${x+40} 30 L${x+110} 30 L${x+40} ${110-i*6}Z" fill="#fff" opacity=".45"/>`}
+ s+=`<path d="M0 236 L1080 176 V214 L0 274Z" fill="#4A3024"/>`;
+ for(const [x,l,ph] of [[220,120,0],[860,90,1.4]]){const sw=Math.sin(t*1.6+ph)*3; s+=`<g transform="rotate(${sw} ${x} 230)"><path d="M${x} 230 V${230+l}" stroke="#2B2B2B" stroke-width="4"/><path d="M${x-34} ${262+l} Q${x} ${210+l} ${x+34} ${262+l}Z" fill="#212529"/><circle cx="${x}" cy="${268+l}" r="16" fill="#FFE066"/><circle cx="${x}" cy="${268+l}" r="44" fill="#FFE066" opacity=".2"/></g>`}
+ // wall beams
+ for(const x of [10,1050]) s+=`<rect x="${x-14}" y="230" width="28" height="1300" fill="#8B5A2B"/>`;
+ // canvases on wall (mostly behind the panel; visible bits at x<80 / below 920)
+ s+=canvasArt(60,960,180,140,0)+canvasArt(300,1000,120,160,1);
+ // window right with daylight rooftops
+ s+=`<g><rect x="700" y="920" width="350" height="400" rx="10" fill="#8B5A2B"/><rect x="716" y="936" width="318" height="368" fill="#A5D8FF"/>`;
+ const cx=((t*18)%420); s+=`<g clip-path="url(#winA)">${cloud(690+cx,990,.7)}${cloud(560+cx,1060,.5)}`;
+ s+=`<path d="M716 1200 L760 1150 L800 1200 L840 1130 L900 1200 L940 1160 L990 1200 L1034 1150 V1304 H716Z" fill="#E8590C"/><rect x="716" y="1200" width="318" height="104" fill="#F4A261"/>`;
+ for(let i=0;i<6;i++)s+=`<rect x="${732+i*50}" y="${1222+(i%2)*28}" width="22" height="30" fill="#FFF3BF"/>`;
+ for(let i=0;i<2;i++){const bx=730+((t*60+i*150)%330), by=1010+i*30+Math.sin(t*3+i)*8, w=Math.sin(t*12+i)*8; s+=`<path d="M${bx-12} ${by-w} Q${bx-6} ${by-4} ${bx} ${by} Q${bx+6} ${by-4} ${bx+12} ${by-w}" stroke="#343A40" stroke-width="4" fill="none"/>`}
+ s+=`</g><path d="M875 936 V1304 M716 1120 H1034" stroke="#8B5A2B" stroke-width="12"/><rect x="690" y="1316" width="370" height="18" rx="6" fill="#6B4A33"/>`;
+ // plant on sill
+ s+=`<g transform="translate(980,1316)"><path d="M-30 0 L-24 -54 H24 L30 0Z" fill="#E8590C"/>${[[-26,-110,-30],[0,-130,0],[24,-110,28],[-10,-96,-12]].map(l=>`<ellipse cx="${l[0]}" cy="${l[1]+30}" rx="14" ry="38" fill="#2F9E44" transform="rotate(${l[2]} ${l[0]} ${l[1]+70})"/>`).join('')}</g></g>`;
+ // shelf with paint jars
+ s+=`<rect x="40" y="1250" width="300" height="16" rx="6" fill="#6B4A33"/>`;
+ ['#FF6B6B','#FFD43B','#4DABF7','#51CF66','#9775FA'].forEach((c,i)=>{s+=`<rect x="${58+i*56}" y="1196" width="42" height="54" rx="8" fill="${c}"/><rect x="${58+i*56}" y="1190" width="42" height="12" rx="4" fill="#495057"/>`});
+ // easel left with canvas being painted
+ s+=`<g><path d="M120 1620 L200 1280 M330 1620 L250 1280 M225 1300 V1640" stroke="#8B5A2B" stroke-width="16" stroke-linecap="round"/><rect x="100" y="1440" width="250" height="18" rx="6" fill="#6B4A33"/>`;
+ s+=`<rect x="110" y="1270" width="230" height="178" fill="#FFF9F0" stroke="#E9DCC6" stroke-width="5"/>`;
+ const pk=clamp(t/24,0,1);
+ s+=`<circle cx="180" cy="1330" r="${10+34*pk}" fill="#FFD43B"/><path d="M118 ${1440-40*pk} Q 180 ${1390-30*pk} 240 ${1420-20*pk} T 334 ${1400}" stroke="#4DABF7" stroke-width="${10+16*pk}" fill="none"/><path d="M260 1300 L${260+60*pk} ${1300+60*pk}" stroke="#E64980" stroke-width="18" stroke-linecap="round"/></g>`;
+ // floor + splatters
+ s+=`<rect y="1520" width="1080" height="400" fill="#B08257"/>`;for(let y=1560;y<1920;y+=52)s+=`<path d="M0 ${y} H1080" stroke="#9C7048" stroke-width="4"/>`;
+ [[420,1600,'#FF6B6B',22],[760,1660,'#4DABF7',18],[540,1820,'#FFD43B',26],[960,1760,'#9775FA',16],[150,1780,'#51CF66',20]].forEach(p=>{s+=`<ellipse cx="${p[0]}" cy="${p[1]}" rx="${p[3]*1.6}" ry="${p[3]*.7}" fill="${p[2]}" opacity=".8"/><circle cx="${p[0]+p[3]*2}" cy="${p[1]-6}" r="5" fill="${p[2]}"/>`});
+ return `<defs><clipPath id="winA"><rect x="716" y="936" width="318" height="368"/></clipPath></defs>`+s;
+}
+function palette(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc})"><path d="M-90 0 Q-100 -60 -20 -70 Q80 -80 96 -20 Q104 30 40 34 Q10 36 14 10 Q16 -6 -10 0 Q-40 10 -50 30 Q-86 40 -90 0Z" fill="#E9C46A"/>${[['#FF6B6B',-56,-30],['#FFD43B',-20,-46],['#4DABF7',22,-48],['#51CF66',60,-28],['#9775FA',66,6]].map(p=>`<circle cx="${p[1]}" cy="${p[2]}" r="13" fill="${p[0]}"/>`).join('')}</g>`}
+function paintCart(t){
+ let s=`<rect x="250" y="1570" width="640" height="30" rx="12" fill="#8B5A2B"/><rect x="280" y="1598" width="580" height="80" fill="#6F4518"/><rect x="300" y="1676" width="26" height="70" fill="#5A3712"/><rect x="814" y="1676" width="26" height="70" fill="#5A3712"/><circle cx="313" cy="1756" r="16" fill="#343A40"/><circle cx="827" cy="1756" r="16" fill="#343A40"/>`;
+ s+=palette(420,1560,1);
+ s+=`<g transform="translate(700,1572)"><rect x="-36" y="-70" width="72" height="70" rx="10" fill="#A5D8FF" opacity=".85"/>${[[-18,'#FF6B6B',-8],[0,'#FFD43B',0],[18,'#4DABF7',8]].map(b=>`<g transform="rotate(${b[2]+Math.sin(t*2+b[0])*1.5} ${b[0]} -10)"><rect x="${b[0]-4}" y="-150" width="8" height="120" fill="#8B5A2B"/><path d="M${b[0]-7} -150 Q${b[0]} -180 ${b[0]+7} -150Z" fill="${b[1]}"/></g>`).join('')}</g>`;
+ s+=[[800,'#E64980'],[830,'#15AABF']].map(p=>`<g transform="translate(${p[0]},1566) rotate(-12)"><rect x="-12" y="-46" width="24" height="46" rx="5" fill="#F1F3F5"/><rect x="-12" y="-30" width="24" height="16" fill="${p[1]}"/><rect x="-6" y="-56" width="12" height="12" fill="#495057"/></g>`).join('');
+ return s;
+}
+// ---------- host Shirin look (reusable): dark messy bun with a pencil + paint-splattered denim overalls over a mustard tee ----------
+const hairBunPencil=`<circle cx="30" cy="-142" r="50" fill="#2B1B17"/><rect x="-20" y="-170" width="110" height="12" rx="6" fill="#FAB005" transform="rotate(-24 30 -150)"/><path d="M -112 30 Q -126 -118 0 -126 Q 124 -124 112 30 Q 104 -40 70 -64 Q 20 -40 -30 -70 Q -90 -60 -98 20Z" fill="#2B1B17"/><path d="M -98 10 Q -116 60 -100 90" stroke="#2B1B17" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+const paintSmudge=`<path d="M 52 -66 q 14 -6 24 4" stroke="#4DABF7" stroke-width="9" stroke-linecap="round"/><circle cx="-70" cy="58" r="6" fill="#FF6B6B" opacity=".8"/>`;
+const hoopEarS=`<circle cx="-104" cy="40" r="11" fill="none" stroke="#FAB005" stroke-width="4"/><circle cx="104" cy="40" r="11" fill="none" stroke="#FAB005" stroke-width="4"/>`;
+const overalls=`<path d="M -96 230 L 96 230 L 110 600 L -110 600Z" fill="#3B5BDB"/><path d="M -70 150 L -60 240 M 70 150 L 60 240" stroke="#3B5BDB" stroke-width="22" stroke-linecap="round"/><circle cx="-58" cy="236" r="9" fill="#FFD43B"/><circle cx="58" cy="236" r="9" fill="#FFD43B"/><rect x="-46" y="268" width="92" height="64" rx="10" fill="#364FC7"/>`+[[-70,300,'#FF6B6B'],[40,380,'#FFD43B'],[-20,440,'#51CF66'],[80,280,'#fff']].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="10" fill="${p[2]}"/><circle cx="${p[0]+16}" cy="${p[1]+8}" r="5" fill="${p[2]}"/>`).join('');
+const headphonesNeck=`<path d="M -96 96 Q 0 170 96 96" stroke="#212529" stroke-width="14" fill="none"/><rect x="-118" y="76" width="40" height="56" rx="16" fill="#E64980"/><rect x="78" y="76" width="40" height="56" rx="16" fill="#E64980"/>`;
+function brushHold(h,skin){return `<g transform="translate(${h[0]},${h[1]}) rotate(-30)"><rect x="-5" y="-120" width="10" height="110" fill="#8B5A2B"/><path d="M-8 -120 Q0 -156 8 -120Z" fill="#E64980"/></g><circle cx="${h[0]}" cy="${h[1]}" r="30" fill="${skin}"/>`}
+// ---------- art for checkout() (2026-12-26): AI design tool, music streaming ----------
+const artAI=`<defs><linearGradient id="aiG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7950F2"/><stop offset="1" stop-color="#E64980"/></linearGradient></defs><rect width="200" height="200" rx="44" fill="url(#aiG)"/><path d="M100 40 Q108 92 160 100 Q108 108 100 160 Q92 108 40 100 Q92 92 100 40Z" fill="#fff"/><circle cx="150" cy="54" r="12" fill="#FFE066"/><circle cx="54" cy="150" r="8" fill="#FFE066"/>`;
+const artMusic=`<rect width="200" height="200" rx="44" fill="#12B886"/><circle cx="100" cy="100" r="66" fill="#087F5B"/><path d="M84 60 V128 M84 60 L136 48 V116" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="132" r="18" fill="#fff"/><circle cx="122" cy="120" r="18" fill="#fff"/>`;
+function aiResult(k,t){const y=lerp(560,70,ease(k));let s=`<g transform="translate(160,${y})"><rect width="600" height="350" rx="30" fill="#fff" stroke="#7950F2" stroke-width="6"/>`;
+ s+=`<g transform="translate(30,30) scale(.32)">${artAI}</g>`+T(110,70,32,'Sketch AI · Pro','#1E1440')+T(110,104,22,'Plan active','#2F9E44',900);
+ for(let i=0;i<3;i++){const g=seg(t,E.k1+.9+i*.25,E.k1+1.3+i*.25); s+=`<g transform="translate(${40+i*180},140)"><rect width="160" height="170" rx="16" fill="#F3F0FF"/><g opacity="${g}">${canvasArt(20,20,120,130,i).replace('<rect x="-8" y="-8"','<rect x="0" y="0" opacity="0"')}</g>${g<1?`<rect x="20" y="${20+130*g}" width="120" height="6" rx="3" fill="#7950F2"/>`:''}</g>`}
+ return s+'</g>'}
+function nowPlaying(k,t){const y=lerp(560,80,ease(k));let s=`<g transform="translate(160,${y})"><rect width="600" height="330" rx="30" fill="#0B3D2E"/><g transform="translate(34,34) scale(.7)">${artMusic}</g>`;
+ s+=T(200,80,34,'TuneWave','#fff')+T(200,120,24,'Premium · Painting mix','#8CE99A',700);
+ for(let i=0;i<14;i++){const h=20+40*Math.abs(Math.sin(t*6+i*1.3)); s+=`<rect x="${200+i*26}" y="${210-h}" width="16" height="${h}" rx="6" fill="#51CF66"/>`}
+ s+=`<rect x="34" y="262" width="532" height="12" rx="6" fill="#1F5F4A"/><rect x="34" y="262" width="${532*clamp((t-E.k2)/12,0.02,1)}" height="12" rx="6" fill="#8CE99A"/>`+T(300,312,24,'Now playing','#fff',700,'middle')+`</g>`;return s}
+const icAI=`<rect x="-46" y="-46" width="92" height="92" rx="24" fill="#fff"/><path d="M0 -30 Q4 -4 30 0 Q4 4 0 30 Q-4 4 -30 0 Q-4 -4 0 -30Z" fill="#7950F2"/>`;
+const icMusic=`<rect x="-46" y="-46" width="92" height="92" rx="24" fill="#fff"/><path d="M-10 -22 V18 M-10 -22 L22 -30 V10" stroke="#12B886" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="-18" cy="20" r="11" fill="#12B886"/><circle cx="14" cy="12" r="11" fill="#12B886"/>`;
+const watch=``;
+// ---------- art for checkout() (reusable): app, course, gift card ----------
+const artApp=`<rect width="200" height="200" rx="44" fill="#1C7ED6"/><circle cx="100" cy="100" r="56" fill="none" stroke="#fff" stroke-width="12"/>${[0,1,2,3,4,5].map(i=>`<path d="M100 100 L${100+Math.cos(i*1.047)*56} ${100+Math.sin(i*1.047)*56}" stroke="#fff" stroke-width="6" transform="rotate(20 100 100)"/>`).join('')}<circle cx="100" cy="100" r="20" fill="#1C7ED6" stroke="#fff" stroke-width="6"/>`;
+const artCourse=`<rect width="200" height="200" rx="26" fill="#F76707"/><rect x="34" y="56" width="132" height="90" rx="12" fill="#fff"/><path d="M88 80 L120 101 L88 122Z" fill="#F76707"/><path d="M60 36 L100 18 L140 36 L100 54Z" fill="#1E1440"/><path d="M128 40 V60" stroke="#1E1440" stroke-width="5"/><rect x="80" y="152" width="40" height="12" fill="#fff"/>`;
+const artGift=`<defs><linearGradient id="gcF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20C997"/><stop offset="1" stop-color="#1864AB"/></linearGradient></defs><rect width="200" height="200" rx="26" fill="url(#gcF)"/><rect x="86" width="28" height="200" fill="#FFD43B"/><rect y="80" width="200" height="28" fill="#FFD43B"/><path d="M100 80 Q 56 34 72 26 Q 92 22 100 80 Q 108 22 128 26 Q 144 34 100 80Z" fill="#FAB005" stroke="#E67700" stroke-width="4"/><rect x="34" y="132" width="132" height="48" rx="12" fill="#1864AB"/>${''}`;
+function envelope(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc})"><rect x="-70" y="-46" width="140" height="92" rx="12" fill="#fff" stroke="#7C3AED" stroke-width="5"/><path d="M-66 -40 L0 8 L66 -40" stroke="#7C3AED" stroke-width="5" fill="none"/><circle cx="0" cy="22" r="14" fill="#E64980"/></g>`}
+// app installed card / course lesson card (over a dimmed page)
+function appInstalled(k){const y=lerp(560,110,ease(k));return `<g transform="translate(210,${y})"><rect width="500" height="300" rx="34" fill="#fff"/><g transform="translate(40,50) scale(.55)">${artApp}</g>${T(170,96,38,'PhotoLab Pro','#1E1440')}${T(170,140,26,'Photo editor','#6C757D',700)}<rect x="40" y="190" width="420" height="72" rx="36" fill="#2F9E44"/>${T(250,238,34,'Open','#fff',900,'middle')}</g>`}
+function lessonCard(k){const y=lerp(560,90,ease(k));let s=`<g transform="translate(160,${y})"><rect width="600" height="330" rx="30" fill="#fff" stroke="#F76707" stroke-width="6"/><rect x="30" y="30" width="250" height="170" rx="16" fill="#FFE8CC"/><circle cx="155" cy="115" r="44" fill="#F76707"/><path d="M142 92 L176 115 L142 138Z" fill="#fff"/>`;
+ s+=T(305,80,34,'Lesson 1','#1E1440')+T(305,124,24,'Light & composition','#6C757D',700)+T(305,168,24,'12 lessons','#6C757D',700);
+ s+=`<rect x="30" y="236" width="540" height="16" rx="8" fill="#E9ECEF"/><rect x="30" y="236" width="${540*.08}" height="16" rx="8" fill="#F76707"/>`+T(300,300,30,'Enrolled · Start now','#2F9E44',900,'middle')+`</g>`;return s}
+// ---------- how chain (from quiz) ----------
+function howChain(t,ks,items){
+ let s='';
+ items.forEach((it,i)=>{const x=760-i*300, k=back(seg(t,ks[i],ks[i]+.35)), on=t>=ks[i];
+  s+=`<g transform="translate(${x},200) scale(${.6+.4*k})" opacity="${.35+.65*seg(t,ks[i],ks[i]+.2)}"><circle r="100" fill="${on?it.col:'#DEE2E6'}"/>${it.icon}</g>`;
+  s+=TR(x,370,36,it.l1,'#1E1440')+TR(x,416,28,it.l2,'#6C757D',700);
+  if(i<2){const a=seg(t,ks[i]+.3,ks[i+1]); s+=`<path d="M${x-120} 200 H${x-120-60*a}" stroke="#7C3AED" stroke-width="10" stroke-linecap="round"/>${a>.95?`<path d="M${x-176} 184 L${x-196} 200 L${x-176} 216" stroke="#7C3AED" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:''}`}});
+ return s;
+}
+const icRial=`<rect x="-62" y="-40" width="124" height="80" rx="12" fill="#fff"/><text x="0" y="16" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="40" fill="#2F9E44" style="direction:rtl">ریال</text>`;
+const icId=`<rect x="-62" y="-42" width="124" height="84" rx="12" fill="#fff"/><circle cx="-26" cy="-6" r="16" fill="#1C7ED6"/><path d="M-50 28 Q-26 2 -2 28Z" fill="#1C7ED6"/><path d="M10 -14 H44 M10 4 H44 M10 22 H34" stroke="#ADB5BD" stroke-width="7" stroke-linecap="round"/><circle cx="46" cy="40" r="20" fill="#2F9E44" stroke="#fff" stroke-width="4"/><path d="M37 40 L44 47 L56 34" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+const icInvoice=`<path d="M-44 -56 H44 V56 L30 46 L16 56 L2 46 L-12 56 L-26 46 L-44 56Z" fill="#fff"/><path d="M-28 -32 H28 M-28 -12 H28 M-28 8 H12" stroke="#7C3AED" stroke-width="7" stroke-linecap="round"/>`;
+const icApp=`<rect x="-46" y="-46" width="92" height="92" rx="24" fill="#fff"/><circle r="26" fill="none" stroke="#1C7ED6" stroke-width="7"/><circle r="9" fill="#1C7ED6"/>`;
+const icCourseS=`<rect x="-50" y="-30" width="100" height="66" rx="10" fill="#fff"/><path d="M-10 -12 L16 3 L-10 18Z" fill="#F76707"/><path d="M-32 -46 L0 -62 L32 -46 L0 -30Z" fill="#1E1440"/>`;
+const icGift=`<rect x="-44" y="-30" width="88" height="74" rx="10" fill="#fff"/><rect x="-8" y="-30" width="16" height="74" fill="#FAB005"/><rect x="-50" y="-44" width="100" height="22" rx="6" fill="#FFE066"/><path d="M0 -44 Q-30 -76 -20 -78 Q-6 -80 0 -44 Q6 -80 20 -78 Q30 -76 0 -44Z" fill="#FAB005"/>`;
+const badgeSvg=(ic,bg)=>`<svg width="120" height="120" viewBox="-60 -60 120 120"><circle r="58" fill="${bg}"/><g transform="scale(.95)">${ic}</g></svg>`;
+
+const FA=['۱','۲','۳'];
+function render(t){
+ $('room').innerHTML=bgAtelier(t);
+ const pages=[['pgHook',0,E.h1],['pgIntro',E.h1,E.p1],['pg1',E.p1,E.p2],['pg2',E.p2,E.p3],['pg3',E.p3,E.inf],['pgInf',E.inf,99]];
+ for(const [id,a,b] of pages){const o=seg(t,a,a+.3)*(1-seg(t,b,b+.3));$(id).style.opacity=o;$(id).style.transform=`translateX(${(1-seg(t,a,a+.3))*-60}px)`}
+ let stp,ht;
+ if(t<E.h1){stp='آنلاین';ht='پرداخت به سایت‌های خارجی'}
+ else if(t<E.p1){stp='۳ پرداخت';ht='با ویزا کارت زودکارت'}
+ else if(t<E.p2){stp='۱';ht='اشتراک ابزار هوش مصنوعی'}
+ else if(t<E.p3){stp='۲';ht='اشتراک موسیقی'}
+ else if(t<E.inf){stp='۳';ht='گیفت کارت بین‌المللی'}
+ else {stp='زودکارت';ht='چطوری کارت رو بگیرم؟'}
+ $('stp').textContent=stp;$('ht').textContent=ht;
+ const pin=back(seg(t,0,0.55)); $('panel').style.transform=`scale(${0.6+0.4*pin})`; $('panel').style.opacity=seg(t,0,.2);
+ // hook: card in the middle + 3 icons orbiting in
+ { let h='';const ck=back(seg(t,.1,.6));
+   h+=`<g transform="translate(460,268) scale(${.62*ck}) rotate(${-6+Math.sin(t*2)*2})"><rect x="-250" y="-150" width="500" height="300" rx="30" fill="#7C3AED"/>${T(-206,-86,38,'zoodcart','#fff')}<rect x="-206" y="-40" width="76" height="56" rx="12" fill="#E9C46A"/>${T(-206,108,32,'•••• 4826','#fff',700)}<text x="210" y="112" text-anchor="end" font-family="Vaz" font-weight="900" font-style="italic" font-size="46" fill="#fff">VISA</text></g>`;
+   const I=[[150,150,icAI,'#7950F2'],[770,150,icMusic,'#12B886'],[460,470,icGift,'#F76707']];
+   I.forEach((p,i)=>{const k=back(seg(t,.5+i*.25,.9+i*.25)); const x=lerp(460,p[0],ease(seg(t,.5+i*.25,.9+i*.25))), y=lerp(268,p[1],ease(seg(t,.5+i*.25,.9+i*.25)));
+     h+=`<path d="M460 268 L${x} ${y}" stroke="#C4A7FF" stroke-width="6" stroke-dasharray="12 10" opacity="${k>0?.8:0}"/><g transform="translate(${x},${y}) scale(${k})"><circle r="62" fill="${p[3]}"/>${p[2]}</g>`});
+   $('hookSvg').innerHTML=h; }
+ // intro badges
+ { const ic=[badgeSvg(icAI,'#7950F2'),badgeSvg(icMusic,'#12B886'),badgeSvg(icGift,'#F76707')], nm=['هوش مصنوعی','موسیقی','گیفت کارت'];
+   for(let i=0;i<3;i++){const k=back(seg(t,E.h1+.6+i*.35,E.h1+1+i*.35)); const el=$('bd'+i); el.innerHTML=ic[i]+`<b>${nm[i]}</b><span style="font-size:40px;font-weight:900;color:#7C3AED">${FA[i]}</span>`; el.style.transform=`scale(${k})`;} }
+ // scene 1: app purchase
+ { let p=checkout({art:artAI,title:'Sketch AI',sub:'AI design tool · Pro plan',btn:'Subscribe',okTxt:'Active',p:E.p1,tp:E.b1,k:E.k1},t);
+   if(t>=E.k1+.5){p+=`<rect width="920" height="536" fill="rgba(20,20,40,${.45*seg(t,E.k1+.5,E.k1+.8)})"/>`+aiResult(seg(t,E.k1+.5,E.k1+1),t)}
+   $('p1Svg').innerHTML=p; }
+ // scene 2: online course
+ { let p=checkout({art:artMusic,title:'TuneWave',sub:'Music streaming · Premium',btn:'Start Premium',okTxt:'Paid',p:E.p2,tp:E.b2,k:E.k2},t);
+   if(t>=E.k2+.5){p+=`<rect width="920" height="536" fill="rgba(20,20,40,${.45*seg(t,E.k2+.5,E.k2+.8)})"/>`+nowPlaying(seg(t,E.k2+.5,E.k2+1),t)}
+   $('p2Svg').innerHTML=p; }
+ // scene 3: international gift card
+ { let p=checkout({art:artGift,title:'Gift Card',sub:'International · Happy birthday!',btn:'Send gift',okTxt:'Sent',p:E.p3,tp:E.b3,k:E.k3},t);
+   if(t>=E.k3){const f=seg(t,E.k3,E.k3+1.1); if(f<1){const x=lerp(150,980,ease(f)), y=lerp(240,170,ease(f))-Math.sin(f*Math.PI)*70; p+=envelope(x,y,1-.3*f)}}
+   $('p3Svg').innerHTML=p; }
+ // info: how to get the card
+ { const items=[{col:'#2F9E44',icon:icRial,l1:'خرید و شارژ',l2:'با ریال'},{col:'#1C7ED6',icon:icId,l1:'احراز هویت',l2:'امن و رسمی'},{col:'#7C3AED',icon:icInvoice,l1:'فاکتور رسمی',l2:'برای هر خرید'}];
+   $('infSvg').innerHTML=howChain(t,[E.c1,E.c2,E.c3],items); }
+ // background highlight: laptop glow while course
+ let hl='';
+ $('hl').innerHTML=hl;
+ // host Shirin
+ const blink=(off)=>((t+off)%3.4)<0.12;
+ const H={x:560,y:1150,sc:.98,skin:'#D9A77E',skinDark:'#C08B62',shirt:'#FAB005',shirt2:'#F08C00',hairSvg:hairBunPencil,hairBack:'',apron:overalls,extra:paintSmudge+hoopEarS,browCol:'#2B1B17',brow:'happy',mouth:'smile',lookx:0,looky:0,handL:[-100,400],handR:[100,400]};
+ if(t>=E.p2) H.apron=overalls+headphonesNeck;
+ H.open=['h1','h2','h3','h4','h5'].reduce((a,k)=>a+amp(k,t),0); H.blink=blink(.3);
+ if(t<E.h1){H.brow='up';H.lookx=-4;H.looky=-12; H.handR=L([100,400],[210,-150],back(seg(t,.3,.8)));H.thumbR=true}
+ if(t>=E.h1&&t<E.p1){ if(t<E.h1+1.6){H.handR=[215,-70+Math.sin(t*14)*20]} else {H.handL=[-190,140];H.hold=brushHold([-190,140],H.skin);H.handR=L([100,400],[200,-160],ease(seg(t,E.h1+1.6,E.h1+2)));H.lookx=8;H.looky=-12} }
+ const phoneSc=(a,b,kk)=>{const k=ease(seg(t,a,a+.4));H.handR=L([100,400],[190,90],k);H.hold=phoneHold(H.handR,t>=kk,H.skin);H.lookx=12;H.looky=10; if(t>=kk){H.mouth=H.open>.06?H.mouth:'big';H.handL=L([-100,400],[-210,-160],back(seg(t,kk,kk+.4)))}};
+ if(t>=E.p1&&t<E.p2) phoneSc(E.p1,E.p2,E.k1);
+ if(t>=E.p2&&t<E.p3){phoneSc(E.p2,E.p3,E.k2); if(t>=E.k2){H.rot=Math.sin(t*5)*4;H.blink=true}}
+ if(t>=E.p3&&t<E.inf){phoneSc(E.p3,E.inf,E.k3); if(t>=E.k3)H.extra=paintSmudge+hoopEarS+sparkles(t)}
+ if(t>=E.inf){H.handR=[200,-120+Math.sin(t*6)*6]; H.handL=L([-100,400],[-200,-60],ease(seg(t,E.inf,E.inf+.4))); H.lookx=-6;H.looky=-14}
+ let ch=character(H)+paintCart(t);
+ $('chars').innerHTML=ch;
+ // number bubble
+ { let n='',o=0,sx=1; const sc=[[E.p1,E.p2,0],[E.p2,E.p3,1],[E.p3,E.inf,2]];
+   for(const [a,b,i] of sc){if(t>=a&&t<b){n=FA[i];o=1-seg(t,b-.2,b);sx=back(seg(t,a,a+.4))}}
+   const el=$('cnt'); el.textContent=n; el.style.opacity=o; el.style.transform=`scale(${sx}) rotate(${Math.sin(t*4)*6}deg)`; }
+ // confetti at the gift card
+ let fx='';
+ if(t>=E.k3){const dt=t-E.k3; const cols=['#FFD43B','#7C3AED','#C4A7FF','#51CF66','#FF6B6B','#4DABF7'];
+  for(let i=0;i<80;i++){const r1=Math.sin(i*12.9898)*43758.5453, r=r1-Math.floor(r1); const r2=Math.sin(i*78.233)*12345.678, q=r2-Math.floor(r2);
+   const ang=-Math.PI/2+(r-.5)*2.4, sp=700+q*900; const x=560+Math.cos(ang)*sp*dt, y=1100+Math.sin(ang)*sp*dt+900*dt*dt; if(y>1950)continue;
+   fx+=`<rect x="${x}" y="${y}" width="18" height="30" rx="4" fill="${cols[i%6]}" transform="rotate(${(i*47+dt*500*(q-.5))} ${x} ${y})" opacity="${1-seg(dt,2.2,3)}"/>`}}
+ $('fx').innerHTML=fx;
+ let sub='';
+ for(const k in C.lines){const c=C.cues[k]; if(t>=c[0]-.1&&t<=c[0]+c[1]+.25){const l=C.lines[k];
+   const k2=seg(t,c[0]-.1,c[0]+.1); sub=`<div class="sb" style="opacity:${k2};transform:translateY(${(1-k2)*20}px)">${l.who?`<div class="who" style="background:${l.col}">${l.who}</div><br>`:''}<div class="tx">${l.t}</div></div>`}}
+ $('subs').innerHTML=sub;
+ const ct=ease(seg(t,E.cta,E.cta+.6)); $('cta').style.opacity=ct; $('cta').style.transform=`scale(${1.08-0.08*ct})`;
+ $('ctain').style.transform=`translateY(${(1-ct)*60}px)`; $('subs').style.opacity=1-ct;
+}
+function mugHold(h,t,skin){return mug(h[0],h[1]-10,.8,t,'#1C7ED6')+`<circle cx="${h[0]}" cy="${h[1]+6}" r="30" fill="${skin}"/>`}
+window.render=render;
+</script></body></html>
