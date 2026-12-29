@@ -1,0 +1,308 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- 2026-12-29 STORY variant "barber" (1080x1920, safe zone y 250..1600): F3 step-by-step guide, mode آنلاین, barbershop "Sharp & Co" (built on the bakery F3 template, same keys/timeline).
+     bgBarber(t): wood-slat top zone + "Sharp & Co" sign with scissors, teal wall, two gold round-top mirrors behind the characters, bottle shelf + wall clock + comb jar between the heads, spinning barberPole() at both sides, hex tile band.
+     Front: white barber station (comb, clipper, scissors, spray bottle, towels) + checker floor. Barber Behrooz (right) explains 3 steps with scissors in hand + yellow number bubble; customer Pouyan (left) under a navy cape buys a foreign language-app subscription on his phone.
+     Pages: hook (app art + grey bank card with no-sign "Not accepted" + 3 step circles), zoodcart.ir rows, checkout() (typing end o.te) with artLang -> "Subscription active" -> invoiceCard() "فاکتور رسمی". -->
+<style>
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Medium.ttf);font-weight:500}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Bold.ttf);font-weight:700}
+@font-face{font-family:Vaz;src:url(font/package/fonts/ttf/Vazirmatn-Black.ttf);font-weight:900}
+svg text{direction:ltr;unicode-bidi:embed}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#8FD3FF;font-family:Vaz,sans-serif}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#panel{position:absolute;left:80px;top:270px;width:920px;height:640px;border-radius:40px;background:#F7F5FF;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden;transform-origin:50% 0%}
+#hdr{position:absolute;left:0;right:0;top:0;height:104px;background:#1E1440;display:flex;align-items:center;justify-content:center;gap:20px;direction:rtl}
+.stp{font-size:30px;font-weight:900;color:#1E1440;background:#FFD43B;border-radius:999px;padding:2px 24px}
+.ht{font-size:40px;font-weight:900;color:#fff}
+.pg{position:absolute;left:0;top:104px;width:920px;height:536px;opacity:0}
+.zc{font-size:22px;font-weight:900;color:#fff;background:#7C3AED;border-radius:12px;padding:4px 12px}
+.card{width:500px;height:300px;border-radius:30px;background:linear-gradient(135deg,#9F67FF 0%,#7C3AED 45%,#4C1D95 100%);position:relative;box-shadow:0 20px 50px rgba(124,58,237,.5);direction:ltr;text-align:left;overflow:hidden}
+.card .chip{position:absolute;left:44px;top:108px;width:76px;height:56px;border-radius:12px;background:linear-gradient(135deg,#FFE29A,#D4A537)}
+.card .nm{position:absolute;left:44px;top:32px;font-size:34px;font-weight:900;color:#fff}
+.card .vt{position:absolute;right:40px;top:40px;font-size:22px;font-weight:700;color:#E9DDFF;letter-spacing:3px}
+.card .num{position:absolute;left:44px;bottom:40px;font-size:32px;font-weight:700;color:#fff;letter-spacing:4px}
+.card .vs{position:absolute;right:40px;bottom:32px;font-size:44px;font-weight:900;font-style:italic;color:#fff}
+.card .shine{position:absolute;left:-60%;top:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg)}
+.url{position:absolute;left:60px;right:60px;top:26px;height:60px;border-radius:30px;background:#E6E1F5;display:flex;align-items:center;justify-content:center;gap:12px;font-size:32px;font-weight:700;color:#3B2667;direction:ltr}
+#subs{position:absolute;left:40px;right:40px;top:1310px;direction:rtl;text-align:center}
+.sb{display:inline-block;background:rgba(26,15,10,.86);border-radius:30px;padding:20px 34px 24px;border:3px solid rgba(255,212,59,.4);max-width:980px}
+.who{display:inline-block;font-size:28px;font-weight:900;color:#fff;border-radius:999px;padding:4px 22px;margin-bottom:6px}
+.tx{font-size:42px;font-weight:700;color:#fff;line-height:1.5}
+#cta{background:linear-gradient(180deg,#0B0820,#1A1035);direction:rtl;text-align:center;opacity:0}
+.glow{position:absolute;border-radius:50%;filter:blur(120px);background:#7C3AED}
+.pill{display:inline-block;background:#7C3AED;color:#fff;font-weight:700;border-radius:999px}
+.opill{display:inline-block;border:5px solid #C4A7FF;color:#C4A7FF;font-weight:700;border-radius:999px}
+.badge{width:250px;height:300px;border-radius:30px;background:#fff;box-shadow:0 10px 30px rgba(30,20,64,.15);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;direction:rtl}
+.badge b{font-size:36px;font-weight:900;color:#1E1440}
+.myth{position:absolute;left:70px;right:70px;top:60px;height:300px;border-radius:34px;background:#fff;box-shadow:0 14px 40px rgba(30,20,64,.15);direction:rtl;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:0 40px;text-align:center}
+.myth .q{font-size:30px;font-weight:900;color:#fff;background:#E8590C;border-radius:999px;padding:2px 26px}
+.myth .mt{font-size:44px;font-weight:900;color:#1E1440;line-height:1.45}
+.stamp{position:absolute;left:250px;top:360px;width:420px;height:150px;border:12px solid #E03131;border-radius:26px;color:#E03131;font-size:76px;font-weight:900;display:flex;align-items:center;justify-content:center;direction:rtl;background:rgba(255,255,255,.85)}
+</style></head>
+<body><div id="stage">
+<svg id="room" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="chars" class="layer" viewBox="0 0 1080 1920"></svg>
+<svg id="front" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="panel">
+  <div id="hdr"><span class="stp" id="stp"></span><span class="ht" id="ht"></span></div>
+  <div class="pg" id="pgHook" style="background:linear-gradient(180deg,#FFF9DB,#FFE8A3)"><svg id="hookSvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgBuy" style="background:linear-gradient(180deg,#F8F9FA,#E7F5FF)"><svg id="buySvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+  <div class="pg" id="pgPay" style="background:linear-gradient(180deg,#FFFFFF,#EBFBEE)"><svg id="paySvg" width="920" height="536" viewBox="0 0 920 536"></svg></div>
+</div>
+<svg id="fx" class="layer" viewBox="0 0 1080 1920"></svg>
+<div id="subs"></div>
+<div id="cta" class="layer">
+  <div class="glow" style="left:-250px;top:250px;width:800px;height:800px;opacity:.45"></div>
+  <div class="glow" style="left:550px;top:1050px;width:750px;height:750px;opacity:.35"></div>
+  <div style="position:absolute;left:0;right:0;top:330px" id="ctain">
+    <div class="pill" style="font-size:50px;padding:16px 50px">آنلاین · حضوری با گوشی · سفر</div>
+    <div class="card" style="margin:70px auto 0;transform:rotate(-6deg)"><div class="nm">zoodcart</div><div class="vt">VIRTUAL CARD</div><div class="chip"></div><div class="num">•••• 4826</div><div class="vs">VISA</div></div>
+    <div style="font-size:150px;font-weight:900;color:#fff;direction:ltr;margin-top:60px;line-height:1.1">zoodcart.ir</div>
+    <div style="font-size:54px;color:#BEBACD;font-weight:500;margin-top:14px">ثبت سفارش آنلاین</div>
+    <div style="font-size:42px;color:#C4A7FF;font-weight:700;margin-top:22px">احراز هویت + فاکتور رسمی</div>
+    <div class="opill" style="font-size:50px;padding:12px 70px;margin-top:40px">لینک در بیو</div>
+  </div>
+</div>
+</div>
+<script>
+const C = window.CUES; const AMP = window.AMPS; const FPS=30;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const L=(p,q,x)=>[lerp(p[0],q[0],x),lerp(p[1],q[1],x)];
+function amp(key,t){const c=C.cues[key]; if(!c) return 0; const s=c[0],d=c[1]; if(t<s||t>s+d) return 0; const a=AMP[key]; const i=Math.floor((t-s)*FPS); return a[Math.min(i,a.length-1)]||0}
+const $=id=>document.getElementById(id);
+const E=C.ev;
+const T=(x,y,s,f,c,w,a)=>`<text x="${x}" y="${y}" ${a?`text-anchor="${a}"`:''} font-family="Vaz" font-weight="${w||900}" font-size="${s}" fill="${c||'#fff'}">${f}</text>`;
+const TR=(x,y,s,f,c,w)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Vaz" font-weight="${w||900}" font-size="${s}" fill="${c||'#fff'}" style="direction:rtl">${f}</text>`;
+// ---------- character (same engine as scene.html) ----------
+function arm(sh,hand,col,skin,thumb,point){
+ let s=`<path d="M${sh[0]} ${sh[1]} Q ${(sh[0]+hand[0])/2+(sh[0]<0?-40:40)} ${(sh[1]+hand[1])/2+30} ${hand[0]} ${hand[1]}" stroke="${col}" stroke-width="58" fill="none" stroke-linecap="round"/>`;
+ s+=`<circle cx="${hand[0]}" cy="${hand[1]}" r="32" fill="${skin}"/>`;
+ if(thumb) s+=`<rect x="${hand[0]-9}" y="${hand[1]-62}" width="18" height="40" rx="9" fill="${skin}"/>`;
+ if(point) s+=`<rect x="${hand[0]-70}" y="${hand[1]-9}" width="50" height="18" rx="9" fill="${skin}"/>`;
+ return s;
+}
+function character(o){
+ const sk=o.skin, dk=o.skinDark;
+ let s=`<g transform="translate(${o.x},${o.y}) scale(${o.sc||1}) rotate(${o.rot||0})">`+(o.hairBack||'');
+ const tl=o.torso||340;
+ const back = o.handL[1]>200 && o.handR[1]>200;
+ const arms = arm([-120,175],o.handL,o.shirt2,sk,false,o.pointL)+arm([120,175],o.handR,o.shirt2,sk,o.thumbR,false)+(o.hold||'');
+ if(back) s+=arms;
+ s+=`<path d="M -160 ${tl} Q -165 160 -70 130 L 70 130 Q 165 160 160 ${tl} Z" fill="${o.shirt}"/>`;
+ s+=`<path d="M -70 132 Q 0 210 70 132" fill="none" stroke="${o.shirt2}" stroke-width="16" stroke-linecap="round"/>`;
+ s+=(o.apron||'');
+ s+=`<rect x="-30" y="78" width="60" height="62" rx="20" fill="${dk}"/>`;
+ if(!back) s+=arms;
+ s+=`<circle cx="-100" cy="12" r="22" fill="${dk}"/><circle cx="100" cy="12" r="22" fill="${dk}"/>`;
+ s+=`<ellipse cx="0" cy="0" rx="104" ry="108" fill="${sk}"/>`;
+ s+=o.hairSvg;
+ const ey=o.blink?2:24, lx=o.lookx||0, ly=o.looky||0;
+ for(const ex of [-38,38]){
+   s+=`<ellipse cx="${ex}" cy="2" rx="19" ry="${ey}" fill="#fff"/>`;
+   if(!o.blink) s+=`<circle cx="${ex+lx}" cy="${4+ly}" r="11" fill="#1B1430"/><circle cx="${ex+lx+4}" cy="${ly-1}" r="3.5" fill="#fff"/>`;
+ }
+ if(o.glasses) s+=`<g fill="none" stroke="#1B1430" stroke-width="6"><circle cx="-38" cy="2" r="30"/><circle cx="38" cy="2" r="30"/><path d="M-8 -2 L8 -2"/></g>`;
+ const B={neutral:[-40,-40],angry:[-26,-46],sad:[-52,-34],up:[-60,-56],happy:[-48,-44]}[o.brow];
+ s+=`<path d="M -60 ${B[1]} L -18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/><path d="M 60 ${B[1]} L 18 ${B[0]}" stroke="${o.browCol}" stroke-width="11" stroke-linecap="round"/>`;
+ s+=`<circle cx="-62" cy="40" r="16" fill="#FF8787" opacity=".35"/><circle cx="62" cy="40" r="16" fill="#FF8787" opacity=".35"/>`;
+ if(o.beard) s+=o.beard;
+ const op=o.open||0, m=o.mouth;
+ if(op>0.06){
+   const h=10+44*Math.min(1,op*1.4);
+   s+=`<path d="M -34 48 Q 0 ${48+h*1.5} 34 48 Z" fill="#5C1A1A"/><path d="M -18 ${48+h*0.9} Q 0 ${48+h*1.3} 18 ${48+h*0.9} Q 0 ${48+h*0.6} -18 ${48+h*0.9}Z" fill="#FF6B6B"/>`;
+ } else if(m==='smile') s+=`<path d="M -30 46 Q 0 74 30 46" stroke="#5C1A1A" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ else if(m==='big') s+=`<path d="M -40 42 Q 0 108 40 42 Z" fill="#5C1A1A"/><path d="M -20 74 Q 0 92 20 74 Q 0 66 -20 74Z" fill="#FF6B6B"/>`;
+ else if(m==='o') s+=`<ellipse cx="0" cy="58" rx="14" ry="18" fill="#5C1A1A"/>`;
+ else s+=`<path d="M -22 56 L 22 56" stroke="#5C1A1A" stroke-width="9" stroke-linecap="round"/>`;
+ s+=(o.extra||'');
+ return s+'</g>';
+}
+// hair styles
+const hairBob=`<path d="M -116 40 Q -130 -130 0 -128 Q 130 -130 116 40 L 96 40 Q 96 -40 60 -60 Q 0 -40 -50 -70 Q -96 -40 -96 40 Z" fill="#1B1B1B"/>`;
+const beret=`<ellipse cx="-10" cy="-112" rx="112" ry="38" fill="#E8590C" transform="rotate(-10 0 -112)"/><circle cx="-14" cy="-150" r="10" fill="#E8590C"/>`;
+const hairShortCurl=(()=>{let s='';const pts=[[-88,-56],[-62,-92],[-24,-112],[18,-114],[56,-98],[86,-64]];for(const p of pts)s+=`<circle cx="${p[0]}" cy="${p[1]}" r="34" fill="#C9C9C9"/>`;return s})();
+const beardGrey=`<path d="M -96 20 Q -90 120 0 128 Q 90 120 96 20 Q 70 80 0 84 Q -70 80 -96 20Z" fill="#C9C9C9"/>`;
+const apronSvg=`<path d="M -80 170 L 80 170 L 96 560 L -96 560 Z" fill="#F1F3F5"/><path d="M -80 172 L -120 140 M 80 172 L 120 140" stroke="#F1F3F5" stroke-width="10"/><rect x="-40" y="240" width="80" height="46" rx="8" fill="#DEE2E6"/>`;
+function phoneInHand(h,glow){return `<g transform="translate(${h[0]},${h[1]-40}) rotate(-12)"><rect x="-34" y="-62" width="68" height="124" rx="14" fill="#1E1E2E"/><rect x="-28" y="-54" width="56" height="106" rx="9" fill="${glow?'#7C3AED':'#4C1D95'}"/><rect x="-22" y="-20" width="44" height="28" rx="5" fill="#C4A7FF"/></g><circle cx="${h[0]}" cy="${h[1]+10}" r="30" fill="#8D5524"/>`}
+function sparkles(t){let s='';const P=[[-150,-120],[150,-140],[-170,40],[170,20],[0,-190]];P.forEach((p,i)=>{const k=0.6+0.4*Math.sin(t*8+i*1.7);s+=`<path transform="translate(${p[0]},${p[1]}) scale(${k})" d="M0 -26 Q 4 -4 26 0 Q 4 4 0 26 Q -4 4 -26 0 Q -4 -4 0 -26Z" fill="#FFD43B"/>`});return s}
+function arcs(x,y,k,col,rot){let s=`<g transform="translate(${x},${y}) rotate(${rot||0})" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round">`;for(let i=0;i<3;i++){const r=26+i*24;const o=clamp(k*3-i,0,1);s+=`<path d="M ${r*0.5} ${-r*0.87} A ${r} ${r} 0 0 1 ${r*0.5} ${r*0.87}" opacity="${o}"/>`}return s+'</g>'}
+
+// ---------- POS terminal (reusable): state 0 tap, 1 processing, 2 approved ----------
+function posTerminal(x,y,sc,state,t){
+ let scr='';
+ if(state===0) scr=`<text x="0" y="-40" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="34" fill="#fff">Tap</text>`+arcs(-14,10,(t*1.5)%1,'#C4A7FF',0);
+ else if(state===1) scr=`<g transform="translate(0,-14) rotate(${t*500})"><circle r="30" stroke="rgba(255,255,255,.3)" stroke-width="8" fill="none"/><path d="M0 -30 A30 30 0 0 1 30 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="24" fill="#fff">Processing</text>`;
+ else scr=`<circle cx="0" cy="-14" r="40" fill="#2F9E44"/><path d="M-18 -14 L-5 0 L20 -28" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="62" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="28" fill="#8CE99A">Approved</text>`;
+ let keys='';for(let r=0;r<3;r++)for(let c=0;c<3;c++)keys+=`<rect x="${-66+c*48}" y="${130+r*36}" width="40" height="28" rx="7" fill="#495057"/>`;
+ return `<g transform="translate(${x},${y}) scale(${sc})"><rect x="-100" y="-130" width="200" height="380" rx="34" fill="#343A40"/><rect x="-82" y="-110" width="164" height="210" rx="16" fill="${state===2?'#0B3D1E':'#1E1440'}"/>${scr}${keys}</g>`;
+}
+function phoneBig(x,y,rot,lit){return `<g transform="translate(${x},${y}) rotate(${rot})"><rect x="-90" y="-170" width="180" height="340" rx="32" fill="#1E1E2E"/><rect x="-78" y="-156" width="156" height="312" rx="24" fill="#0F0B1E"/>
+ <rect x="-30" y="-150" width="60" height="14" rx="7" fill="#1E1E2E"/>
+ <g transform="translate(0,-40)"><rect x="-66" y="-42" width="132" height="84" rx="12" fill="#7C3AED"/><text x="-52" y="-12" font-family="Vaz" font-weight="900" font-size="16" fill="#fff">zoodcart</text><text x="50" y="30" text-anchor="end" font-family="Vaz" font-weight="900" font-style="italic" font-size="20" fill="#fff">VISA</text></g>
+ <text x="0" y="70" text-anchor="middle" font-family="Vaz" font-weight="700" font-size="18" fill="${lit?'#8CE99A':'#C4A7FF'}">${lit?'Done':'Hold near reader'}</text></g>`}
+// ---------- generic foreign checkout page (reusable): checkout(o,t) ----------
+// o: {dark, art, title, sub, chip, btn, okTxt, p (page start), tp (tap/click time), k (success time)}
+const CARDTXT='VISA •••• 4826';
+function checkout(o,t){
+ const fg=o.dark?'#fff':'#1E1440', mut=o.dark?'#ADB5BD':'#6C757D', fld=o.dark?'#2A2A2A':'#fff';
+ let s=`<g transform="translate(50,40)">${o.art}</g>`;
+ s+=T(290,96,46,o.title,fg)+T(290,146,30,o.sub,mut,700);
+ if(o.chip) s+=o.chip;
+ // card field with typed autofill
+ const tk=seg(t,o.p+.5,o.te||o.tp-.5), n=Math.round(tk*CARDTXT.length);
+ s+=`<rect x="290" y="210" width="580" height="86" rx="18" fill="${fld}" stroke="${tk>0&&tk<1?'#7C3AED':(o.dark?'#444':'#CED4DA')}" stroke-width="4"/>`;
+ s+=n>0?T(318,266,34,CARDTXT.slice(0,n)+(tk<1&&Math.floor(t*4)%2?'|':''),fg,700):T(318,266,32,'Card number',mut,500);
+ s+=`<rect x="760" y="232" width="86" height="42" rx="8" fill="#7C3AED"/>`+T(803,262,20,'zoodcart','#fff',900,'middle');
+ // button: idle -> processing -> done
+ const st=t<o.tp?0:(t<o.k?1:2), press=(t>=o.tp&&t<o.tp+.15)?.96:1;
+ s+=`<g transform="translate(580,380) scale(${press})"><rect x="-290" y="-46" width="580" height="92" rx="46" fill="${st===2?'#2F9E44':'#7C3AED'}"/>`;
+ if(st===0) s+=T(0,14,38,o.btn,'#fff',900,'middle');
+ else if(st===1) s+=`<g transform="rotate(${t*500})"><circle r="22" stroke="rgba(255,255,255,.3)" stroke-width="7" fill="none"/><path d="M0 -22 A22 22 0 0 1 22 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+ else s+=`<path d="M-200 0 L-188 12 L-166 -12" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`+T(14,14,36,o.okTxt,'#fff',900,'middle');
+ s+='</g>';
+ if(t>=o.tp&&t<o.tp+.5){const r=(t-o.tp)/.5;s+=`<circle cx="620" cy="390" r="${30+r*90}" fill="none" stroke="#C4A7FF" stroke-width="6" opacity="${1-r}"/>`}
+ // cursor
+ const ck=ease(seg(t,o.tp-.6,o.tp-.05)); const cx=lerp(880,620,ck), cy=lerp(520,392,ck);
+ if(t<o.k) s+=`<path transform="translate(${cx},${cy})" d="M0 0 L0 44 L12 32 L22 54 L31 50 L21 29 L38 29Z" fill="#fff" stroke="#111" stroke-width="3"/>`;
+ return s;
+}
+const artMusic=t=>{let s=`<defs><linearGradient id="am" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20C997"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs><rect width="200" height="200" rx="26" fill="url(#am)"/>`;
+ for(let i=0;i<7;i++){const h=30+Math.abs(Math.sin(t*(4+i*.7)+i))*90;s+=`<rect x="${22+i*24}" y="${160-h}" width="14" height="${h}" rx="7" fill="#fff" opacity=".9"/>`}return s};
+const artDomain=`<rect width="200" height="200" rx="26" fill="#1C7ED6"/><circle cx="100" cy="92" r="58" fill="none" stroke="#fff" stroke-width="8"/><ellipse cx="100" cy="92" rx="26" ry="58" fill="none" stroke="#fff" stroke-width="6"/><path d="M42 92 H158 M52 62 H148 M52 122 H148" stroke="#fff" stroke-width="6"/>`+`<text x="100" y="186" text-anchor="middle" font-family="Vaz" font-weight="900" font-size="30" fill="#fff">www</text>`;
+const artTicket=`<rect width="200" height="200" rx="26" fill="#F76707"/><g transform="translate(100,100) rotate(-12)"><path d="M-70 -40 H70 V-14 A14 14 0 0 0 70 14 V40 H-70 V14 A14 14 0 0 0 -70 -14Z" fill="#fff"/><path d="M20 -36 V36" stroke="#F76707" stroke-width="4" stroke-dasharray="7 6"/><circle cx="-24" cy="0" r="16" fill="#F76707"/></g>`;
+function qr(x,y,s){let g=`<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="#fff"/>`;const n=9,c=s/n;for(let r=0;r<n;r++)for(let q=0;q<n;q++){const f=(r<3&&q<3)||(r<3&&q>5)||(r>5&&q<3)||Math.sin(r*7.1+q*3.7)>.2;if(f)g+=`<rect x="${x+q*c}" y="${y+r*c}" width="${c}" height="${c}" fill="#1E1440"/>`}return g}
+const phoneHold=(h,glow,skin)=>`<g transform="translate(${h[0]},${h[1]-40}) rotate(-12)"><rect x="-34" y="-62" width="68" height="124" rx="14" fill="#1E1E2E"/><rect x="-28" y="-54" width="56" height="106" rx="9" fill="${glow?'#7C3AED':'#4C1D95'}"/><rect x="-22" y="-20" width="44" height="28" rx="5" fill="#C4A7FF"/></g><circle cx="${h[0]}" cy="${h[1]+10}" r="30" fill="${skin}"/>`;
+function lockIcon(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc})"><path d="M-9 -4 V-11 A9 9 0 0 1 9 -11 V-4" stroke="#2F9E44" stroke-width="4" fill="none"/><rect x="-13" y="-5" width="26" height="20" rx="4" fill="#2F9E44"/></g>`}
+function noSign(x,y,r,k){return `<g transform="translate(${x},${y}) scale(${k})"><circle r="${r}" fill="none" stroke="#E03131" stroke-width="${r*.18}"/><path d="M${-r*.7} ${-r*.7} L${r*.7} ${r*.7}" stroke="#E03131" stroke-width="${r*.18}" stroke-linecap="round"/></g>`}
+function checkC(x,y,r,k){return `<g transform="translate(${x},${y}) scale(${k})"><circle r="${r}" fill="#2F9E44"/><path d="M${-r*.45} 0 L${-r*.12} ${r*.33} L${r*.5} ${-r*.33}" stroke="#fff" stroke-width="${r*.25}" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`}
+// ---------- barbershop (reusable, 2026-12-29): bgBarber(t), barberPole(x,y,h,t), mirrorFrame(), barberTools front, scissorsHold(h,t), artLang(t), invoiceCard(x,y,k), bankCardMini() ----------
+function barberPole(x,y,h,t){let s=`<g transform="translate(${x},${y})"><rect x="-26" y="-14" width="52" height="22" rx="8" fill="#ADB5BD"/><rect x="-26" y="${h-8}" width="52" height="22" rx="8" fill="#ADB5BD"/><circle cx="0" cy="-22" r="16" fill="#DEE2E6"/><clipPath id="bpc${x}"><rect x="-20" y="8" width="40" height="${h-16}" rx="6"/></clipPath><rect x="-20" y="8" width="40" height="${h-16}" fill="#fff"/><g clip-path="url(#bpc${x})">`;
+ const off=(t*60)%60; for(let i=-2;i<h/30+2;i++){const yy=8+i*30-off+30; s+=`<path d="M-24 ${yy} L24 ${yy-28} L24 ${yy-16} L-24 ${yy+12}Z" fill="${i%2?'#1C7ED6':'#E03131'}"/>`}
+ return s+`</g><rect x="-20" y="8" width="40" height="${h-16}" fill="none" stroke="#868E96" stroke-width="3"/><rect x="-14" y="10" width="8" height="${h-20}" fill="#fff" opacity=".35"/></g>`}
+function mirrorFrame(x,y,w,h){return `<g transform="translate(${x},${y})"><rect x="${-w/2-16}" y="-16" width="${w+32}" height="${h+32}" rx="${w/2+16}" fill="#C9A227"/><rect x="${-w/2}" y="0" width="${w}" height="${h}" rx="${w/2}" fill="#BFE3E0"/><path d="M${-w/2+30} ${h*.2} L${-w/2+90} ${h*.08}" stroke="#fff" stroke-width="14" opacity=".55" stroke-linecap="round"/><path d="M${-w/2+30} ${h*.34} L${-w/2+130} ${h*.14}" stroke="#fff" stroke-width="8" opacity=".4" stroke-linecap="round"/></g>`}
+function bottle(x,y,c,h){return `<g transform="translate(${x},${y})"><rect x="-16" y="${-h}" width="32" height="${h}" rx="8" fill="${c}"/><rect x="-7" y="${-h-18}" width="14" height="20" rx="3" fill="#343A40"/><rect x="-12" y="${-h*.6}" width="24" height="${h*.3}" rx="3" fill="#fff" opacity=".7"/></g>`}
+function bgBarber(t){
+ let s=`<defs><linearGradient id="bbw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B7285"/><stop offset="1" stop-color="#0C8599"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#bbw)"/>`;
+ // vertical wood slats in the top zone
+ for(let i=0;i<18;i++) s+=`<rect x="${i*60}" y="0" width="56" height="250" fill="${i%2?'#7A4E25':'#8B5A2B'}"/>`;
+ s+=`<rect x="0" y="250" width="1080" height="14" fill="#5C3A21"/>`;
+ // sign in the top zone
+ s+=`<g transform="translate(540,150)"><rect x="-260" y="-56" width="520" height="104" rx="20" fill="#1E1440" stroke="#FFD43B" stroke-width="6"/>${T(0,18,50,'Sharp & Co','#FFE8A3',900,'middle')}${T(0,-28,0,'','#fff')}<g transform="translate(-210,0) rotate(-30)"><circle cx="-8" cy="14" r="10" fill="none" stroke="#FFD43B" stroke-width="5"/><circle cx="8" cy="14" r="10" fill="none" stroke="#FFD43B" stroke-width="5"/><path d="M-4 4 L10 -30 M4 4 L-10 -30" stroke="#FFD43B" stroke-width="6" stroke-linecap="round"/></g><g transform="translate(210,0) rotate(30)"><circle cx="-8" cy="14" r="10" fill="none" stroke="#FFD43B" stroke-width="5"/><circle cx="8" cy="14" r="10" fill="none" stroke="#FFD43B" stroke-width="5"/><path d="M-4 4 L10 -30 M4 4 L-10 -30" stroke="#FFD43B" stroke-width="6" stroke-linecap="round"/></g></g>`;
+ // hexagon tile band at the bottom of the wall
+ for(let r=0;r<5;r++)for(let c=0;c<20;c++){const hx=c*60+(r%2?30:0), hy=1150+r*30; s+=`<rect x="${hx}" y="${hy}" width="56" height="26" rx="4" fill="${(r*3+c)%4?'#F8F9FA':'#E9ECEF'}"/>`}
+ // two round-top mirrors behind the characters + shelf between
+ s+=mirrorFrame(250,910,330,330)+mirrorFrame(830,910,330,330);
+ s+=`<rect x="430" y="1060" width="220" height="14" rx="4" fill="#5C3A21"/>`+bottle(470,1060,'#F76707',70)+bottle(520,1060,'#37B24D',90)+bottle(570,1060,'#E64980',60)+bottle(615,1060,'#4DABF7',80);
+ // jar with combs + wall clock
+ s+=`<g transform="translate(540,1000)"><circle r="40" fill="#fff" stroke="#5C3A21" stroke-width="6"/><path d="M0 0 V-26" stroke="#1E1440" stroke-width="5" stroke-linecap="round" transform="rotate(${t*30})"/><path d="M0 0 H18" stroke="#1E1440" stroke-width="6" stroke-linecap="round" transform="rotate(${t*2.5})"/><circle r="5" fill="#1E1440"/></g>`;
+ s+=`<g transform="translate(540,1140)"><rect x="-40" y="-70" width="80" height="70" rx="12" fill="#63E6BE" opacity=".8" stroke="#fff" stroke-width="4"/>${[-22,-6,10,24].map((x,i)=>`<rect x="${x-4}" y="-120" width="8" height="70" rx="3" fill="${['#1E1440','#E03131','#1C7ED6','#1E1440'][i]}" transform="rotate(${(i-1.5)*8} ${x} -50)"/>`).join('')}</g>`;
+ // barber poles at the far sides
+ s+=barberPole(50,940,320,t)+barberPole(1030,940,320,t);
+ return s;
+}
+function scissorsHold(h,t,skin){const a=8+10*Math.abs(Math.sin(t*9));return `<g transform="translate(${h[0]},${h[1]-50}) rotate(-20)"><g transform="rotate(${a})"><path d="M0 0 L-6 -80" stroke="#CED4DA" stroke-width="10" stroke-linecap="round"/><circle cx="6" cy="22" r="14" fill="none" stroke="#1E1440" stroke-width="7"/></g><g transform="rotate(${-a})"><path d="M0 0 L6 -80" stroke="#E9ECEF" stroke-width="10" stroke-linecap="round"/><circle cx="-6" cy="22" r="14" fill="none" stroke="#1E1440" stroke-width="7"/></g></g><circle cx="${h[0]}" cy="${h[1]}" r="30" fill="${skin}"/>`}
+function combFront(x,y,sc,c){let s=`<g transform="translate(${x},${y}) scale(${sc})"><rect x="-80" y="-14" width="160" height="16" rx="5" fill="${c}"/>`;for(let i=0;i<14;i++)s+=`<rect x="${-76+i*11.5}" y="0" width="5" height="22" fill="${c}"/>`;return s+'</g>'}
+function clipper(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc}) rotate(-80)"><rect x="-26" y="-90" width="52" height="150" rx="24" fill="#343A40"/><rect x="-30" y="-110" width="60" height="26" rx="6" fill="#ADB5BD"/><circle cx="0" cy="0" r="8" fill="#51CF66"/></g>`}
+function sprayBottle(x,y,sc){return `<g transform="translate(${x},${y}) scale(${sc})"><rect x="-30" y="-110" width="60" height="110" rx="14" fill="#74C0FC" opacity=".85"/><rect x="-14" y="-140" width="28" height="32" rx="4" fill="#343A40"/><path d="M14 -136 H40 V-124 H14Z" fill="#343A40"/><path d="M-6 -108 L-18 -70" stroke="#343A40" stroke-width="6"/></g>`}
+// language-app art for checkout() (reusable): leaf + speech bubble
+const artLang=t=>`<rect width="200" height="200" rx="26" fill="#2F9E44"/><g transform="translate(100,96) rotate(${Math.sin(t*3)*6})"><path d="M-50 40 Q-60 -40 40 -56 Q60 0 0 40 Q-24 54 -50 40Z" fill="#B2F2BB"/><path d="M-46 36 Q-6 -6 30 -40" stroke="#2F9E44" stroke-width="6" fill="none" stroke-linecap="round"/></g><g transform="translate(140,48)"><rect x="-36" y="-24" width="72" height="44" rx="14" fill="#fff"/><path d="M-10 18 L-22 34 L4 18Z" fill="#fff"/>${T(0,8,24,'Hi!','#2F9E44',900,'middle')}</g>`;
+function invoiceCard(x,y,k){return `<g transform="translate(${x},${y}) scale(${k})"><path d="M-130 -150 H130 V140 l-26 -16 l-26 16 l-26 -16 l-26 16 l-26 -16 l-26 16 l-26 -16 l-26 16 l-26 -16 L-130 140Z" fill="#fff" stroke="#7C3AED" stroke-width="5"/>${TR(0,-100,34,'فاکتور رسمی','#1E1440')}${T(0,-58,22,'zoodcart.ir','#7C3AED',700,'middle')}<path d="M-90 -20 H90 M-90 14 H50 M-90 48 H70" stroke="#CED4DA" stroke-width="9" stroke-linecap="round"/>${checkC(70,96,26,1)}</g>`}
+function bankCardMini(x,y,sc,rot){return `<g transform="translate(${x},${y}) scale(${sc}) rotate(${rot||0})"><rect x="-120" y="-75" width="240" height="150" rx="18" fill="#868E96"/><rect x="-120" y="-40" width="240" height="26" fill="#495057"/><rect x="-96" y="10" width="44" height="32" rx="6" fill="#E3B341"/>${T(96,52,18,'BANK CARD','#F1F3F5',700,'end')}</g>`}
+// looks (2026-12-29 barber story)
+// Behrooz (barber): slicked-back black hair with grey temples + trimmed full beard + round glasses, white barber tunic with black buttons + comb in the chest pocket.
+// Pouyan (customer): curly top with one side already faded, sitting under a navy barber cape with a white neck strip; hair clippings fall during the cut.
+const hairBehrooz=`<path d="M -108 10 Q -122 -120 0 -132 Q 122 -120 108 10 Q 100 -60 60 -84 Q 0 -100 -60 -84 Q -100 -60 -108 10Z" fill="#1B1B1B"/><path d="M -108 10 Q -112 -30 -100 -56 L -92 -20 Q -96 0 -96 14Z M 108 10 Q 112 -30 100 -56 L 92 -20 Q 96 0 96 14Z" fill="#ADB5BD"/><path d="M -60 -110 Q 0 -126 70 -100 M -40 -96 Q 10 -110 60 -88" stroke="#495057" stroke-width="6" fill="none"/>`;
+const beardBehrooz=`<path d="M -98 20 Q -96 130 0 140 Q 96 130 98 20 Q 84 60 50 70 Q 20 40 0 44 Q -20 40 -50 70 Q -84 60 -98 20Z" fill="#2B2B2B"/><path d="M -30 92 Q 0 106 30 92" stroke="#5C1A1A" stroke-width="7" fill="none" stroke-linecap="round" opacity="0"/>`;
+const tunicBarber=`<path d="M -160 340 Q -165 160 -70 130 L 70 130 Q 165 160 160 340Z" fill="#F8F9FA"/><path d="M -70 130 L 0 200 L 70 130" fill="none" stroke="#DEE2E6" stroke-width="10"/><path d="M -10 200 V340" stroke="#DEE2E6" stroke-width="4"/>${[230,280,330].map(y=>`<circle cx="22" cy="${y}" r="8" fill="#1E1440"/>`).join('')}<rect x="-120" y="220" width="70" height="56" rx="6" fill="#E9ECEF"/>${combFront(-85,216,.32,'#1E1440')}<rect x="-118" y="182" width="5" height="40" fill="#E03131"/>`;
+const hairPouyan=`<path d="M -108 30 Q -112 -60 -96 -82 L -80 -70 Q -96 -30 -96 30Z" fill="#3B2A20" opacity=".45"/><path d="M 108 30 Q 112 -60 96 -82 L 80 -70 Q 96 -30 96 30Z" fill="#2A1A10"/>`+[[-70,-90],[-38,-118],[0,-128],[38,-120],[72,-96],[-50,-70],[52,-70],[0,-92]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="34" fill="#2A1A10"/>`).join('');
+const capeBarber=`<path d="M -200 340 Q -210 170 -80 126 L 80 126 Q 210 170 200 340Z" fill="#1E3A5F"/><path d="M -150 340 Q -150 220 -100 160 M 150 340 Q 150 220 100 160" stroke="#2C5282" stroke-width="8" fill="none"/><path d="M -84 128 Q 0 176 84 128 Q 84 150 0 168 Q -84 150 -84 128Z" fill="#fff"/>`+[[-60,230],[40,260],[-20,300],[90,210]].map(p=>`<path d="M${p[0]} ${p[1]} q6 -10 12 0 q6 10 12 0" stroke="#2A1A10" stroke-width="4" fill="none"/>`).join('');
+function clippings(x,y,t,on){if(!on)return '';let s='';for(let i=0;i<7;i++){const k=((t*.7+i/7)%1);s+=`<path transform="translate(${x+Math.sin(i*2.1)*60+Math.sin(t*2+i)*10},${y+k*260}) rotate(${i*50+t*80})" d="M-6 0 q6 -8 12 0" stroke="#2A1A10" stroke-width="4" fill="none" opacity="${1-k}"/>`}return s}
+
+const NUM=['۱','۲','۳'];
+
+function render(t){
+ $('room').innerHTML=bgBarber(t);
+ const pages=[['pgHook',0,E.b],['pgBuy',E.b,E.w1],['pgPay',E.w1,99]];
+ for(const [id,a,b] of pages){const o=seg(t,a,a+.3)*(1-seg(t,b,b+.3));$(id).style.opacity=o;$(id).style.transform=`translateX(${(1-seg(t,a,a+.3))*-60}px)`}
+ let stp,ht;
+ if(t<E.b){stp='آنلاین';ht='۳ قدم تا اشتراک اپ خارجی'}
+ else if(t<E.w1){stp='قدم ۱';ht='ویزا کارت زودکارت'}
+ else if(t<E.p){stp='قدم ۲';ht='مشخصات کارت'}
+ else {stp='قدم ۳';ht='پرداخت و فعال‌سازی'}
+ $('stp').textContent=stp; $('ht').textContent=ht;
+ const pin=back(seg(t,0,0.55)); $('panel').style.transform=`scale(${0.6+0.4*pin})`; $('panel').style.opacity=seg(t,0,.2);
+ // hook: app phone + rejected bank card + 3 step circles
+ { let h=''; const bob=Math.sin(t*5)*6;
+   h+=`<g transform="translate(300,${150+bob}) scale(${back(seg(t,.2,.7))*.95}) rotate(-6)"><rect x="-80" y="-80" width="160" height="160" rx="0" fill="none"/><g transform="translate(-80,-80) scale(.8)">${artLang(t)}</g></g>`;
+   h+=`<g transform="translate(620,${160-bob})">${bankCardMini(0,0,back(seg(t,.4,.85))*.95,8)}${noSign(90,-50,44,back(seg(t,.9,1.3)))}</g>`;
+   h+=`<g opacity="${seg(t,.9,1.2)}">${T(620,270,32,'Not accepted','#E03131',900,'middle')}</g>`;
+   const S3=[[160,'زودکارت','#7C3AED'],[460,'مشخصات کارت','#1C7ED6'],[760,'پرداخت','#2F9E44']];
+   S3.forEach(([x,l,c],i)=>{const k=back(seg(t,1.0+i*.3,1.4+i*.3));
+    h+=`<g transform="translate(${x},420) scale(${k})"><circle cx="0" cy="-30" r="46" fill="${c}"/>${TR(0,-12,52,NUM[i])}${TR(0,66,34,l,'#1E1440')}</g>`;
+    if(i<2) h+=`<path d="M${x+70} 390 H${x+230}" stroke="#ADB5BD" stroke-width="6" stroke-dasharray="12 10" opacity="${seg(t,1.3+i*.3,1.6+i*.3)}"/>`});
+   $('hookSvg').innerHTML=h; }
+ // step 1: zoodcart.ir page: url bar + card + check rows
+ { let b=''; const k=back(seg(t,E.b+.05,E.b+.45));
+   b+=`<g transform="translate(460,52) scale(${k})"><rect x="-260" y="-30" width="520" height="60" rx="30" fill="#E6E1F5"/>${lockIcon(-150,0,1)}${T(20,12,32,'zoodcart.ir','#3B2667',700,'middle')}</g>`;
+   const ck=back(seg(t,E.b+.3,E.b+.8)); const sh=((t-E.b)*0.6)%1.6;
+   b+=`<g transform="translate(250,280) rotate(-6) scale(${ck*.78})"><rect x="-250" y="-150" width="500" height="300" rx="30" fill="#7C3AED"/><rect x="-250" y="-150" width="500" height="150" rx="30" fill="#9F67FF" opacity=".5"/>${T(-206,-92,34,'zoodcart')}${T(210,-92,20,'VIRTUAL CARD','#E9DDFF',700,'end')}<rect x="-206" y="-42" width="76" height="56" rx="12" fill="#E3B341"/>${T(-206,110,30,'•••• 4826','#fff',700)}${T(210,118,44,'VISA','#fff',900,'end')}<rect x="${-400+sh*700}" y="-150" width="90" height="300" fill="rgba(255,255,255,.25)" transform="skewX(-20)"/></g>`;
+   const rows=[[E.r1,'خرید ویزا کارت'],[E.r2,'احراز هویت'],[E.r3,'شارژ با ریال']];
+   rows.forEach(([ev,l],i)=>{const o=seg(t,ev-.3,ev); const c=back(seg(t,ev,ev+.35)); const y=170+i*110;
+     b+=`<g opacity="${o}" transform="translate(${(1-o)*40},0)"><rect x="486" y="${y}" width="400" height="86" rx="20" fill="#fff" stroke="#E5DBFF" stroke-width="3"/>${TR(650,y+55,30,l,'#1E1440')}<g transform="translate(830,${y+43}) scale(${c})"><circle r="24" fill="#2F9E44"/><path d="M-11 0 L-3 8 L12 -8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>`});
+   $('buySvg').innerHTML=b; }
+ // steps 2+3: foreign app checkout
+ { let c=checkout({art:artLang(t),title:'LinguaLeaf Pro',sub:'Language app · yearly plan',btn:'Pay & Subscribe',okTxt:'Subscription active',p:E.w1,te:E.w1+2.4,tp:E.tap,k:E.ok},t);
+   if(t>=E.ok+.5){const k=back(seg(t,E.ok+.5,E.ok+.95)); c+=invoiceCard(150,290,k*.8)}
+   $('paySvg').innerHTML=c; }
+
+ // ---------- characters ----------
+ const blink=(off)=>((t+off)%3.4)<0.12;
+ const cut=t>=E.b&&t<E.c; // barber snips while explaining steps 1-2
+ const P={x:250,y:1090,sc:0.88,skin:'#D7A27A',skinDark:'#B9845C',shirt:'#1E3A5F',shirt2:'#1E3A5F',hairSvg:hairPouyan,apron:capeBarber,browCol:'#2A1A10',brow:'neutral',mouth:'smile',lookx:0,looky:0,handL:[-100,400],handR:[100,400],extra:''};
+ const B={x:830,y:1075,sc:0.9,skin:'#F1C27D',skinDark:'#D9A55F',shirt:'#F8F9FA',shirt2:'#E9ECEF',hairSvg:hairBehrooz,apron:tunicBarber,browCol:'#1B1B1B',brow:'happy',mouth:'smile',lookx:-10,looky:0,handL:[-100,400],handR:[100,400],beard:beardBehrooz,glasses:true};
+ B.open=amp('a1',t)+amp('a2',t)+amp('a3',t); P.open=amp('c1',t); B.blink=blink(.4); P.blink=blink(1.9);
+ // customer holds the phone from the start (right hand, y<200 → arm in front of the cape)
+ P.handR=[150,70]; P.hold=phoneHold(P.handR,t>=E.w1,P.skin); P.lookx=10; P.looky=10;
+ if(t<E.b){const w=back(seg(t,.3,.7)); B.handL=L([-100,400],[-230,-120],w); B.handL=[B.handL[0]+Math.sin(t*12)*18*w,B.handL[1]]; B.brow='up'; B.mouth='big'; P.brow='sad'; P.mouth='flat'; B.handR=[150,80]; B.hold=scissorsHold(B.handR,t,B.skin)}
+ if(t>=E.b&&t<E.c){B.handR=[150,80]; const k=back(seg(t,E.b,E.b+.4)); B.handL=L([-100,400],[-220,-30],k); B.pointL=true; B.hold=scissorsHold(B.handR,t,B.skin); B.lookx=-14;
+   if(t>=E.r3&&t<E.w1){P.mouth=P.open>.06?'flat':'smile'; P.brow='happy'}}
+ if(t>=E.c&&t<E.p){B.handR=[150,80]; B.hold=scissorsHold(B.handR,0,B.skin); P.lookx=14; P.looky=-4; P.brow='up'; B.lookx=-14; B.brow='happy'; B.mouth=B.open>.06?'flat':'smile'}
+ if(t>=E.p){B.lookx=-12; B.looky=6; P.lookx=10; P.looky=12; const k=back(seg(t,E.p,E.p+.4)); B.handL=L([-100,400],[-220,-30],k); B.pointL=true; B.handR=[150,80]; B.hold=scissorsHold(B.handR,0,B.skin);
+   if(t>=E.ok){P.mouth='big';P.brow='happy';P.extra=sparkles(t);P.y-=14*Math.abs(Math.sin((t-E.ok)*6)); B.thumbR=true; B.pointL=false; B.hold=''; B.handR=L([150,80],[200,-120],back(seg(t,E.ok,E.ok+.4))); B.handL=[-100,400]; B.mouth='big'; B.brow='happy'}}
+ if(t>=E.cta-.3){B.mouth='big';P.mouth='big'}
+ $('chars').innerHTML=character(P)+character(B);
+ // number bubble next to the barber's head while explaining
+ let num=''; const stepIdx=t<E.b?-1:(t<E.w1?0:(t<E.p?1:2));
+ if(stepIdx>=0&&t<E.cta){const ev=[E.b,E.w1,E.p][stepIdx]; const k=back(seg(t,ev,ev+.4)); num=`<g transform="translate(680,1000) scale(${k})"><circle r="46" fill="#FFD43B" stroke="#1E1440" stroke-width="6"/>${TR(0,20,58,NUM[stepIdx],'#1E1440')}</g>`}
+ // ---------- front: barber station counter with tools ----------
+ let fr=`<rect x="0" y="1286" width="1080" height="22" rx="6" fill="#3B2A20"/><rect x="0" y="1308" width="1080" height="612" fill="#F1F3F5"/>`;
+ for(let x=0;x<1080;x+=180) fr+=`<rect x="${x+14}" y="1330" width="152" height="250" rx="14" fill="#E9ECEF" stroke="#CED4DA" stroke-width="4"/><circle cx="${x+90}" cy="1350" r="7" fill="#868E96"/>`;
+ fr+=`<rect x="0" y="1600" width="1080" height="320" fill="#212529"/>`;
+ for(let r=0;r<4;r++)for(let c=0;c<10;c++) fr+=`<rect x="${c*108+(r%2?54:0)}" y="${1600+r*80}" width="54" height="80" fill="#495057" opacity="${(r+c)%2?0:1}"/>`;
+ fr+=combFront(420,1270,.8,'#1E1440')+clipper(640,1262,.55)+sprayBottle(980,1288,.85)+`<g transform="translate(110,1284)"><rect x="-50" y="-36" width="100" height="36" rx="8" fill="#FFD43B"/>${T(0,-10,20,'TOWEL','#5C3A21',900,'middle')}<rect x="-44" y="-60" width="88" height="26" rx="8" fill="#FFF3BF"/></g>`;
+ fr+=`<g transform="translate(540,1268) rotate(-8)"><circle cx="-14" cy="0" r="12" fill="none" stroke="#1E1440" stroke-width="6"/><circle cx="14" cy="0" r="12" fill="none" stroke="#1E1440" stroke-width="6"/><path d="M-6 -8 L40 -30 M6 -8 L-40 -30" stroke="#ADB5BD" stroke-width="7" stroke-linecap="round"/></g>`;
+ fr+=clippings(250,1000,t,cut);
+ $('front').innerHTML=fr+num;
+ let fx='';
+ for(const [ev,cx,cy,n] of [[E.ok,540,1020,70],[E.r3+.2,460,880,40]]){ if(t>=ev&&t<ev+3){const dt=t-ev; const cols=['#FFD43B','#7C3AED','#C4A7FF','#51CF66','#FF6B6B','#4DABF7'];
+  for(let i=0;i<n;i++){const r1=Math.sin(i*12.9898)*43758.5453, r=r1-Math.floor(r1); const r2=Math.sin(i*78.233)*12345.678, q=r2-Math.floor(r2);
+   const ang=-Math.PI/2+(r-.5)*2.4, sp=600+q*800; const x=cx+Math.cos(ang)*sp*dt, y=cy+Math.sin(ang)*sp*dt+900*dt*dt; if(y>1950)continue;
+   fx+=`<rect x="${x}" y="${y}" width="18" height="30" rx="4" fill="${cols[i%6]}" transform="rotate(${(i*47+dt*500*(q-.5))} ${x} ${y})" opacity="${1-seg(dt,2.2,3)}"/>`}}}
+ $('fx').innerHTML=fx;
+ // ---------- subtitles ----------
+ let sub='';
+ for(const k in C.lines){const c=C.cues[k]; if(t>=c[0]-.1&&t<=c[0]+c[1]+.25){const l=C.lines[k];
+   const k2=seg(t,c[0]-.1,c[0]+.1); sub=`<div class="sb" style="opacity:${k2};transform:translateY(${(1-k2)*20}px)">${l.who?`<div class="who" style="background:${l.col}">${l.who}</div><br>`:''}<div class="tx">${l.t}</div></div>`}}
+ $('subs').innerHTML=sub;
+ const ct=ease(seg(t,E.cta,E.cta+.6)); $('cta').style.opacity=ct; $('cta').style.transform=`scale(${1.08-0.08*ct})`;
+ $('ctain').style.transform=`translateY(${(1-ct)*60}px)`; $('subs').style.opacity=1-ct;
+}
+window.render=render;
+</script></body></html>
